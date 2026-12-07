@@ -20933,8 +20933,8 @@
     },
     "code.berlin": {
       "code": 200,
-      "confidence": 90,
-      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+      "confidence": 100,
+      "reason": "http-2xx-html+multi-source+schema.org-edu+edu-keywords+structure+substantial-content"
     },
     "coe.edu": {
       "code": 200,
@@ -23873,8 +23873,8 @@
     },
     "constructor.university": {
       "code": 200,
-      "confidence": 60,
-      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+      "confidence": 90,
+      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
     "continentalschoolofbeauty.edu": {
       "code": 200,
@@ -25318,8 +25318,8 @@
     },
     "cts-hochschule.de": {
       "code": 200,
-      "confidence": 50,
-      "reason": "http-2xx-html+edu-keywords+substantial-content"
+      "confidence": 40,
+      "reason": "low-confidence:http-2xx-html+edu-keywords"
     },
     "cts.edu": {
       "code": 200,
@@ -26218,8 +26218,8 @@
     },
     "cyu.fr": {
       "code": 200,
-      "confidence": 60,
-      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+      "confidence": 90,
+      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
     "cyut.edu.tw": {
       "code": 0,
@@ -26648,8 +26648,8 @@
     },
     "dauphine.psl.eu": {
       "code": 200,
-      "confidence": 60,
-      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+      "confidence": 90,
+      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
     "dav.edu.vn": {
       "code": 200,
@@ -28837,9 +28837,9 @@
       "reason": "low-confidence:http-2xx-html+trusted-suffix+non-educational-content"
     },
     "dshs-koeln.de": {
-      "code": 200,
-      "confidence": 90,
-      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
     },
     "dsiacademy.edu": {
       "code": 200,
@@ -29847,9 +29847,9 @@
       "reason": "unreachable-dns"
     },
     "ec-nantes.fr": {
-      "code": 200,
-      "confidence": 90,
-      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
     },
     "ec.edu": {
       "code": 0,
@@ -30193,8 +30193,8 @@
     },
     "ecoledesponts.fr": {
       "code": 200,
-      "confidence": 60,
-      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+      "confidence": 90,
+      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
     "ecoledesroches.com": {
       "code": 200,
@@ -30928,8 +30928,8 @@
     },
     "eh-ludwigsburg.de": {
       "code": 200,
-      "confidence": 50,
-      "reason": "http-2xx-html+edu-keywords+substantial-content"
+      "confidence": 80,
+      "reason": "http-2xx-html+multi-source+edu-keywords+substantial-content"
     },
     "eh-moritzburg.de": {
       "code": 0,
@@ -32387,9 +32387,9 @@
       "reason": "http-403"
     },
     "enac.fr": {
-      "code": 200,
-      "confidence": 90,
-      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectionError"
     },
     "enae.es": {
       "code": 200,
@@ -33117,9 +33117,9 @@
       "reason": "fetch-error:ConnectTimeout"
     },
     "enit.fr": {
-      "code": 200,
-      "confidence": 90,
-      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
     },
     "enit.rnu.tn": {
       "code": 0,
@@ -33157,9 +33157,9 @@
       "reason": "http-400"
     },
     "enm.meteo.fr": {
-      "code": 200,
-      "confidence": 40,
-      "reason": "moved-to:meteofrance.fr"
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
     },
     "enmas.dz": {
       "code": 0,
@@ -33182,9 +33182,9 @@
       "reason": "fetch-error:ConnectTimeout"
     },
     "enpc.fr": {
-      "code": 200,
-      "confidence": 40,
-      "reason": "moved-to:ecoledesponts.fr"
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
     },
     "enpu.pu.edu.tw": {
       "code": 200,
@@ -33212,9 +33212,9 @@
       "reason": "fetch-error:ConnectTimeout"
     },
     "ens-lyon.fr": {
-      "code": 0,
-      "confidence": 0,
-      "reason": "fetch-error:ConnectTimeout"
+      "code": 200,
+      "confidence": 90,
+      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
     "ens-marrakech.ac.ma": {
       "code": 503,
@@ -33252,9 +33252,9 @@
       "reason": "unreachable-dns"
     },
     "ens2m.fr": {
-      "code": 0,
-      "confidence": 0,
-      "reason": "fetch-error:SSLError"
+      "code": 200,
+      "confidence": 40,
+      "reason": "moved-to:supmicrotech.fr"
     },
     "ensa-bourges.fr": {
       "code": 200,
@@ -102535,6 +102535,11 @@
       "code": 200,
       "confidence": 40,
       "reason": "moved-to:isae-supmeca.fr"
+    },
+    "supmicrotech.fr": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "supportuw.org": {
       "code": 200,
@@ -200655,6 +200660,7 @@
     },
     "supmaritime.fr": "2010-09-17",
     "supmeca.fr": "2004-04-27",
+    "supmicrotech.fr": "2022-02-10",
     "supportuw.org": "2010-03-12",
     "supsi.ch": {
       "reg": "",
@@ -221288,7 +221294,7 @@
     "chdtu.edu.ua": 0,
     "chdu.edu.ua": 1,
     "che.nl": 0,
-    "cheaphotelguide.com": 1,
+    "cheaphotelguide.com": 2,
     "chec.fr": 0,
     "check.kabi.si": 1,
     "ched.gov.ph": 1,
@@ -222236,7 +222242,7 @@
     "cnc.bc.ca": 0,
     "cncc.edu": 0,
     "cncnc.edu.cn": 1,
-    "cnearc.fr": 1,
+    "cnearc.fr": 2,
     "cnicollege.edu": 0,
     "cnlu.ac.in": 0,
     "cnm.edu": 0,
@@ -223154,7 +223160,7 @@
     "ctkhealthcare.com": 0,
     "ctleuro.ac.cy": 2,
     "ctmb.ecs-sallanches.fr": 0,
-    "cts-hochschule.de": 0,
+    "cts-hochschule.de": 1,
     "cts.edu": 0,
     "ctsem.edu": 0,
     "ctsfw.edu": 0,
@@ -223419,7 +223425,7 @@
     "daubarede.etab.ac-lyon.fr": 1,
     "dauniv.ac.in": 1,
     "daunot-stleon9.fr": 0,
-    "dauphine.fr": 1,
+    "dauphine.fr": 2,
     "dauphine.psl.eu": 0,
     "dav.edu.vn": 0,
     "davaodoctors.edu.ph": 0,
@@ -223858,7 +223864,7 @@
     "dsce.edu.in": 0,
     "dsdt.edu": 0,
     "dseu.ac.in": 1,
-    "dshs-koeln.de": 0,
+    "dshs-koeln.de": 1,
     "dsiacademy.edu": 0,
     "dslcc.edu": 1,
     "dsma.dp.ua": 1,
@@ -224006,7 +224012,7 @@
     "ean.edu.co": 2,
     "eap.fr": 1,
     "eap.gr": 1,
-    "eap.net": 1,
+    "eap.net": 2,
     "eapevreux.fr": 1,
     "earlhaig.ca": 1,
     "earlham.edu": 0,
@@ -224038,15 +224044,15 @@
     "eau.edu.eg": 1,
     "eau.edu.so": 0,
     "eava.ee": 1,
-    "eba-muenchen.de": 1,
+    "eba-muenchen.de": 2,
     "eba.ufrj.br": 0,
     "ebabx.fr": 0,
     "ebc.mx": 0,
     "ebcollege.net": 1,
     "ebi-edu.com": 0,
     "ebrooke.org": 0,
-    "ebs-paris.com": 1,
-    "ebs.de": 1,
+    "ebs-paris.com": 2,
+    "ebs.de": 2,
     "ebs.edu": 0,
     "ebs.ee": 0,
     "ebs.tn": 0,
@@ -224058,9 +224064,9 @@
     "ebz-hesselberg.de": 0,
     "ec-erdre.fr": 0,
     "ec-gabriel.fr": 2,
-    "ec-lille.fr": 1,
+    "ec-lille.fr": 2,
     "ec-lyon.fr": 1,
-    "ec-nantes.fr": 0,
+    "ec-nantes.fr": 1,
     "ec.edu": 1,
     "ec2lt.sn": 1,
     "ec2u.eu": 0,
@@ -224094,7 +224100,7 @@
     "eckerd.edu": 0,
     "eckernfordetangauniversity.ac.tz": 1,
     "ecl-alma.com": 0,
-    "ecla.de": 1,
+    "ecla.de": 2,
     "ecm-meaux.fr": 0,
     "ecmorlaix.fr": 1,
     "ecmteresa.fr": 0,
@@ -224250,12 +224256,12 @@
     "efe.hu": 1,
     "effatcollege.edu.sa": 1,
     "effectus.com.hr": 0,
-    "efh-bochum.de": 1,
-    "efh-freiburg.de": 1,
-    "efh-hannover.de": 1,
+    "efh-bochum.de": 2,
+    "efh-freiburg.de": 2,
+    "efh-hannover.de": 2,
     "efh-ludwigsburg.de": 1,
-    "efh-reutlingen-ludwigsburg.de": 1,
-    "efhlu.de": 1,
+    "efh-reutlingen-ludwigsburg.de": 2,
+    "efhlu.de": 2,
     "eformative.no": 1,
     "efpg.inpg.fr": 1,
     "efrei.fr": 0,
@@ -224274,7 +224280,7 @@
     "egov.unu.edu": 0,
     "egs.edu": 0,
     "eh-berlin.de": 0,
-    "eh-darmstadt.de": 1,
+    "eh-darmstadt.de": 2,
     "eh-hessen.de": 0,
     "eh-ludwigsburg.de": 0,
     "eh-moritzburg.de": 1,
@@ -224438,10 +224444,10 @@
     "empirebeautyschools.com": 1,
     "empiricom.ba": 0,
     "emporia.edu": 0,
-    "ems-mainz.de": 1,
+    "ems-mainz.de": 2,
     "ems.sch.qa": 0,
     "ems.whu.edu.cn": 1,
-    "emse.fr": 1,
+    "emse.fr": 2,
     "emsfj.com": 2,
     "emu.edu": 0,
     "emu.edu.tr": 0,
@@ -224563,12 +224569,12 @@
     "ena.bi": 3,
     "ena.dz": 1,
     "ena.edu.pe": 0,
-    "ena.fr": 1,
+    "ena.fr": 2,
     "ena.sn": 1,
     "ena.td": 0,
     "ena.tg": 1,
     "enac.cl": 1,
-    "enac.fr": 0,
+    "enac.fr": 1,
     "enae.es": 0,
     "enajm.mr": 2,
     "enam.cm": 1,
@@ -224706,34 +224712,34 @@
     "eniac.com.br": 2,
     "eniac.edu.br": 0,
     "enib.fr": 0,
-    "enic.fr": 1,
+    "enic.fr": 2,
     "enig.rnu.tn": 1,
     "enilea.fr": 0,
     "enim.fr": 1,
     "enim.rnu.tn": 0,
     "enim.univ-lorraine.fr": 0,
     "enis.rnu.tn": 1,
-    "enise.fr": 1,
-    "enit.fr": 0,
+    "enise.fr": 2,
+    "enit.fr": 1,
     "enit.rnu.tn": 1,
     "enitab.fr": 1,
-    "enitac.fr": 1,
-    "enitiaa-nantes.fr": 1,
+    "enitac.fr": 2,
+    "enitiaa-nantes.fr": 2,
     "enivl.fr": 1,
     "enlight-eu.org": 0,
     "enm.justice.fr": 1,
-    "enm.meteo.fr": 1,
+    "enm.meteo.fr": 2,
     "enmas.dz": 1,
     "enmu.edu": 0,
     "enoes.com": 0,
     "enp.edu.dz": 1,
-    "enpc.fr": 1,
+    "enpc.fr": 2,
     "enpu.pu.edu.tw": 0,
-    "ens-cachan.fr": 1,
-    "ens-fcl.fr": 1,
+    "ens-cachan.fr": 2,
+    "ens-fcl.fr": 2,
     "ens-louis-lumiere.fr": 0,
     "ens-lyon.eu": 1,
-    "ens-lyon.fr": 1,
+    "ens-lyon.fr": 0,
     "ens-marrakech.ac.ma": 3,
     "ens-paris-saclay.fr": 0,
     "ens-setif.dz": 0,
@@ -224741,7 +224747,7 @@
     "ens.mr": 0,
     "ens.psl.eu": 0,
     "ens.univ-antananarivo.mg": 1,
-    "ens2m.fr": 1,
+    "ens2m.fr": 2,
     "ensa-bourges.fr": 0,
     "ensa-normandie.fr": 0,
     "ensa.dz": 1,
@@ -224753,7 +224759,7 @@
     "ensai.fr": 0,
     "ensaia.u-nancy.fr": 1,
     "ensaia.univ-lorraine.fr": 0,
-    "ensait.fr": 1,
+    "ensait.fr": 2,
     "ensam.inra.fr": 1,
     "ensap.sld.cu": 1,
     "ensapc.fr": 0,
@@ -238598,6 +238604,7 @@
     "supmanagement.ma": 0,
     "supmaritime.fr": 0,
     "supmeca.fr": 1,
+    "supmicrotech.fr": 0,
     "supportuw.org": 0,
     "supsi.ch": 0,
     "suptecbatis.net": 1,
@@ -245075,13 +245082,13 @@
     "skipped_service": 9,
     "unmapped": 0
   },
-  "last_run": "2026-12-06T21:33:40+00:00",
+  "last_run": "2026-12-07T03:03:13+00:00",
   "last_verify": {
-    "added_active": 27,
-    "at": "2026-12-06 21:33 UTC",
+    "added_active": 1,
+    "at": "2026-12-07 03:03 UTC",
     "pending_left": 0,
-    "reverified": 15,
-    "validated": 46
+    "reverified": 60,
+    "validated": 61
   },
   "moved": {
     "aambfs.org": "aambfs.edu.eg",
@@ -245324,9 +245331,8 @@
     "english.hu.nl": "internationalhu.com",
     "englishmodernschool.net": "ems.sch.qa",
     "eniac.com.br": "eniac.edu.br",
-    "enm.meteo.fr": "meteofrance.fr",
-    "enpc.fr": "ecoledesponts.fr",
     "ens.fr": "ens.psl.eu",
+    "ens2m.fr": "supmicrotech.fr",
     "ensg.eu": "geodata-paris.fr",
     "ensp-arles.fr": "ensp-arles.com",
     "ensta-bretagne.eu": "ensta.fr",

@@ -48,7 +48,7 @@
 | CW | 3 | 1 | 2 |
 | CY | 43 | 30 | 13 |
 | CZ | 102 | 53 | 49 |
-| DE | 665 | 379 | 286 |
+| DE | 665 | 377 | 288 |
 | DJ | 1 | 1 | 0 |
 | DK | 91 | 46 | 45 |
 | DM | 4 | 2 | 2 |
@@ -64,7 +64,7 @@
 | FI | 70 | 34 | 36 |
 | FJ | 4 | 2 | 2 |
 | FO | 2 | 1 | 1 |
-| FR | 4124 | 1993 | 2131 |
+| FR | 4125 | 1992 | 2133 |
 | GA | 11 | 3 | 8 |
 | GB | 405 | 232 | 173 |
 | GD | 1 | 1 | 0 |
@@ -211,4 +211,4 @@
 | ZM | 22 | 13 | 9 |
 | ZW | 18 | 14 | 4 |
 
-Total domains: 26972. Schema: `school_name,web_domain,type,last_visited,status,sources,years_registered,confidence,reason,final_domain,language`.
+Total domains: 26973. Schema: `school_name,web_domain,type,last_visited,status,sources,years_registered,confidence,reason,final_domain,language`.
