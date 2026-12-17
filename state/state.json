@@ -1286,6 +1286,11 @@
       "confidence": 100,
       "reason": "http-2xx-html+multi-source+schema.org-edu+edu-keywords+structure+substantial-content"
     },
+    "acphs.edu": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
     "acpm.org": {
       "code": 200,
       "confidence": 50,
@@ -2620,6 +2625,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix+substantial-content"
+    },
+    "aibm.net.au": {
+      "code": 200,
+      "confidence": 50,
+      "reason": "http-2xx-html+edu-keywords+substantial-content"
     },
     "aibschool.edu": {
       "code": 200,
@@ -10066,6 +10076,11 @@
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix+substantial-content"
     },
+    "beuth-hochschule.de": {
+      "code": 200,
+      "confidence": 40,
+      "reason": "moved-to:bht-berlin.de"
+    },
     "beverlyhillsusd.gov": {
       "code": 0,
       "confidence": 0,
@@ -11405,6 +11420,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+    },
+    "boieldieu.arsene76.fr": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectionError"
     },
     "boisebible.edu": {
       "code": 200,
@@ -18651,6 +18671,11 @@
       "confidence": 0,
       "reason": "fetch-error:ConnectTimeout"
     },
+    "clg-clement-colombes.ac-versailles.fr": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
+    },
     "clg-clisson.loireatlantique.e-lyco.fr": {
       "code": 0,
       "confidence": 0,
@@ -20006,6 +20031,11 @@
       "confidence": 0,
       "reason": "fetch-error:ConnectTimeout"
     },
+    "clg-monet-argenteuil.ac-versailles.fr": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
+    },
     "clg-monnet-briis.ac-versailles.fr": {
       "code": 0,
       "confidence": 0,
@@ -20160,6 +20190,11 @@
       "code": 0,
       "confidence": 0,
       "reason": "fetch-error:ConnectTimeout"
+    },
+    "clg-pagnol-martigues.ac-aix-marseille.fr": {
+      "code": 200,
+      "confidence": 20,
+      "reason": "low-confidence:http-2xx-html"
     },
     "clg-pagnol-soa.ac-versailles.fr": {
       "code": 0,
@@ -20380,6 +20415,11 @@
       "code": 500,
       "confidence": 5,
       "reason": "http-500"
+    },
+    "clg-prevert.ac-aix-marseille.fr": {
+      "code": 200,
+      "confidence": 20,
+      "reason": "low-confidence:http-2xx-html"
     },
     "clg-prieure-maisons-laffitte.ac-versailles.fr": {
       "code": 0,
@@ -22576,6 +22616,11 @@
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
+    "college-lapierre.fr": {
+      "code": 200,
+      "confidence": 50,
+      "reason": "http-2xx-html+edu-keywords+substantial-content"
+    },
     "college-le-clos-jouvin-jarrie.web.ac-grenoble.fr": {
       "code": 200,
       "confidence": 60,
@@ -22755,6 +22800,11 @@
       "code": 200,
       "confidence": 50,
       "reason": "http-2xx-html+edu-keywords+structure"
+    },
+    "college-marcel-pagnol-valence.web.ac-grenoble.fr": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "college-marguerite-duras-montelimar.web.ac-grenoble.fr": {
       "code": 200,
@@ -36061,6 +36111,16 @@
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
+    "esmt.berlin": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
+    "esmt.org": {
+      "code": 200,
+      "confidence": 40,
+      "reason": "moved-to:esmt.berlin"
+    },
     "esmt.sn": {
       "code": 200,
       "confidence": 85,
@@ -38540,6 +38600,11 @@
       "code": 200,
       "confidence": 50,
       "reason": "http-2xx-html+edu-keywords+substantial-content"
+    },
+    "fernande-flagon.moncollege.valdemarne.fr": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectionError"
     },
     "fernandleger.arsene76.fr": {
       "code": 0,
@@ -41121,6 +41186,11 @@
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
+    "fun.ac.jp": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "unreachable-dns"
+    },
     "funaab.edu.ng": {
       "code": 200,
       "confidence": 60,
@@ -42325,6 +42395,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix+substantial-content"
+    },
+    "geotop.ca": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "gerard-philipe-montpellier.mon-ent-occitanie.fr": {
       "code": 0,
@@ -44092,6 +44167,11 @@
       "reason": "http-2xx-html+edu-keywords+substantial-content"
     },
     "gstu.by": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
+    "gstu.edu.bd": {
       "code": 200,
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
@@ -46970,6 +47050,11 @@
       "code": 200,
       "confidence": 50,
       "reason": "http-2xx-html+edu-keywords+substantial-content"
+    },
+    "hfs-berlin.de": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "hft-leipzig.de": {
       "code": 200,
@@ -66581,6 +66666,11 @@
       "confidence": 0,
       "reason": "fetch-error:ConnectionError"
     },
+    "le-fairage-periers.college.ac-normandie.fr": {
+      "code": 200,
+      "confidence": 50,
+      "reason": "http-2xx-html+edu-keywords+substantial-content"
+    },
     "le-grand-pressigny.net": {
       "code": 200,
       "confidence": 60,
@@ -72368,8 +72458,8 @@
     },
     "macfast.org": {
       "code": 200,
-      "confidence": 90,
-      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+      "confidence": 80,
+      "reason": "http-2xx-html+multi-source+edu-keywords+substantial-content"
     },
     "machadosobrinho.com.br": {
       "code": 200,
@@ -72877,14 +72967,14 @@
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
     "manipuruniv.ac.in": {
-      "code": 200,
-      "confidence": 90,
-      "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix+substantial-content"
-    },
-    "manit.ac.in": {
       "code": 0,
       "confidence": 0,
-      "reason": "fetch-error:ConnectTimeout"
+      "reason": "fetch-error:ReadTimeout"
+    },
+    "manit.ac.in": {
+      "code": 200,
+      "confidence": 90,
+      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
     "mannheim.dhbw.de": {
       "code": 200,
@@ -89666,6 +89756,11 @@
       "confidence": 80,
       "reason": "http-2xx-html+multi-source+edu-keywords+substantial-content"
     },
+    "ppns.ac.id": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
     "pps.k12.pa.us": {
       "code": 200,
       "confidence": 40,
@@ -93220,6 +93315,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+    },
+    "rmutr.ac.th": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+trusted-suffix+substantial-content"
     },
     "rmutto.ac.th": {
       "code": 200,
@@ -102131,6 +102231,11 @@
       "confidence": 40,
       "reason": "low-confidence:http-2xx-html+structure+substantial-content+non-educational-content"
     },
+    "srru.ac.th": {
+      "code": 200,
+      "confidence": 75,
+      "reason": "http-2xx-html+schema.org-edu+edu-keywords+structure"
+    },
     "srseuropa.eu": {
       "code": 200,
       "confidence": 20,
@@ -102160,6 +102265,11 @@
       "code": 200,
       "confidence": 40,
       "reason": "low-confidence:http-2xx-html+structure+substantial-content"
+    },
+    "sru.ac.th": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "sru.edu": {
       "code": 200,
@@ -103210,6 +103320,11 @@
       "code": 0,
       "confidence": 0,
       "reason": "unreachable-dns"
+    },
+    "stendhal.ecollege.haute-garonne.fr": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "stendhal.ent.auvergnerhonealpes.fr": {
       "code": 200,
@@ -108196,6 +108311,11 @@
       "confidence": 0,
       "reason": "fetch-error:ConnectionError"
     },
+    "theophilegautier.arsene76.fr": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectionError"
+    },
     "theorloschool.com": {
       "code": 200,
       "confidence": 40,
@@ -109501,6 +109621,11 @@
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
+    "touroberlin.de": {
+      "code": 200,
+      "confidence": 50,
+      "reason": "http-2xx-html+edu-keywords+substantial-content"
+    },
     "tours-gambrinus.com": {
       "code": 200,
       "confidence": 40,
@@ -109900,6 +110025,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+    },
+    "tru.ac.th": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
     },
     "tru.ca": {
       "code": 200,
@@ -112590,6 +112720,11 @@
       "code": 200,
       "confidence": 40,
       "reason": "low-confidence:http-2xx-html+multi-source+non-educational-content"
+    },
+    "ubru.ac.th": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:SSLError"
     },
     "ubs.edu.ua": {
       "code": 0,
@@ -117825,6 +117960,11 @@
       "code": 200,
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+trusted-suffix+substantial-content"
+    },
+    "umpalopo.ac.id": {
+      "code": 200,
+      "confidence": 85,
+      "reason": "http-2xx-html+schema.org-edu+edu-keywords+structure+substantial-content"
     },
     "umpapua.ac.id": {
       "code": 403,
@@ -141027,6 +141167,9 @@
     "ful.ac.be": {
       "at": "2026-10-07"
     },
+    "fun.ac.jp": {
+      "at": "2026-12-17"
+    },
     "funandi.edu.co": {
       "at": "2026-10-07"
     },
@@ -150136,6 +150279,7 @@
       "reg": "",
       "ts": "2026-09-16"
     },
+    "acphs.edu": "2008-09-29",
     "acpm.org": "1996-01-09",
     "acrobatiq.com": "2013-06-14",
     "across-alliance.eu": {
@@ -150876,6 +151020,10 @@
     "aibi.edu.au": {
       "reg": "",
       "ts": "2026-10-11"
+    },
+    "aibm.net.au": {
+      "reg": "",
+      "ts": "2026-12-17"
     },
     "aibschool.edu": "2013-11-01",
     "aibt.qld.edu.au": {
@@ -154787,6 +154935,10 @@
       "reg": "",
       "ts": "2026-10-03"
     },
+    "beuth-hochschule.de": {
+      "reg": "",
+      "ts": "2026-12-17"
+    },
     "beverlyhillsusd.gov": "2025-07-21",
     "beverungen.igmetall.de": {
       "reg": "",
@@ -155522,6 +155674,10 @@
     "bogazici.edu.tr": {
       "reg": "",
       "ts": "2026-10-02"
+    },
+    "boieldieu.arsene76.fr": {
+      "reg": "",
+      "ts": "2026-12-17"
     },
     "boisebible.edu": "2000-01-07",
     "boisestate.edu": "1998-06-17",
@@ -159280,6 +159436,10 @@
       "reg": "",
       "ts": "2026-10-15"
     },
+    "clg-clement-colombes.ac-versailles.fr": {
+      "reg": "",
+      "ts": "2026-12-17"
+    },
     "clg-clisson.loireatlantique.e-lyco.fr": {
       "reg": "",
       "ts": "2026-10-20"
@@ -160352,6 +160512,10 @@
       "reg": "",
       "ts": "2026-10-27"
     },
+    "clg-monet-argenteuil.ac-versailles.fr": {
+      "reg": "",
+      "ts": "2026-12-17"
+    },
     "clg-monnet-briis.ac-versailles.fr": {
       "reg": "",
       "ts": "2026-11-25"
@@ -160475,6 +160639,10 @@
     "clg-pagnol-bonnieres.ac-versailles.fr": {
       "reg": "",
       "ts": "2026-10-07"
+    },
+    "clg-pagnol-martigues.ac-aix-marseille.fr": {
+      "reg": "",
+      "ts": "2026-12-17"
     },
     "clg-pagnol-soa.ac-versailles.fr": {
       "reg": "",
@@ -160642,6 +160810,10 @@
     "clg-pougue.monbureaunumerique.fr": {
       "reg": "",
       "ts": "2026-10-28"
+    },
+    "clg-prevert.ac-aix-marseille.fr": {
+      "reg": "",
+      "ts": "2026-12-17"
     },
     "clg-prieure-maisons-laffitte.ac-versailles.fr": {
       "reg": "",
@@ -162019,6 +162191,7 @@
       "reg": "",
       "ts": "2026-12-05"
     },
+    "college-lapierre.fr": "2010-01-09",
     "college-le-clos-jouvin-jarrie.web.ac-grenoble.fr": {
       "reg": "",
       "ts": "2026-11-09"
@@ -162144,6 +162317,10 @@
     "college-mahatma-gandhi.ac-rennes.fr": {
       "reg": "",
       "ts": "2026-09-17"
+    },
+    "college-marcel-pagnol-valence.web.ac-grenoble.fr": {
+      "reg": "",
+      "ts": "2026-12-17"
     },
     "college-marguerite-duras-montelimar.web.ac-grenoble.fr": {
       "reg": "",
@@ -169152,6 +169329,8 @@
       "reg": "",
       "ts": "2026-10-17"
     },
+    "esmt.berlin": "2016-06-06",
+    "esmt.org": "2001-11-26",
     "esmt.sn": {
       "reg": "",
       "ts": "2026-10-15"
@@ -170391,6 +170570,10 @@
     "fernand-leger.college.ac-normandie.fr": {
       "reg": "",
       "ts": "2026-11-22"
+    },
+    "fernande-flagon.moncollege.valdemarne.fr": {
+      "reg": "",
+      "ts": "2026-12-17"
     },
     "fernandleger.arsene76.fr": {
       "reg": "",
@@ -171952,6 +172135,10 @@
       "reg": "",
       "ts": "2026-09-25"
     },
+    "fun.ac.jp": {
+      "reg": "",
+      "ts": "2026-12-17"
+    },
     "funaab.edu.ng": "2011-12-12",
     "funai.edu.ng": {
       "reg": "",
@@ -172661,6 +172848,7 @@
     "georgian.edu": "1995-07-08",
     "georgiancollege.ca": "2001-05-29",
     "georgiasouthern.edu": "2003-07-10",
+    "geotop.ca": "2007-11-01",
     "gerard-philipe-montpellier.mon-ent-occitanie.fr": {
       "reg": "",
       "ts": "2026-10-11"
@@ -173529,6 +173717,10 @@
     "gstu.by": {
       "reg": "",
       "ts": "2026-09-15"
+    },
+    "gstu.edu.bd": {
+      "reg": "",
+      "ts": "2026-12-17"
     },
     "gstu.gomel.by": {
       "reg": "",
@@ -175239,6 +175431,10 @@
     "hfr-schwetzingen.de": {
       "reg": "",
       "ts": "2026-11-13"
+    },
+    "hfs-berlin.de": {
+      "reg": "",
+      "ts": "2026-12-17"
     },
     "hft-leipzig.de": {
       "reg": "",
@@ -186155,6 +186351,10 @@
     "le-bastion.mon-ent-occitanie.fr": {
       "reg": "",
       "ts": "2026-11-07"
+    },
+    "le-fairage-periers.college.ac-normandie.fr": {
+      "reg": "",
+      "ts": "2026-12-17"
     },
     "le-grand-pressigny.net": "2000-08-02",
     "le-hameau.ent27.fr": {
@@ -198065,6 +198265,7 @@
       "reg": "",
       "ts": "2026-09-24"
     },
+    "ppns.ac.id": "2005-07-19",
     "pps.k12.pa.us": {
       "reg": "",
       "ts": "2026-10-25"
@@ -199929,6 +200130,7 @@
       "reg": "",
       "ts": "2026-10-02"
     },
+    "rmutr.ac.th": "2005-07-18",
     "rmutto.ac.th": "2005-08-18",
     "rmwc.edu": {
       "reg": "",
@@ -204407,6 +204609,7 @@
     "srmuniv.ac.in": "2004-01-21",
     "srmuniversity.ac.in": "2012-08-02",
     "sro-productions.com": "2010-03-20",
+    "srru.ac.th": "2004-08-09",
     "srseuropa.eu": {
       "reg": "",
       "ts": "2026-10-11"
@@ -204425,6 +204628,7 @@
       "reg": "",
       "ts": "2026-10-24"
     },
+    "sru.ac.th": "2004-02-15",
     "sru.edu": "1993-01-20",
     "sru.edu.in": "2019-12-23",
     "sru.edu.kh": {
@@ -204929,6 +205133,10 @@
     "stemariestains.org": "2018-04-18",
     "stemegypt.net": "2020-08-24",
     "stenden.com": "2007-12-11",
+    "stendhal.ecollege.haute-garonne.fr": {
+      "reg": "",
+      "ts": "2026-12-17"
+    },
     "stendhal.ent.auvergnerhonealpes.fr": {
       "reg": "",
       "ts": "2026-11-08"
@@ -207501,6 +207709,10 @@
       "reg": "",
       "ts": "2026-10-15"
     },
+    "theophilegautier.arsene76.fr": {
+      "reg": "",
+      "ts": "2026-12-17"
+    },
     "theorloschool.com": "2002-04-03",
     "thepolytechnicigboowu.edu.ng": {
       "reg": "",
@@ -208285,6 +208497,10 @@
       "reg": "",
       "ts": "2026-10-01"
     },
+    "touroberlin.de": {
+      "reg": "",
+      "ts": "2026-12-17"
+    },
     "tours-gambrinus.com": "2026-11-19",
     "toursainte.fr": "2008-09-30",
     "tower.edu.au": {
@@ -208471,6 +208687,7 @@
       "reg": "",
       "ts": "2026-10-07"
     },
+    "tru.ac.th": "2006-06-14",
     "tru.ca": "2003-12-06",
     "truffaut-argentan.college.ac-normandie.fr": {
       "reg": "",
@@ -210057,6 +210274,7 @@
       "reg": "",
       "ts": "2026-09-21"
     },
+    "ubru.ac.th": "2005-01-16",
     "ubs.edu.ua": {
       "reg": "",
       "ts": "2026-10-31"
@@ -212964,6 +213182,7 @@
       "reg": "",
       "ts": "2026-10-10"
     },
+    "umpalopo.ac.id": "2019-03-12",
     "umpapua.ac.id": "2021-01-22",
     "umpar.ac.id": "2012-06-27",
     "umpi.maine.edu": {
@@ -223982,6 +224201,7 @@
     "acofi.edu": 2,
     "aconti.loire-atlantique.e-lyco.fr": 0,
     "acpe.edu.au": 0,
+    "acphs.edu": 0,
     "acpm.org": 0,
     "acrobatiq.com": 1,
     "across-alliance.eu": 0,
@@ -224249,6 +224469,7 @@
     "aiasinstitute.com.au": 0,
     "aiau.ac.ir": 2,
     "aibi.edu.au": 0,
+    "aibm.net.au": 0,
     "aibschool.edu": 0,
     "aibt.qld.edu.au": 1,
     "aibtglobal.edu.au": 0,
@@ -225738,6 +225959,7 @@
     "beu.edu.az": 0,
     "beu.edu.tr": 1,
     "beun.edu.tr": 0,
+    "beuth-hochschule.de": 1,
     "beverlyhillsusd.gov": 2,
     "beverungen.igmetall.de": 1,
     "bexley.ac.uk": 1,
@@ -226006,6 +226228,7 @@
     "boe.mine.k12.wv.us": 0,
     "bog.edu.ge": 1,
     "bogazici.edu.tr": 0,
+    "boieldieu.arsene76.fr": 1,
     "boisebible.edu": 0,
     "boisestate.edu": 0,
     "bojnourd.iau.ir": 1,
@@ -227455,6 +227678,7 @@
     "clg-clairssoleils-besancon.eclat-bfc.fr": 1,
     "clg-claudel-xertigny.monbureaunumerique.fr": 1,
     "clg-clef-st-pierre-elancourt.ac-versailles.fr": 1,
+    "clg-clement-colombes.ac-versailles.fr": 1,
     "clg-clisson.loireatlantique.e-lyco.fr": 1,
     "clg-closdepouilly-dijon.eclat-bfc.fr": 1,
     "clg-colette-besson.ac-paris.fr": 1,
@@ -227726,6 +227950,7 @@
     "clg-mistral-portdebouc.ac-aix-marseille.fr": 1,
     "clg-moliere.monbureaunumerique.fr": 1,
     "clg-moltifao.leia.corsica": 1,
+    "clg-monet-argenteuil.ac-versailles.fr": 1,
     "clg-monnet-briis.ac-versailles.fr": 1,
     "clg-monnet-dannemarie.monbureaunumerique.fr": 1,
     "clg-monnet-feucherolles.ac-versailles.fr": 1,
@@ -227757,6 +227982,7 @@
     "clg-ormeaux-fontenay.ac-versailles.fr": 1,
     "clg-otfried.monbureaunumerique.fr": 1,
     "clg-pagnol-bonnieres.ac-versailles.fr": 1,
+    "clg-pagnol-martigues.ac-aix-marseille.fr": 1,
     "clg-pagnol-soa.ac-versailles.fr": 1,
     "clg-pamandzi.ac-mayotte.fr": 0,
     "clg-pascal-massy.ac-versailles.fr": 1,
@@ -227801,6 +228027,7 @@
     "clg-pontdebois-st-cheron.ac-versailles.fr": 1,
     "clg-portier.monbureaunumerique.fr": 1,
     "clg-pougue.monbureaunumerique.fr": 1,
+    "clg-prevert.ac-aix-marseille.fr": 1,
     "clg-prieure-maisons-laffitte.ac-versailles.fr": 1,
     "clg-prouve.monbureaunumerique.fr": 1,
     "clg-puget.ac-aix-marseille.fr": 1,
@@ -228240,6 +228467,7 @@
     "college-laennec-pont-labbe.ac-rennes.fr": 0,
     "college-langevin.fr": 0,
     "college-lapassat-romans.web.ac-grenoble.fr": 0,
+    "college-lapierre.fr": 0,
     "college-le-clos-jouvin-jarrie.web.ac-grenoble.fr": 0,
     "college-le-goffic-lannion.ac-rennes.fr": 1,
     "college-le-parc-haubourdin.59.ac-lille.fr": 0,
@@ -228276,6 +228504,7 @@
     "college-lycee.seminaire-college-sainte-marie.fr": 1,
     "college-madamedesevigne-mauron.ac-rennes.fr": 1,
     "college-mahatma-gandhi.ac-rennes.fr": 0,
+    "college-marcel-pagnol-valence.web.ac-grenoble.fr": 0,
     "college-marguerite-duras-montelimar.web.ac-grenoble.fr": 0,
     "college-marguerite-yourcenar-marchiennes.59.ac-lille.fr": 2,
     "college-marie-curie-tournon-sur-rhone.web.ac-grenoble.fr": 0,
@@ -230937,6 +231166,8 @@
     "esme.fr": 0,
     "esmer-benin.org": 1,
     "esml.ipl.pt": 0,
+    "esmt.berlin": 0,
+    "esmt.org": 1,
     "esmt.sn": 0,
     "esmuc.cat": 0,
     "esn.ac.lk": 0,
@@ -231433,6 +231664,7 @@
     "fermat.entmip.fr": 2,
     "fern-fh.de": 2,
     "fernand-leger.college.ac-normandie.fr": 0,
+    "fernande-flagon.moncollege.valdemarne.fr": 1,
     "fernandleger.arsene76.fr": 1,
     "fernuni-hagen.de": 0,
     "fernuni.ch": 0,
@@ -231949,6 +232181,7 @@
     "fulokoja.edu.ng": 0,
     "fumec.br": 1,
     "fums.ac.ir": 0,
+    "fun.ac.jp": 1,
     "funaab.edu.ng": 0,
     "funai.edu.ng": 3,
     "funandi.edu.co": 1,
@@ -232190,6 +232423,7 @@
     "georgian.edu": 0,
     "georgiancollege.ca": 0,
     "georgiasouthern.edu": 0,
+    "geotop.ca": 0,
     "gerard-philipe-montpellier.mon-ent-occitanie.fr": 1,
     "gerardphilipe.arsene76.fr": 1,
     "gerens.pe": 0,
@@ -232544,6 +232778,7 @@
     "gstboces.org": 0,
     "gstou.ru": 0,
     "gstu.by": 0,
+    "gstu.edu.bd": 0,
     "gstu.gomel.by": 1,
     "gsu.by": 0,
     "gsu.edu": 0,
@@ -233119,6 +233354,7 @@
     "hfpol-bw.de": 1,
     "hfr-bw.de": 1,
     "hfr-schwetzingen.de": 0,
+    "hfs-berlin.de": 0,
     "hft-leipzig.de": 1,
     "hfu.edu.cn": 1,
     "hfu.edu.tw": 0,
@@ -237027,7 +237263,7 @@
     "lcvc.cn": 1,
     "lcwc.ac.uk": 0,
     "lcwu.edu.pk": 0,
-    "ldceahd.org": 1,
+    "ldceahd.org": 2,
     "ldcu.edu.ph": 1,
     "ldfa.edu.ua": 1,
     "ldh.no": 0,
@@ -237041,6 +237277,7 @@
     "ldxy.edu.cn": 1,
     "ldzy.com": 1,
     "le-bastion.mon-ent-occitanie.fr": 1,
+    "le-fairage-periers.college.ac-normandie.fr": 0,
     "le-grand-pressigny.net": 0,
     "le-hameau.ent27.fr": 1,
     "le-mirail.fr": 0,
@@ -237246,7 +237483,7 @@
     "liepu.lv": 1,
     "liersetlemps-isere.ent.auvergnerhonealpes.fr": 1,
     "liet.lviv.ua": 1,
-    "life.hkbu.edu.hk": 1,
+    "life.hkbu.edu.hk": 2,
     "lifesciencezurich.ch": 1,
     "lifewest.edu": 1,
     "liga367slot.co": 2,
@@ -237349,7 +237586,7 @@
     "lmu.edu.ng": 1,
     "lmunet.edu": 0,
     "ln.edu.hk": 0,
-    "ln.hk": 1,
+    "ln.hk": 2,
     "ln.lu": 0,
     "lnam.edu.ua": 1,
     "lnbd.lu": 1,
@@ -238222,7 +238459,7 @@
     "mael.ru": 1,
     "maere.no": 1,
     "maestro.org": 1,
-    "magadhuniversity.org": 1,
+    "magadhuniversity.org": 2,
     "magendie.net": 0,
     "magisteriolalinea.com": 0,
     "magnum188plus.com": 0,
@@ -238300,8 +238537,8 @@
     "manhattanhs.org": 0,
     "manhattantech.edu": 0,
     "manipal.edu": 0,
-    "manipuruniv.ac.in": 0,
-    "manit.ac.in": 1,
+    "manipuruniv.ac.in": 1,
+    "manit.ac.in": 0,
     "mannheim.dhbw.de": 0,
     "manoa.hawaii.edu": 1,
     "manor.edu": 0,
@@ -238313,7 +238550,7 @@
     "mansnu.edu.eg": 1,
     "manu.edu.mk": 2,
     "manuelandtheresasschoolofhair.com": 1,
-    "manuu.ac.in": 1,
+    "manuu.ac.in": 2,
     "map.cnrs.fr": 0,
     "maplebear.ca": 0,
     "mapleinfants.co.uk": 0,
@@ -241658,6 +241895,7 @@
     "ppisr.res.in": 0,
     "ppiu.edu.kh": 0,
     "ppke.hu": 0,
+    "ppns.ac.id": 0,
     "pps.k12.pa.us": 1,
     "pps.net": 0,
     "ppsuc.edu.cn": 1,
@@ -242369,6 +242607,7 @@
     "rmutk.ac.th": 1,
     "rmutl.ac.th": 1,
     "rmutp.ac.th": 0,
+    "rmutr.ac.th": 0,
     "rmutto.ac.th": 1,
     "rmwc.edu": 1,
     "rncm.ac.uk": 0,
@@ -244151,12 +244390,14 @@
     "srmuniv.ac.in": 2,
     "srmuniversity.ac.in": 0,
     "sro-productions.com": 1,
+    "srru.ac.th": 0,
     "srseuropa.eu": 1,
     "srta.hu": 1,
     "srtmun.ac.in": 0,
     "srtmun.org": 1,
     "srttu.edu": 1,
     "sru.ac.ir": 1,
+    "sru.ac.th": 0,
     "sru.edu": 0,
     "sru.edu.in": 0,
     "sru.edu.kh": 2,
@@ -244367,6 +244608,7 @@
     "stemariestains.org": 1,
     "stemegypt.net": 0,
     "stenden.com": 1,
+    "stendhal.ecollege.haute-garonne.fr": 0,
     "stendhal.ent.auvergnerhonealpes.fr": 0,
     "stepfulcollege.edu": 0,
     "stephens.edu": 0,
@@ -245364,6 +245606,7 @@
     "theonest.edu.lb": 0,
     "theophile-gautier.mon-ent-occitanie.fr": 1,
     "theophile-roussel.mon-ent-occitanie.fr": 1,
+    "theophilegautier.arsene76.fr": 1,
     "theorloschool.com": 1,
     "thepolytechnicigboowu.edu.ng": 0,
     "theresechappuis.fr": 1,
@@ -245625,6 +245868,7 @@
     "tournesol75.fr": 0,
     "touro.edu": 0,
     "touro.ru": 0,
+    "touroberlin.de": 0,
     "tours-gambrinus.com": 1,
     "toursainte.fr": 0,
     "tower.edu.au": 0,
@@ -245705,6 +245949,7 @@
     "trocaire.edu": 0,
     "trois-sources.ent.auvergnerhonealpes.fr": 0,
     "troy.edu": 0,
+    "tru.ac.th": 1,
     "tru.ca": 0,
     "truffaut-argentan.college.ac-normandie.fr": 1,
     "truffaut-isere.ent.auvergnerhonealpes.fr": 0,
@@ -246243,6 +246488,7 @@
     "ubp.edu.ar": 0,
     "ubpkarawang.ac.id": 1,
     "ubritanica.cl": 2,
+    "ubru.ac.th": 1,
     "ubs.edu.ua": 1,
     "ubt-uni.net": 0,
     "ubt.ac.id": 0,
@@ -247290,6 +247536,7 @@
     "ump.edu.my": 1,
     "ump.edu.vn": 0,
     "ump.vnu.edu.vn": 0,
+    "umpalopo.ac.id": 0,
     "umpapua.ac.id": 1,
     "umpar.ac.id": 0,
     "umpi.maine.edu": 1,
@@ -251385,13 +251632,13 @@
     "skipped_service": 9,
     "unmapped": 0
   },
-  "last_run": "2026-12-17T06:58:14+00:00",
+  "last_run": "2026-12-17T09:50:35+00:00",
   "last_verify": {
-    "added_active": 11,
-    "at": "2026-12-17 02:57 UTC",
+    "added_active": 16,
+    "at": "2026-12-17 09:50 UTC",
     "pending_left": 0,
     "reverified": 15,
-    "validated": 50
+    "validated": 43
   },
   "moved": {
     "aambfs.org": "aambfs.edu.eg",
@@ -251465,6 +251712,7 @@
     "beaumondeacademy.com": "beaumondecollege.com",
     "berktradeschool.com": "electricalandplumbingschool.com",
     "berlin-international.de": "whitecliffe.de",
+    "beuth-hochschule.de": "bht-berlin.de",
     "bfit.edu": "franklincummings.edu",
     "bfs-winterthur.ch": "bfs.zh.ch",
     "bgc.in.ua": "casino.muoz.cv.ua",
@@ -251659,6 +251907,7 @@
     "escpeurope.eu": "escp.eu",
     "esel.pt": "enfermagem.ulisboa.pt",
     "esgmaroc.com": "hugedomains.com",
+    "esmt.org": "esmt.berlin",
     "espci.fr": "espci.psl.eu",
     "espe-guadeloupe.fr": "point-smoke.fr",
     "espe-lr.fr": "inspe-academiedemontpellier.fr",
