@@ -1,18 +1,18 @@
 # Edu-Domains — Run Summary
 
-_Generated 2026-12-17 20:40 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
+_Generated 2026-12-17 23:26 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
 
 ## Totals
 
 - Domains tracked: **27764** across **208** countries
 - Active: **14843** (53%) · Inaccessible: **12921** (47%)
-- Pending queue: **0** unvalidated candidates
+- Pending queue: **45** unvalidated candidates
 - Known registration age: **12122** domains (median 20 yrs)
 
 ## Last runs
 
 - Verify (2026-12-17 20:40 UTC): validated 59, +28 Active, re-verified 15, pending left 0
-- Curate (2026-12-17 19:36 UTC): 10711 raw candidates, 43 queued, 59 re-cited
+- Curate (2026-12-17 23:26 UTC): 10695 raw candidates, 45 queued, 47 re-cited
 
 ## Countries (top 15 by size)
 
@@ -31,7 +31,7 @@ _Generated 2026-12-17 20:40 UTC. Full per-country table: [data/countries/INDEX.m
 | UA | 598 | 263 | 335 |
 | PL | 500 | 187 | 313 |
 | ES | 424 | 272 | 152 |
-| GB | 414 | 236 | 178 |
+| GB | 415 | 237 | 178 |
 | MX | 379 | 204 | 175 |
 
 ## Validation signals (reasons in state detail)
@@ -73,7 +73,7 @@ _Generated 2026-12-17 20:40 UTC. Full per-country table: [data/countries/INDEX.m
 - ⚠ `SS`: low Active rate 0/6 (0%) — check for blocks/stale sources
 - ⚠ `TW`: low Active rate 27/173 (16%) — check for blocks/stale sources
 - ⚠ `VA`: low Active rate 2/8 (25%) — check for blocks/stale sources
-- ⚠ `XX`: 301 unmapped countries — expand `suffix_country` or fix source ISO
+- ⚠ `XX`: 300 unmapped countries — expand `suffix_country` or fix source ISO
 
 ## Pipelines
 
