@@ -42273,8 +42273,8 @@
     },
     "galick.do.am": {
       "code": 200,
-      "confidence": 50,
-      "reason": "http-2xx-html+edu-keywords+substantial-content"
+      "confidence": 80,
+      "reason": "http-2xx-html+multi-source+edu-keywords+substantial-content"
     },
     "galilcol.ac.il": {
       "code": 0,
@@ -42393,8 +42393,8 @@
     },
     "garenne-isere.ent.auvergnerhonealpes.fr": {
       "code": 200,
-      "confidence": 40,
-      "reason": "low-confidence:http-2xx-html+edu-keywords"
+      "confidence": 80,
+      "reason": "http-2xx-html+multi-source+edu-keywords+substantial-content"
     },
     "garrett.edu": {
       "code": 200,
@@ -43417,9 +43417,9 @@
       "reason": "http-2xx-html+multi-source+edu-keywords+structure"
     },
     "gimpa.edu.gh": {
-      "code": 200,
-      "confidence": 90,
-      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:SSLError"
     },
     "ginue.ac.kr": {
       "code": 200,
@@ -43912,9 +43912,9 @@
       "reason": "moved-to:atu.ie"
     },
     "gmpu.ac.at": {
-      "code": 0,
-      "confidence": 0,
-      "reason": "fetch-error:ReadTimeout"
+      "code": 200,
+      "confidence": 90,
+      "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix+substantial-content"
     },
     "gmrit.edu.in": {
       "code": 200,
@@ -44468,8 +44468,8 @@
     },
     "greenheartmed.org": {
       "code": 200,
-      "confidence": 50,
-      "reason": "http-2xx-html+multi-source"
+      "confidence": 40,
+      "reason": "moved-to:harganeptunus.com"
     },
     "greenhillinstitute.vic.edu.au": {
       "code": 200,
@@ -44507,9 +44507,9 @@
       "reason": "http-2xx-html+edu-keywords+substantial-content"
     },
     "greenviewpublicschool.in": {
-      "code": 403,
-      "confidence": 5,
-      "reason": "http-403"
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "greenville.edu": {
       "code": 200,
@@ -44532,9 +44532,9 @@
       "reason": "http-2xx-html+edu-keywords+structure"
     },
     "greenwayschool.org": {
-      "code": 403,
-      "confidence": 5,
-      "reason": "http-403"
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "greenwichcollege.com.au": {
       "code": 200,
@@ -44873,8 +44873,8 @@
     },
     "gspi.am": {
       "code": 200,
-      "confidence": 60,
-      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+      "confidence": 90,
+      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
     "gssi.it": {
       "code": 0,
@@ -44982,9 +44982,9 @@
       "reason": "fetch-error:SSLError"
     },
     "gtu.ac.in": {
-      "code": 200,
-      "confidence": 80,
-      "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix"
+      "code": 403,
+      "confidence": 5,
+      "reason": "http-403"
     },
     "gtu.edu": {
       "code": 403,
@@ -46210,6 +46210,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+    },
+    "harganeptunus.com": {
+      "code": 200,
+      "confidence": 20,
+      "reason": "low-confidence:http-2xx-html+non-educational-content"
     },
     "hargeisauniversity.net": {
       "code": 200,
@@ -48043,8 +48048,8 @@
     },
     "hi.is": {
       "code": 200,
-      "confidence": 90,
-      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+      "confidence": 80,
+      "reason": "http-2xx-html+multi-source+edu-keywords+structure"
     },
     "hia.no": {
       "code": 0,
@@ -49028,8 +49033,8 @@
     },
     "hochschule-burgenland.at": {
       "code": 200,
-      "confidence": 50,
-      "reason": "http-2xx-html+edu-keywords+substantial-content"
+      "confidence": 75,
+      "reason": "http-2xx-html+schema.org-edu+edu-keywords+substantial-content"
     },
     "hochschule-heidelberg.de": {
       "code": 200,
@@ -49458,8 +49463,8 @@
     },
     "hotspringsbeautycollege.com": {
       "code": 200,
-      "confidence": 60,
-      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+      "confidence": 90,
+      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
     "hou.edu.vn": {
       "code": 200,
@@ -50008,8 +50013,8 @@
     },
     "hsu.edu": {
       "code": 200,
-      "confidence": 50,
-      "reason": "http-2xx-html+edu-keywords+structure"
+      "confidence": 80,
+      "reason": "http-2xx-html+multi-source+edu-keywords+structure"
     },
     "hsu.edu.cn": {
       "code": 0,
@@ -50027,9 +50032,9 @@
       "reason": "moved-to:betmongolia.mn"
     },
     "hsvest.is": {
-      "code": 0,
-      "confidence": 0,
-      "reason": "fetch-error:SSLError"
+      "code": 200,
+      "confidence": 40,
+      "reason": "moved-to:uw.is"
     },
     "hsw-hameln.de": {
       "code": 200,
@@ -51082,9 +51087,9 @@
       "reason": "unreachable-dns"
     },
     "iasbs.ac.ir": {
-      "code": 0,
-      "confidence": 0,
-      "reason": "fetch-error:ConnectTimeout"
+      "code": 200,
+      "confidence": 90,
+      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
     "iaseduniv.org": {
       "code": 0,
@@ -131551,6 +131556,11 @@
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
+    "uw.is": {
+      "code": 200,
+      "confidence": 50,
+      "reason": "http-2xx-html+edu-keywords+substantial-content"
+    },
     "uwa.edu": {
       "code": 200,
       "confidence": 90,
@@ -173101,7 +173111,7 @@
     },
     "fh-kufstein.ac.at": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "fh-kunst.de": {
       "reg": "",
@@ -173406,7 +173416,7 @@
     },
     "fhv.at": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "fhvd-sh.de": {
       "reg": "",
@@ -173538,7 +173548,7 @@
     },
     "fineart.ac.am": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "fing.edu.uy": {
       "reg": "",
@@ -173973,7 +173983,7 @@
     },
     "francois-rabelais.anjou.e-lyco.fr": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "francois-rabelais.mon-ent-occitanie.fr": {
       "reg": "",
@@ -174090,7 +174100,7 @@
     "friends.edu": "1995-05-20",
     "friends.tas.edu.au": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "frn.utn.edu.ar": {
       "reg": "",
@@ -174560,7 +174570,7 @@
     "gabeautybarber.com": "2019-06-24",
     "gabriel-peri.mon-ent-occitanie.fr": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "gac.edu": "1989-10-25",
     "gachon.ac.kr": "1998-02-19",
@@ -174604,7 +174614,7 @@
     "galgotiasuniversity.edu.in": "2011-02-28",
     "galick.do.am": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "galilcol.ac.il": {
       "reg": "",
@@ -174673,7 +174683,7 @@
     },
     "garenne-isere.ent.auvergnerhonealpes.fr": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "garrett.edu": "2000-07-11",
     "garrettcollege.edu": "2002-02-28",
@@ -175525,7 +175535,7 @@
     },
     "gmpu.ac.at": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "gmrit.edu.in": "2015-02-03",
     "gmtti.edu": "2018-02-13",
@@ -175854,7 +175864,7 @@
     },
     "griffith.edu.au": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "griffith.ie": {
       "reg": "",
@@ -175963,7 +175973,7 @@
     "gspb.edu.ng": "2019-06-19",
     "gspi.am": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "gssi.it": {
       "reg": "",
@@ -176253,7 +176263,7 @@
     },
     "guy-moquet.moncollege.valdemarne.fr": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "guz.ru": {
       "reg": "",
@@ -176713,6 +176723,7 @@
       "ts": "2026-10-11"
     },
     "harford.edu": "2002-01-10",
+    "harganeptunus.com": "2025-07-29",
     "hargeisauniversity.net": "2025-12-18",
     "hariricanadian.edu.lb": {
       "reg": "",
@@ -177464,7 +177475,7 @@
     },
     "henri-rouviere.mon-ent-occitanie.fr": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "henri4meaux.fr": "2017-10-17",
     "henricorbet-stjeandaulps.ent.auvergnerhonealpes.fr": {
@@ -178460,7 +178471,7 @@
     },
     "hochschule-burgenland.at": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "hochschule-heidelberg.de": {
       "reg": "",
@@ -178745,7 +178756,7 @@
     },
     "hpu.edu.vn": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "hpuniv.ac.in": "2013-09-25",
     "hpuniv.nic.in": "2004-12-23",
@@ -179446,7 +179457,7 @@
     "hutchcc.edu": "1992-07-23",
     "hutchins.tas.edu.au": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "hutech.edu.vn": {
       "reg": "",
@@ -179478,7 +179489,7 @@
     "hvorfordet.no": "2015-02-10",
     "hvtc.edu.vn": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "hvu.edu.vn": {
       "reg": "",
@@ -179729,7 +179740,7 @@
     },
     "iasbs.ac.ir": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "iaseduniv.org": {
       "reg": "",
@@ -179739,7 +179750,7 @@
     "iastate.edu": "1987-06-22",
     "iatc.am": {
       "reg": "",
-      "ts": "2026-09-14"
+      "ts": "2026-12-19"
     },
     "iate.obninsk.ru": {
       "reg": "",
@@ -222167,6 +222178,7 @@
       "ts": "2026-09-29"
     },
     "uw.edu.pl": "1995-01-01",
+    "uw.is": "2010-05-18",
     "uwa.edu": "1999-12-22",
     "uwa.edu.au": {
       "reg": "",
@@ -234806,7 +234818,7 @@
     "filamer.edu.ph": 0,
     "filialvratsa.mu-sofia.bg": 0,
     "filmacademie.ahk.nl": 0,
-    "filmacademy.hu": 1,
+    "filmacademy.hu": 2,
     "filmeu.eu": 0,
     "filminstitutet.se": 0,
     "filmovka.cz": 0,
@@ -235201,7 +235213,7 @@
     "ga.edu": 1,
     "ga.psu.edu": 0,
     "gabeautybarber.com": 0,
-    "gabriel-peri.mon-ent-occitanie.fr": 2,
+    "gabriel-peri.mon-ent-occitanie.fr": 3,
     "gac.edu": 2,
     "gachon.ac.kr": 1,
     "gacnanded.com": 0,
@@ -235224,7 +235236,7 @@
     "galick.do.am": 0,
     "galilcol.ac.il": 1,
     "galilee.be": 0,
-    "galileo.edu": 1,
+    "galileo.edu": 2,
     "gallaudet.edu": 2,
     "gallus.pl": 1,
     "galoba.edu.ge": 1,
@@ -235245,7 +235257,7 @@
     "garaison.com": 0,
     "gardner-webb.edu": 0,
     "gardner.edu.ph": 0,
-    "garenne-isere.ent.auvergnerhonealpes.fr": 2,
+    "garenne-isere.ent.auvergnerhonealpes.fr": 0,
     "garrett.edu": 0,
     "garrettcollege.edu": 0,
     "gasbb.edupage.org": 1,
@@ -235450,7 +235462,7 @@
     "gillenbrewer.com": 0,
     "gilsoncollege.vic.edu.au": 0,
     "gimcheon.ac.kr": 0,
-    "gimpa.edu.gh": 0,
+    "gimpa.edu.gh": 1,
     "ginue.ac.kr": 0,
     "gip-cei.com": 0,
     "gipe.edu.cn": 1,
@@ -235483,7 +235495,7 @@
     "gkmc.edu.bd": 1,
     "gku.ac.jp": 1,
     "gkv.ac.in": 0,
-    "gkvharidwar.org": 1,
+    "gkvharidwar.org": 2,
     "gla.ac.uk": 0,
     "glam.ac.uk": 1,
     "glamarchives.gov.uk": 2,
@@ -235549,7 +235561,7 @@
     "gmi.edu": 2,
     "gmi.edu.my": 0,
     "gmit.ie": 1,
-    "gmpu.ac.at": 1,
+    "gmpu.ac.at": 0,
     "gmrit.edu.in": 0,
     "gmtti.edu": 0,
     "gmu.ac.ae": 0,
@@ -235559,7 +235571,7 @@
     "gmu.edu.et": 0,
     "gmu.kz": 1,
     "gndu.ac.in": 1,
-    "gnduonline.org": 1,
+    "gnduonline.org": 2,
     "gnesin-academy.ru": 0,
     "gnidsr.ac.in": 0,
     "gnihm.ac.in": 0,
@@ -235660,7 +235672,7 @@
     "green.edu.bd": 1,
     "green.howon.ac.kr": 1,
     "greenectc.org": 0,
-    "greenheartmed.org": 0,
+    "greenheartmed.org": 1,
     "greenhillinstitute.vic.edu.au": 0,
     "greenhouse.edu.au": 0,
     "greenhouseeducation.com": 1,
@@ -235668,12 +235680,12 @@
     "greenriver.edu": 0,
     "greensboro.edu": 0,
     "greenvalleyhs.org": 0,
-    "greenviewpublicschool.in": 2,
+    "greenviewpublicschool.in": 0,
     "greenville.edu": 0,
     "greenville.k12.sc.us": 0,
     "greenvilleclubfitness.com": 1,
     "greenvillecollege.edu.ph": 0,
-    "greenwayschool.org": 2,
+    "greenwayschool.org": 0,
     "greenwichcollege.com.au": 2,
     "greenwichcollege.edu.au": 0,
     "gregormendel.org": 0,
@@ -235686,7 +235698,7 @@
     "grf.unizg.hr": 0,
     "grieu.lycee.ac-normandie.fr": 0,
     "griffin.edu.au": 0,
-    "griffith.edu.au": 2,
+    "griffith.edu.au": 3,
     "griffith.ie": 0,
     "grimedif.com": 0,
     "grinnell-k12.org": 0,
@@ -235763,7 +235775,7 @@
     "gtcc.edu": 0,
     "gtech.university": 1,
     "gti.spb.ru": 1,
-    "gtu.ac.in": 0,
+    "gtu.ac.in": 1,
     "gtu.edu": 2,
     "gtu.edu.ge": 0,
     "gtu.edu.tr": 1,
@@ -235805,7 +235817,7 @@
     "guisthau.paysdelaloire.e-lyco.fr": 0,
     "guit.edu.cn": 1,
     "gujaratuniversity.ac.in": 0,
-    "gujaratuniversity.org.in": 1,
+    "gujaratuniversity.org.in": 2,
     "gujaratvidyapith.org": 0,
     "gukit.ru": 1,
     "gulbargauniversity.kar.nic.in": 1,
@@ -235839,7 +235851,7 @@
     "gutenberg.loire-atlantique.e-lyco.fr": 0,
     "guttmann.com": 0,
     "guu.ru": 1,
-    "guy-moquet.moncollege.valdemarne.fr": 2,
+    "guy-moquet.moncollege.valdemarne.fr": 3,
     "guz.ru": 1,
     "gvishamt.org": 0,
     "gvltec.edu": 0,
@@ -236009,6 +236021,7 @@
     "harding.edu": 0,
     "harel-remalard.college.ac-normandie.fr": 1,
     "harford.edu": 0,
+    "harganeptunus.com": 1,
     "hargeisauniversity.net": 1,
     "hariricanadian.edu.lb": 1,
     "harlemlink.org": 0,
@@ -236043,7 +236056,7 @@
     "hau.edu.ph": 0,
     "hau.edu.vn": 0,
     "hau.edu.ye": 1,
-    "hau.ernet.in": 1,
+    "hau.ernet.in": 2,
     "hau.gr": 0,
     "haui.edu.vn": 0,
     "hauniv.edu": 0,
@@ -236257,7 +236270,7 @@
     "henri-iv-beziers.mon-ent-occitanie.fr": 1,
     "henri-matisse.mon-ent-occitanie.fr": 1,
     "henri-pitot.mon-ent-occitanie.fr": 1,
-    "henri-rouviere.mon-ent-occitanie.fr": 2,
+    "henri-rouviere.mon-ent-occitanie.fr": 3,
     "henri4meaux.fr": 0,
     "henricorbet-stjeandaulps.ent.auvergnerhonealpes.fr": 1,
     "henridenavarre.arsene76.fr": 1,
@@ -236490,11 +236503,11 @@
     "hkg.ac.jp": 0,
     "hkkk.fi": 2,
     "hkmu.ac.tz": 1,
-    "hkmu.edu.hk": 1,
+    "hkmu.edu.hk": 2,
     "hknu.ac.kr": 1,
     "hkr.se": 0,
     "hks-ottersberg.de": 0,
-    "hksyu.edu": 1,
+    "hksyu.edu": 2,
     "hkt-nuertingen.de": 1,
     "hku.edu.tr": 0,
     "hku.hk": 0,
@@ -236606,7 +236619,7 @@
     "hokurikugakuin.ac.jp": 1,
     "hokusei.ac.jp": 1,
     "hokuyakudai.ac.jp": 1,
-    "holar.is": 1,
+    "holar.is": 2,
     "holbein-gymnasium.de": 1,
     "holborne.edu.au": 1,
     "hollins.edu": 0,
@@ -236653,7 +236666,7 @@
     "hospitalitaliano.edu.ar": 2,
     "hostinger.com": 0,
     "hostos.cuny.edu": 1,
-    "hotelpierodellafrancesca.net": 1,
+    "hotelpierodellafrancesca.net": 2,
     "hotelschool.com.au": 2,
     "hotelschool.nl": 0,
     "hotelsitaragrand.in": 1,
@@ -236772,7 +236785,7 @@
     "hsu.edu.cn": 1,
     "hsu.edu.hk": 0,
     "hsum-ac.mn": 1,
-    "hsvest.is": 1,
+    "hsvest.is": 2,
     "hsw-hameln.de": 0,
     "hswt.de": 1,
     "hszg.de": 0,
@@ -236865,7 +236878,7 @@
     "huntingtonjuniorcollege.edu": 1,
     "huntingtonu.ca": 0,
     "hup.edu.vn": 1,
-    "hupe.hu": 1,
+    "hupe.hu": 2,
     "huquq.org.az": 1,
     "hurghada.edu.eg": 1,
     "hurlevent.lycee.ac-normandie.fr": 0,
@@ -236889,7 +236902,7 @@
     "huznu.edu.cn": 1,
     "hv.se": 0,
     "hva.nl": 0,
-    "hvanneyri.is": 1,
+    "hvanneyri.is": 2,
     "hvcat.com": 1,
     "hvcc.edu": 0,
     "hvdesaicollege.edu.in": 0,
@@ -236983,11 +236996,11 @@
     "iari.ernet.in": 1,
     "ias.edu": 2,
     "iasa.gr": 1,
-    "iasbs.ac.ir": 2,
+    "iasbs.ac.ir": 0,
     "iaseduniv.org": 1,
     "iast.fr": 1,
     "iastate.edu": 0,
-    "iatc.am": 2,
+    "iatc.am": 3,
     "iate.obninsk.ru": 1,
     "iati.ee": 1,
     "iau-ahar.ac.ir": 1,
@@ -253077,6 +253090,7 @@
     "uw.edu.mx": 0,
     "uw.edu.pk": 1,
     "uw.edu.pl": 0,
+    "uw.is": 0,
     "uwa.edu": 0,
     "uwa.edu.au": 0,
     "uwajimasuisan-h.esnet.ed.jp": 0,
@@ -254806,13 +254820,13 @@
     "skipped_service": 9,
     "unmapped": 0
   },
-  "last_run": "2026-12-19T00:33:39+00:00",
+  "last_run": "2026-12-19T05:50:06+00:00",
   "last_verify": {
-    "added_active": 20,
-    "at": "2026-12-19 00:33 UTC",
+    "added_active": 1,
+    "at": "2026-12-19 05:50 UTC",
     "pending_left": 0,
-    "reverified": 15,
-    "validated": 57
+    "reverified": 60,
+    "validated": 62
   },
   "moved": {
     "aambfs.org": "aambfs.edu.eg",
@@ -255192,6 +255206,7 @@
     "gotoltc.edu": "lakeshore.edu",
     "grantham.edu": "uagrantham.edu",
     "greatnorthernu.org": "gnu.edu",
+    "greenheartmed.org": "harganeptunus.com",
     "greenhouseeducation.com": "greenhouse.edu.au",
     "greenwichcollege.com.au": "greenwichcollege.edu.au",
     "gs4e.com": "unknown-universityas.com",
@@ -255239,6 +255254,7 @@
     "hs-ulm.de": "thu.de",
     "hsc.unt.edu": "unthealth.edu",
     "hsum-ac.mn": "betmongolia.mn",
+    "hsvest.is": "uw.is",
     "htc.fcsh.unl.pt": "htc.cfe.uc.pt",
     "htim.edu": "htimemphis.com",
     "humanities.mn": "humanities.edu.mn",
