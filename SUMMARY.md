@@ -1,17 +1,17 @@
 # Edu-Domains — Run Summary
 
-_Generated 2026-12-19 11:51 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
+_Generated 2026-12-19 15:59 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
 
 ## Totals
 
-- Domains tracked: **28069** across **209** countries
-- Active: **15009** (53%) · Inaccessible: **13060** (47%)
-- Pending queue: **24** unvalidated candidates
-- Known registration age: **12240** domains (median 20 yrs)
+- Domains tracked: **28093** across **210** countries
+- Active: **15026** (53%) · Inaccessible: **13067** (47%)
+- Pending queue: **0** unvalidated candidates
+- Known registration age: **12246** domains (median 20 yrs)
 
 ## Last runs
 
-- Verify (2026-12-19 11:10 UTC): validated 55, +23 Active, re-verified 15, pending left 0
+- Verify (2026-12-19 15:59 UTC): validated 39, +17 Active, re-verified 15, pending left 0
 - Curate (2026-12-19 11:51 UTC): 10707 raw candidates, 24 queued, 71 re-cited
 
 ## Countries (top 15 by size)
@@ -19,14 +19,14 @@ _Generated 2026-12-19 11:51 UTC. Full per-country table: [data/countries/INDEX.m
 | country | total | Active | Inaccessible |
 |---|---|---|---|
 | US | 4978 | 3723 | 1255 |
-| FR | 4436 | 2137 | 2299 |
+| FR | 4444 | 2140 | 2304 |
 | CN | 1476 | 164 | 1312 |
 | JP | 1092 | 319 | 773 |
-| IN | 1051 | 614 | 437 |
-| ID | 836 | 511 | 325 |
+| IN | 1052 | 615 | 437 |
+| ID | 837 | 512 | 325 |
 | AU | 786 | 582 | 204 |
-| DE | 747 | 429 | 318 |
-| RU | 666 | 270 | 396 |
+| DE | 751 | 433 | 318 |
+| RU | 667 | 270 | 397 |
 | BR | 658 | 346 | 312 |
 | UA | 600 | 264 | 336 |
 | PL | 500 | 187 | 313 |
@@ -38,10 +38,10 @@ _Generated 2026-12-19 11:51 UTC. Full per-country table: [data/countries/INDEX.m
 
 | reason | count |
 |---|---|
-| `http-2xx-html` | 15014 |
+| `http-2xx-html` | 15031 |
 | `unreachable-dns` | 3757 |
-| `fetch-error:ConnectTimeout` | 1777 |
-| `low-confidence:http-2xx-html` | 1496 |
+| `fetch-error:ConnectTimeout` | 1781 |
+| `low-confidence:http-2xx-html` | 1499 |
 | `fetch-error:ConnectionError` | 1459 |
 | `fetch-error:SSLError` | 1205 |
 | `http-403` | 1184 |
@@ -53,7 +53,7 @@ _Generated 2026-12-19 11:51 UTC. Full per-country table: [data/countries/INDEX.m
 
 ## Freshness
 
-- Verified in last 30 days: **4029** (14%)
+- Verified in last 30 days: **4068** (14%)
 - Older than 90 days: **193** (oldest check 2026-09-16)
 - Archived chronic failures (re-check paused): **4**
 - Retired, no DNS record (`unreachable-dns`): **3757**
