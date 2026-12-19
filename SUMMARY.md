@@ -1,18 +1,18 @@
 # Edu-Domains — Run Summary
 
-_Generated 2026-12-19 23:05 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
+_Generated 2026-12-19 23:48 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
 
 ## Totals
 
 - Domains tracked: **28193** across **210** countries
 - Active: **15096** (54%) · Inaccessible: **13097** (46%)
-- Pending queue: **0** unvalidated candidates
+- Pending queue: **21** unvalidated candidates
 - Known registration age: **12291** domains (median 20 yrs)
 
 ## Last runs
 
 - Verify (2026-12-19 23:05 UTC): validated 68, +40 Active, re-verified 15, pending left 0
-- Curate (2026-12-19 20:05 UTC): 10711 raw candidates, 52 queued, 64 re-cited
+- Curate (2026-12-19 23:48 UTC): 10681 raw candidates, 21 queued, 60 re-cited
 
 ## Countries (top 15 by size)
 
