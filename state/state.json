@@ -13079,7 +13079,7 @@
     "bundelkhanduniversity.org": {
       "code": 0,
       "confidence": 0,
-      "reason": "fetch-error:SSLError"
+      "reason": "fetch-error:ConnectTimeout"
     },
     "bundesakademie.de": {
       "code": 200,
@@ -14006,6 +14006,11 @@
       "confidence": 50,
       "reason": "http-2xx-html+edu-keywords+substantial-content"
     },
+    "campus.edu": {
+      "code": 200,
+      "confidence": 85,
+      "reason": "http-2xx-html+schema.org-edu+edu-keywords+structure+substantial-content"
+    },
     "campus.fct.unl.pt": {
       "code": 0,
       "confidence": 0,
@@ -14712,9 +14717,9 @@
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
     "cau.org.in": {
-      "code": 0,
-      "confidence": 0,
-      "reason": "fetch-error:SSLError"
+      "code": 200,
+      "confidence": 40,
+      "reason": "low-confidence:http-2xx-html+multi-source+non-educational-content"
     },
     "cauc.edu": {
       "code": 0,
@@ -15262,9 +15267,9 @@
       "reason": "http-2xx-html+multi-source+schema.org-edu+edu-keywords+structure+substantial-content"
     },
     "ccsuniversity.ac.in": {
-      "code": 0,
-      "confidence": 0,
-      "reason": "fetch-error:ReadTimeout"
+      "code": 200,
+      "confidence": 80,
+      "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix"
     },
     "ccsuniversity.org": {
       "code": 200,
@@ -15814,7 +15819,7 @@
     "central.edu.gh": {
       "code": 200,
       "confidence": 90,
-      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+      "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix+substantial-content"
     },
     "central.ucv.ro": {
       "code": 0,
@@ -17464,7 +17469,7 @@
     "cihts.ac.in": {
       "code": 200,
       "confidence": 90,
-      "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix+substantial-content"
+      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
     "ciid.dk": {
       "code": 200,
@@ -18013,8 +18018,8 @@
     },
     "cityu.gr": {
       "code": 200,
-      "confidence": 100,
-      "reason": "http-2xx-html+multi-source+schema.org-edu+edu-keywords+structure+substantial-content"
+      "confidence": 80,
+      "reason": "http-2xx-html+multi-source+edu-keywords+substantial-content"
     },
     "cityuniversity.edu.bd": {
       "code": 0,
@@ -20931,6 +20936,11 @@
       "confidence": 20,
       "reason": "low-confidence:http-2xx-html+non-educational-content"
     },
+    "clg-rosa-parks.ac-aix-marseille.fr": {
+      "code": 200,
+      "confidence": 20,
+      "reason": "low-confidence:http-2xx-html+non-educational-content"
+    },
     "clg-rousseau-argenteuil.ac-versailles.fr": {
       "code": 0,
       "confidence": 0,
@@ -23031,6 +23041,11 @@
       "confidence": 50,
       "reason": "http-2xx-html+edu-keywords+substantial-content"
     },
+    "college-jrichepin-pleneufvalandre.ac-rennes.fr": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
+    },
     "college-jules-ferry-coudekerque-branche.59.ac-lille.fr": {
       "code": 0,
       "confidence": 0,
@@ -23855,6 +23870,11 @@
       "code": 200,
       "confidence": 80,
       "reason": "http-2xx-html+multi-source+edu-keywords+substantial-content"
+    },
+    "collegeangelevannier-stbriceencogles.ac-rennes.fr": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
     },
     "collegeannedebretagnerennes.ac-rennes.fr": {
       "code": 0,
@@ -47976,6 +47996,11 @@
       "confidence": 70,
       "reason": "http-2xx-html+multi-source+structure+substantial-content"
     },
+    "hfkm-regensburg.de": {
+      "code": 200,
+      "confidence": 50,
+      "reason": "http-2xx-html+edu-keywords+substantial-content"
+    },
     "hfm-berlin.de": {
       "code": 200,
       "confidence": 60,
@@ -61151,6 +61176,11 @@
       "confidence": 0,
       "reason": "fetch-error:ConnectionError"
     },
+    "jules-romains-ambert.ent.auvergnerhonealpes.fr": {
+      "code": 200,
+      "confidence": 40,
+      "reason": "low-confidence:http-2xx-html+edu-keywords"
+    },
     "jules-valles-laricamarie.cybercolleges42.fr": {
       "code": 0,
       "confidence": 0,
@@ -62880,6 +62910,11 @@
       "code": 200,
       "confidence": 5,
       "reason": "empty-body"
+    },
+    "kendall.edu": {
+      "code": 200,
+      "confidence": 40,
+      "reason": "moved-to:nl.edu"
     },
     "kennedy.br": {
       "code": 403,
@@ -67511,6 +67546,11 @@
       "confidence": 50,
       "reason": "http-2xx-html+edu-keywords+substantial-content"
     },
+    "lasallesaintemarie-nemours.fr": {
+      "code": 200,
+      "confidence": 50,
+      "reason": "http-2xx-html+edu-keywords+substantial-content"
+    },
     "lasallesaintlouis.fr": {
       "code": 200,
       "confidence": 50,
@@ -70030,6 +70070,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+    },
+    "louisdelgres.lyc.ac-guadeloupe.fr": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "louisdumont.ent.auvergnerhonealpes.fr": {
       "code": 200,
@@ -73566,6 +73611,11 @@
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
+    "lyceemichelrocard.nc": {
+      "code": 200,
+      "confidence": 50,
+      "reason": "http-2xx-html+edu-keywords+substantial-content"
+    },
     "lyceemlk.net": {
       "code": 200,
       "confidence": 50,
@@ -73882,6 +73932,11 @@
       "reason": "http-2xx-html+multi-source+schema.org-edu+edu-keywords+structure+substantial-content"
     },
     "lyons.edu.au": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
+    "lytlesrebc.edu": {
       "code": 200,
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
@@ -76551,6 +76606,11 @@
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
+    "menlo.edu": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+trusted-suffix+substantial-content"
+    },
     "menofia.edu.eg": {
       "code": 0,
       "confidence": 0,
@@ -78555,6 +78615,11 @@
       "code": 200,
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+trusted-suffix+substantial-content"
+    },
+    "modernbeautyacademy.org": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:SSLError"
     },
     "modernwelding.com": {
       "code": 200,
@@ -81482,6 +81547,11 @@
       "reason": "low-confidence:http-2xx-html+trusted-suffix+non-educational-content"
     },
     "nbut.edu.cn": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "unreachable-dns"
+    },
+    "nc.edu": {
       "code": 0,
       "confidence": 0,
       "reason": "unreachable-dns"
@@ -86316,6 +86386,11 @@
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
+    "oakland.northeastern.edu": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
     "oaklandcc.edu": {
       "code": 200,
       "confidence": 90,
@@ -86485,6 +86560,11 @@
       "code": 404,
       "confidence": 5,
       "reason": "http-404"
+    },
+    "ocul.on.ca": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "odaba.edu.ua": {
       "code": 200,
@@ -90977,6 +91057,11 @@
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "polizei.sachsen-anhalt.de": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
+    "polizei.sachsen.de": {
       "code": 200,
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
@@ -106776,6 +106861,11 @@
       "confidence": 0,
       "reason": "fetch-error:SSLError"
     },
+    "studenten.ba-rm.de": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
     "studentportal.fss-oyo.edu.ng": {
       "code": 200,
       "confidence": 30,
@@ -106797,6 +106887,16 @@
       "reason": "unreachable-dns"
     },
     "students.wlu.ca": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
+    "studienzentrum-rotenburg.de": {
+      "code": 200,
+      "confidence": 40,
+      "reason": "moved-to:studienzentrum-rotenburg.hessen.de"
+    },
+    "studienzentrum-rotenburg.hessen.de": {
       "code": 200,
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
@@ -110290,6 +110390,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+    },
+    "th-reutlingen.de": {
+      "code": 200,
+      "confidence": 40,
+      "reason": "low-confidence:http-2xx-html+edu-keywords"
     },
     "th-rosenheim.de": {
       "code": 200,
@@ -127390,6 +127495,11 @@
       "code": 0,
       "confidence": 0,
       "reason": "fetch-error:SSLError"
+    },
+    "unsa.ac.id": {
+      "code": 403,
+      "confidence": 5,
+      "reason": "http-403"
     },
     "unsa.ba": {
       "code": 200,
@@ -147190,6 +147300,9 @@
     "nbut.edu.cn": {
       "at": "2026-10-07"
     },
+    "nc.edu": {
+      "at": "2026-12-20"
+    },
     "nc.edu.sd": {
       "at": "2026-10-07"
     },
@@ -159677,6 +159790,7 @@
     "campus-transition.org": "2017-12-29",
     "campus-valence.fr": "2024-07-24",
     "campus-yvetot.fr": "2024-10-22",
+    "campus.edu": "2022-11-17",
     "campus.fct.unl.pt": {
       "reg": "",
       "ts": "2026-10-06"
@@ -163814,6 +163928,10 @@
       "reg": "",
       "ts": "2026-11-12"
     },
+    "clg-rosa-parks.ac-aix-marseille.fr": {
+      "reg": "",
+      "ts": "2026-12-20"
+    },
     "clg-rousseau-argenteuil.ac-versailles.fr": {
       "reg": "",
       "ts": "2026-10-18"
@@ -165123,6 +165241,10 @@
       "reg": "",
       "ts": "2026-10-09"
     },
+    "college-jrichepin-pleneufvalandre.ac-rennes.fr": {
+      "reg": "",
+      "ts": "2026-12-20"
+    },
     "college-jules-ferry-coudekerque-branche.59.ac-lille.fr": {
       "reg": "",
       "ts": "2026-10-31"
@@ -165618,6 +165740,10 @@
     },
     "collegealma.ca": "2012-08-27",
     "collegeandernos.fr": "2009-10-16",
+    "collegeangelevannier-stbriceencogles.ac-rennes.fr": {
+      "reg": "",
+      "ts": "2026-12-20"
+    },
     "collegeannedebretagnerennes.ac-rennes.fr": {
       "reg": "",
       "ts": "2026-11-07"
@@ -178649,6 +178775,10 @@
       "reg": "",
       "ts": "2026-10-05"
     },
+    "hfkm-regensburg.de": {
+      "reg": "",
+      "ts": "2026-12-20"
+    },
     "hfm-berlin.de": {
       "reg": "",
       "ts": "2026-10-09"
@@ -186065,6 +186195,10 @@
       "reg": "",
       "ts": "2026-11-20"
     },
+    "jules-romains-ambert.ent.auvergnerhonealpes.fr": {
+      "reg": "",
+      "ts": "2026-12-20"
+    },
     "jules-valles-laricamarie.cybercolleges42.fr": {
       "reg": "",
       "ts": "2026-12-06"
@@ -187058,6 +187192,7 @@
       "reg": "",
       "ts": "2026-09-19"
     },
+    "kendall.edu": "1996-07-02",
     "kennedy.br": "1997-09-09",
     "kennedy.edu.ar": {
       "reg": "",
@@ -189599,6 +189734,7 @@
     "lasallesaintantoine.fr": "2017-11-29",
     "lasallesaintcharles84.org": "2023-06-16",
     "lasallesaintdenis.com": "2016-09-15",
+    "lasallesaintemarie-nemours.fr": "2021-08-02",
     "lasallesaintlouis.fr": "2017-08-23",
     "lasalleuniversities.net": "2002-05-28",
     "lasaulaie.ent.auvergnerhonealpes.fr": {
@@ -190942,6 +191078,10 @@
       "ts": "2026-11-28"
     },
     "louisburg.edu": "1994-04-23",
+    "louisdelgres.lyc.ac-guadeloupe.fr": {
+      "reg": "",
+      "ts": "2026-12-20"
+    },
     "louisdumont.ent.auvergnerhonealpes.fr": {
       "reg": "",
       "ts": "2026-10-07"
@@ -192773,6 +192913,10 @@
     "lyceemaxlinder.fr": "2010-11-17",
     "lyceemichelange92.fr": "2022-07-12",
     "lyceemichelis.fr": "2024-07-04",
+    "lyceemichelrocard.nc": {
+      "reg": "",
+      "ts": "2026-12-20"
+    },
     "lyceemlk.net": "2014-09-13",
     "lyceemontesquieulibourne.com": "2010-11-20",
     "lyceemozart.fr": "2007-06-14",
@@ -192861,6 +193005,7 @@
       "reg": "",
       "ts": "2026-11-14"
     },
+    "lytlesrebc.edu": "2011-08-24",
     "lyu.edu.cn": {
       "reg": "",
       "ts": "2026-10-18"
@@ -194237,6 +194382,7 @@
     "memphisseminary.edu": "2005-07-05",
     "mendelu.cz": "1997-10-04",
     "mendocino.edu": "2005-07-05",
+    "menlo.edu": "1995-05-10",
     "menofia.edu.eg": {
       "reg": "",
       "ts": "2026-09-22"
@@ -195229,6 +195375,7 @@
       "ts": "2026-09-15"
     },
     "modern.edu": "2012-06-22",
+    "modernbeautyacademy.org": "2011-05-04",
     "modernwelding.com": "1997-11-18",
     "modulo.edu.br": "2008-08-26",
     "moerlina.wa.edu.au": {
@@ -196806,6 +196953,10 @@
     "nbut.edu.cn": {
       "reg": "",
       "ts": "2026-09-21"
+    },
+    "nc.edu": {
+      "reg": "",
+      "ts": "2026-12-20"
     },
     "nc.edu.sd": {
       "reg": "",
@@ -199310,6 +199461,10 @@
       "ts": "2026-11-02"
     },
     "oakland.edu": "1988-11-22",
+    "oakland.northeastern.edu": {
+      "reg": "",
+      "ts": "2026-12-20"
+    },
     "oaklandcc.edu": "2002-01-15",
     "oakleighgrammar.vic.edu.au": {
       "reg": "",
@@ -199380,6 +199535,7 @@
       "reg": "",
       "ts": "2026-10-14"
     },
+    "ocul.on.ca": "2000-10-13",
     "odaba.edu.ua": {
       "reg": "",
       "ts": "2026-10-28"
@@ -201751,6 +201907,10 @@
     "polizei.sachsen-anhalt.de": {
       "reg": "",
       "ts": "2026-12-17"
+    },
+    "polizei.sachsen.de": {
+      "reg": "",
+      "ts": "2026-12-20"
     },
     "polizeiakademie.niedersachsen.de": {
       "reg": "",
@@ -209602,6 +209762,10 @@
       "ts": "2026-09-13"
     },
     "studentachievement.org": "1998-05-24",
+    "studenten.ba-rm.de": {
+      "reg": "",
+      "ts": "2026-12-20"
+    },
     "studentportal.fss-oyo.edu.ng": {
       "reg": "",
       "ts": "2026-10-23"
@@ -209621,6 +209785,14 @@
     "students.wlu.ca": {
       "reg": "",
       "ts": "2026-09-21"
+    },
+    "studienzentrum-rotenburg.de": {
+      "reg": "",
+      "ts": "2026-12-20"
+    },
+    "studienzentrum-rotenburg.hessen.de": {
+      "reg": "",
+      "ts": "2026-12-20"
     },
     "studioassociatogaia.com": "2005-09-30",
     "studioincamminati.edu": "2021-12-13",
@@ -211517,6 +211689,10 @@
     "th-nuernberg.de": {
       "reg": "",
       "ts": "2026-10-06"
+    },
+    "th-reutlingen.de": {
+      "reg": "",
+      "ts": "2026-12-20"
     },
     "th-rosenheim.de": {
       "reg": "",
@@ -220756,6 +220932,7 @@
       "reg": "",
       "ts": "2026-10-16"
     },
+    "unsa.ac.id": "2000-05-23",
     "unsa.ba": {
       "reg": "",
       "ts": "2026-09-17"
@@ -230681,7 +230858,7 @@
     "bums.ac.ir": 1,
     "bunchecenter.ucla.edu": 0,
     "bunda.luanar.mw": 1,
-    "bundelkhanduniversity.org": 1,
+    "bundelkhanduniversity.org": 2,
     "bundesakademie.de": 3,
     "bundesfinanzakademie.de": 3,
     "bundesfinanzministerium.de": 3,
@@ -230818,7 +230995,7 @@
     "calstate.edu": 0,
     "calstatela.edu": 0,
     "caltech.edu": 0,
-    "caluniv.ac.in": 1,
+    "caluniv.ac.in": 2,
     "calvin.ac.kr": 1,
     "calvin.edu": 0,
     "calvinseminary.edu": 0,
@@ -230867,6 +231044,7 @@
     "campus-transition.org": 1,
     "campus-valence.fr": 0,
     "campus-yvetot.fr": 0,
+    "campus.edu": 0,
     "campus.fct.unl.pt": 1,
     "campus.udg.edu": 1,
     "campus.ul.pt": 1,
@@ -231008,7 +231186,7 @@
     "cau.ac.kr": 1,
     "cau.edu": 1,
     "cau.edu.cn": 0,
-    "cau.org.in": 1,
+    "cau.org.in": 2,
     "cauc.edu": 1,
     "cauc.edu.cn": 1,
     "cauc.edu.gh": 0,
@@ -231118,7 +231296,7 @@
     "ccsoh.us": 0,
     "ccsu.cn": 1,
     "ccsu.edu": 0,
-    "ccsuniversity.ac.in": 1,
+    "ccsuniversity.ac.in": 0,
     "ccsuniversity.org": 0,
     "cct.edu.za": 0,
     "cct.ie": 0,
@@ -231280,7 +231458,7 @@
     "cesar-lemaitre.ent27.fr": 1,
     "cesarbaggio.fr": 0,
     "cesarritzcolleges.edu": 0,
-    "cesbm.ac.in": 1,
+    "cesbm.ac.in": 2,
     "cesi.fr": 0,
     "cespu.pt": 0,
     "cessrst.org": 0,
@@ -231297,7 +231475,7 @@
     "ceu.edu.mx": 1,
     "ceu.edu.ph": 1,
     "ceu.es": 0,
-    "ceu.hu": 1,
+    "ceu.hu": 2,
     "ceuandalucia.es": 0,
     "ceubc.edu.mx": 0,
     "ceuma.br": 0,
@@ -231543,7 +231721,7 @@
     "cie.fynu.edu.cn": 1,
     "cie.uva.es": 0,
     "cieelondon.org": 0,
-    "ciefl.org": 1,
+    "ciefl.org": 2,
     "ciencias.ua.es": 0,
     "ciencias.uca.es": 0,
     "ciencias.udc.es": 0,
@@ -232252,6 +232430,7 @@
     "clg-rolland-sartrouville.ac-versailles.fr": 1,
     "clg-ronsard-montmorency.ac-versailles.fr": 1,
     "clg-rosa-parks-chateauroux.tice.ac-orleans-tours.fr": 1,
+    "clg-rosa-parks.ac-aix-marseille.fr": 1,
     "clg-rousseau-argenteuil.ac-versailles.fr": 1,
     "clg-rousset.ac-aix-marseille.fr": 1,
     "clg-sada.ac-mayotte.fr": 0,
@@ -232672,6 +232851,7 @@
     "college-joseph-boury-neuilly-saint-front.02.ac-amiens.fr": 1,
     "college-joseph-durand-montpezat.web.ac-grenoble.fr": 0,
     "college-josquin-des-pres-conde-sur-lescaut.59.ac-lille.fr": 0,
+    "college-jrichepin-pleneufvalandre.ac-rennes.fr": 1,
     "college-jules-ferry-coudekerque-branche.59.ac-lille.fr": 1,
     "college-jules-michelet-creil.60.ac-amiens.fr": 1,
     "college-jules-verne-grande-synthe.59.ac-lille.fr": 0,
@@ -232837,6 +233017,7 @@
     "collegealaric.free.fr": 1,
     "collegealma.ca": 0,
     "collegeandernos.fr": 0,
+    "collegeangelevannier-stbriceencogles.ac-rennes.fr": 1,
     "collegeannedebretagnerennes.ac-rennes.fr": 1,
     "collegearmandlanoux.fr": 0,
     "collegeaustralia.edu.au": 1,
@@ -237661,6 +237842,7 @@
     "hfk-bw.de": 1,
     "hfk-heidelberg.de": 0,
     "hfk2020.de": 0,
+    "hfkm-regensburg.de": 0,
     "hfm-berlin.de": 0,
     "hfm-detmold.de": 1,
     "hfm-karlsruhe.de": 0,
@@ -240296,6 +240478,7 @@
     "jules-ferry.ecollege.haute-garonne.fr": 0,
     "jules-michelet.mon-ent-occitanie.fr": 1,
     "jules-raimu.mon-ent-occitanie.fr": 1,
+    "jules-romains-ambert.ent.auvergnerhonealpes.fr": 1,
     "jules-valles-laricamarie.cybercolleges42.fr": 1,
     "jules-valles-vitry-sur-seine.moncollege.valdemarne.fr": 1,
     "jules-verne-carcassonne.mon-ent-occitanie.fr": 1,
@@ -240642,6 +240825,7 @@
     "kemu.ac.ke": 0,
     "ken.ch": 0,
     "ken.edu.af": 2,
+    "kendall.edu": 1,
     "kennedy.br": 2,
     "kennedy.edu.ar": 0,
     "kennedy.ox.ac.uk": 1,
@@ -241568,6 +241752,7 @@
     "lasallesaintantoine.fr": 0,
     "lasallesaintcharles84.org": 0,
     "lasallesaintdenis.com": 0,
+    "lasallesaintemarie-nemours.fr": 0,
     "lasallesaintlouis.fr": 0,
     "lasalleuniversities.net": 0,
     "lasaulaie.ent.auvergnerhonealpes.fr": 0,
@@ -242072,6 +242257,7 @@
     "louis-pergaud-dompierre.ent.auvergnerhonealpes.fr": 1,
     "louisa-paulin.ecollege.haute-garonne.fr": 0,
     "louisburg.edu": 0,
+    "louisdelgres.lyc.ac-guadeloupe.fr": 0,
     "louisdumont.ent.auvergnerhonealpes.fr": 0,
     "louisdurand.entcreuse.fr": 0,
     "louise-de-savoie.ent.auvergnerhonealpes.fr": 0,
@@ -242779,6 +242965,7 @@
     "lyceemaxlinder.fr": 0,
     "lyceemichelange92.fr": 0,
     "lyceemichelis.fr": 0,
+    "lyceemichelrocard.nc": 0,
     "lyceemlk.net": 0,
     "lyceemontesquieulibourne.com": 0,
     "lyceemozart.fr": 0,
@@ -242843,6 +243030,7 @@
     "lyon.archi.fr": 0,
     "lyon.edu": 0,
     "lyons.edu.au": 0,
+    "lytlesrebc.edu": 0,
     "lyu.edu.cn": 1,
     "lyun.edu.cn": 1,
     "lyvc.edu.cn": 1,
@@ -243376,6 +243564,7 @@
     "memphisseminary.edu": 0,
     "mendelu.cz": 0,
     "mendocino.edu": 0,
+    "menlo.edu": 0,
     "menofia.edu.eg": 1,
     "menominee.edu": 2,
     "menzies.vic.edu.au": 0,
@@ -243777,6 +243966,7 @@
     "modelcollegeofhairdesign.com": 1,
     "modern-academy.edu.eg": 0,
     "modern.edu": 0,
+    "modernbeautyacademy.org": 1,
     "modernwelding.com": 0,
     "modulo.edu.br": 1,
     "moerlina.wa.edu.au": 0,
@@ -244363,6 +244553,7 @@
     "nbu.edu.sa": 0,
     "nbuc.edu.my": 1,
     "nbut.edu.cn": 1,
+    "nc.edu": 1,
     "nc.edu.sd": 1,
     "nca.edu.pk": 0,
     "ncacadsci.org": 0,
@@ -245329,6 +245520,7 @@
     "o6u.edu.eg": 0,
     "oakhill.ac.uk": 0,
     "oakland.edu": 0,
+    "oakland.northeastern.edu": 0,
     "oaklandcc.edu": 0,
     "oakleighgrammar.vic.edu.au": 1,
     "oaksterdam.com": 0,
@@ -245363,6 +245555,7 @@
     "oct.edu.au": 0,
     "octech.edu": 1,
     "ocu.edu.tw": 1,
+    "ocul.on.ca": 0,
     "odaba.edu.ua": 0,
     "odawara.ac.jp": 0,
     "odawarajohoku-th.pen-kanagawa.ed.jp": 1,
@@ -246262,6 +246455,7 @@
     "poliupg.ac.id": 0,
     "polizei.rlp.de": 0,
     "polizei.sachsen-anhalt.de": 0,
+    "polizei.sachsen.de": 0,
     "polizeiakademie.niedersachsen.de": 1,
     "polj.uns.ac.rs": 0,
     "polk.edu": 0,
@@ -249421,11 +249615,14 @@
     "student.wab.edu.pl": 3,
     "student.westherts.ac.uk": 3,
     "studentachievement.org": 1,
+    "studenten.ba-rm.de": 0,
     "studentportal.fss-oyo.edu.ng": 1,
     "students.jedlik.eu": 1,
     "students.olin.edu": 1,
     "students.vizja.pl": 1,
     "students.wlu.ca": 0,
+    "studienzentrum-rotenburg.de": 1,
+    "studienzentrum-rotenburg.hessen.de": 0,
     "studioassociatogaia.com": 1,
     "studioincamminati.edu": 0,
     "studiojewelersltd.com": 1,
@@ -250124,6 +250321,7 @@
     "th-koeln.de": 0,
     "th-luebeck.de": 0,
     "th-nuernberg.de": 0,
+    "th-reutlingen.de": 1,
     "th-rosenheim.de": 0,
     "tha.de": 0,
     "thanhdo.edu.vn": 0,
@@ -253544,6 +253742,7 @@
     "uns.edu.ar": 0,
     "uns.edu.pe": 1,
     "uns.lodz.pl": 1,
+    "unsa.ac.id": 1,
     "unsa.ba": 0,
     "unsa.edu.ar": 0,
     "unsa.edu.pe": 1,
@@ -256271,13 +256470,13 @@
     "skipped_service": 9,
     "unmapped": 0
   },
-  "last_run": "2026-12-19T23:48:49+00:00",
+  "last_run": "2026-12-20T01:58:23+00:00",
   "last_verify": {
-    "added_active": 40,
-    "at": "2026-12-19 23:05 UTC",
+    "added_active": 12,
+    "at": "2026-12-20 01:58 UTC",
     "pending_left": 0,
     "reverified": 15,
-    "validated": 68
+    "validated": 37
   },
   "moved": {
     "aambfs.org": "aambfs.edu.eg",
@@ -256845,6 +257044,7 @@
     "kdu.edu.et": "uok.edu.et",
     "kea.dk": "ek.dk",
     "keller.edu": "devry.edu",
+    "kendall.edu": "nl.edu",
     "kentalis.com": "kentalisinternational.org",
     "kerichopoly.ac.ke": "buretipoly.ac.ke",
     "kfh-freiburg.de": "kh-freiburg.de",
@@ -257161,6 +257361,7 @@
     "strategix.com.au": "strategix.edu.au",
     "striveprep.org": "rmp.org",
     "student.scad.edu": "outlook.live.com",
+    "studienzentrum-rotenburg.de": "studienzentrum-rotenburg.hessen.de",
     "studytafensw.edu.au": "auth.tafensw.edu.au",
     "stvincentdepaul13.com": "stvincentdepaul13.fr",
     "stwinoc.fr": "st-winoc.fr",

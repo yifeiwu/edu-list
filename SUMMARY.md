@@ -1,31 +1,31 @@
 # Edu-Domains — Run Summary
 
-_Generated 2026-12-19 23:48 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
+_Generated 2026-12-20 01:58 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
 
 ## Totals
 
-- Domains tracked: **28193** across **210** countries
-- Active: **15096** (54%) · Inaccessible: **13097** (46%)
-- Pending queue: **21** unvalidated candidates
-- Known registration age: **12291** domains (median 20 yrs)
+- Domains tracked: **28215** across **210** countries
+- Active: **15109** (54%) · Inaccessible: **13106** (46%)
+- Pending queue: **0** unvalidated candidates
+- Known registration age: **12299** domains (median 20 yrs)
 
 ## Last runs
 
-- Verify (2026-12-19 23:05 UTC): validated 68, +40 Active, re-verified 15, pending left 0
+- Verify (2026-12-20 01:58 UTC): validated 37, +12 Active, re-verified 15, pending left 0
 - Curate (2026-12-19 23:48 UTC): 10681 raw candidates, 21 queued, 60 re-cited
 
 ## Countries (top 15 by size)
 
 | country | total | Active | Inaccessible |
 |---|---|---|---|
-| US | 4993 | 3733 | 1260 |
-| FR | 4461 | 2155 | 2306 |
+| US | 5000 | 3737 | 1263 |
+| FR | 4468 | 2158 | 2310 |
 | CN | 1477 | 164 | 1313 |
 | JP | 1098 | 321 | 777 |
-| IN | 1059 | 619 | 440 |
-| ID | 839 | 513 | 326 |
+| IN | 1059 | 620 | 439 |
+| ID | 840 | 513 | 327 |
 | AU | 786 | 582 | 204 |
-| DE | 762 | 442 | 320 |
+| DE | 768 | 446 | 322 |
 | RU | 669 | 271 | 398 |
 | BR | 659 | 347 | 312 |
 | UA | 602 | 266 | 336 |
@@ -38,26 +38,26 @@ _Generated 2026-12-19 23:48 UTC. Full per-country table: [data/countries/INDEX.m
 
 | reason | count |
 |---|---|
-| `http-2xx-html` | 15101 |
-| `unreachable-dns` | 3762 |
-| `fetch-error:ConnectTimeout` | 1784 |
-| `low-confidence:http-2xx-html` | 1502 |
+| `http-2xx-html` | 15114 |
+| `unreachable-dns` | 3763 |
+| `fetch-error:ConnectTimeout` | 1787 |
+| `low-confidence:http-2xx-html` | 1506 |
 | `fetch-error:ConnectionError` | 1462 |
-| `fetch-error:SSLError` | 1206 |
-| `http-403` | 1187 |
+| `fetch-error:SSLError` | 1205 |
+| `http-403` | 1188 |
 | `empty-body` | 263 |
 | `http-500` | 171 |
-| `fetch-error:ReadTimeout` | 157 |
+| `fetch-error:ReadTimeout` | 156 |
 | `http-404` | 110 |
 | `http-503` | 65 |
 
 ## Freshness
 
-- Verified in last 30 days: **4198** (15%)
-- Older than 90 days: **193** (oldest check 2026-09-16)
+- Verified in last 30 days: **4078** (14%)
+- Older than 90 days: **294** (oldest check 2026-09-16)
 - Archived chronic failures (re-check paused): **4**
-- Retired, no DNS record (`unreachable-dns`): **3762**
-- Moved pointers (old domain → new): **1174**
+- Retired, no DNS record (`unreachable-dns`): **3763**
+- Moved pointers (old domain → new): **1176**
 
 ## Alerts
 
