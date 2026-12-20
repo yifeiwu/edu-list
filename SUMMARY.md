@@ -1,17 +1,17 @@
 # Edu-Domains — Run Summary
 
-_Generated 2026-12-20 10:39 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
+_Generated 2026-12-20 14:35 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
 
 ## Totals
 
-- Domains tracked: **28246** across **210** countries
-- Active: **15127** (54%) · Inaccessible: **13119** (46%)
-- Pending queue: **29** unvalidated candidates
-- Known registration age: **12312** domains (median 20 yrs)
+- Domains tracked: **28277** across **210** countries
+- Active: **15142** (54%) · Inaccessible: **13135** (46%)
+- Pending queue: **0** unvalidated candidates
+- Known registration age: **12321** domains (median 20 yrs)
 
 ## Last runs
 
-- Verify (2026-12-20 08:12 UTC): validated 46, +17 Active, re-verified 15, pending left 0
+- Verify (2026-12-20 14:35 UTC): validated 46, +16 Active, re-verified 15, pending left 0
 - Curate (2026-12-20 10:39 UTC): 10708 raw candidates, 29 queued, 70 re-cited
 
 ## Countries (top 15 by size)
@@ -19,13 +19,13 @@ _Generated 2026-12-20 10:39 UTC. Full per-country table: [data/countries/INDEX.m
 | country | total | Active | Inaccessible |
 |---|---|---|---|
 | US | 5010 | 3744 | 1266 |
-| FR | 4481 | 2162 | 2319 |
-| CN | 1477 | 164 | 1313 |
+| FR | 4490 | 2168 | 2322 |
+| CN | 1480 | 164 | 1316 |
 | JP | 1098 | 321 | 777 |
-| IN | 1059 | 621 | 438 |
+| IN | 1063 | 623 | 440 |
 | ID | 841 | 514 | 327 |
 | AU | 786 | 582 | 204 |
-| DE | 771 | 448 | 323 |
+| DE | 778 | 453 | 325 |
 | RU | 669 | 271 | 398 |
 | BR | 660 | 348 | 312 |
 | UA | 602 | 266 | 336 |
@@ -38,31 +38,31 @@ _Generated 2026-12-20 10:39 UTC. Full per-country table: [data/countries/INDEX.m
 
 | reason | count |
 |---|---|
-| `http-2xx-html` | 15132 |
-| `unreachable-dns` | 3766 |
-| `fetch-error:ConnectTimeout` | 1792 |
-| `low-confidence:http-2xx-html` | 1507 |
-| `fetch-error:ConnectionError` | 1463 |
-| `fetch-error:SSLError` | 1206 |
-| `http-403` | 1188 |
+| `http-2xx-html` | 15147 |
+| `unreachable-dns` | 3770 |
+| `fetch-error:ConnectTimeout` | 1793 |
+| `low-confidence:http-2xx-html` | 1512 |
+| `fetch-error:ConnectionError` | 1464 |
+| `fetch-error:SSLError` | 1208 |
+| `http-403` | 1189 |
 | `empty-body` | 264 |
-| `http-500` | 171 |
+| `http-500` | 170 |
 | `fetch-error:ReadTimeout` | 157 |
 | `http-404` | 110 |
 | `http-503` | 64 |
 
 ## Freshness
 
-- Verified in last 30 days: **4124** (15%)
+- Verified in last 30 days: **4170** (15%)
 - Older than 90 days: **294** (oldest check 2026-09-16)
 - Archived chronic failures (re-check paused): **4**
-- Retired, no DNS record (`unreachable-dns`): **3766**
-- Moved pointers (old domain → new): **1177**
+- Retired, no DNS record (`unreachable-dns`): **3770**
+- Moved pointers (old domain → new): **1179**
 
 ## Alerts
 
 - ⚠ `BI`: low Active rate 3/11 (27%) — check for blocks/stale sources
-- ⚠ `CN`: low Active rate 164/1477 (11%) — check for blocks/stale sources
+- ⚠ `CN`: low Active rate 164/1480 (11%) — check for blocks/stale sources
 - ⚠ `CU`: low Active rate 4/18 (22%) — check for blocks/stale sources
 - ⚠ `GA`: low Active rate 3/11 (27%) — check for blocks/stale sources
 - ⚠ `GN`: low Active rate 2/11 (18%) — check for blocks/stale sources
