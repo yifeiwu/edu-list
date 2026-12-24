@@ -1,18 +1,18 @@
 # Edu-Domains — Run Summary
 
-_Generated 2026-12-24 02:01 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
+_Generated 2026-12-24 05:54 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
 
 ## Totals
 
 - Domains tracked: **28711** across **210** countries
 - Active: **15392** (54%) · Inaccessible: **13319** (46%)
-- Pending queue: **0** unvalidated candidates
+- Pending queue: **41** unvalidated candidates
 - Known registration age: **12473** domains (median 20 yrs)
 
 ## Last runs
 
 - Verify (2026-12-24 02:01 UTC): validated 57, +21 Active, re-verified 15, pending left 0
-- Curate (2026-12-24 00:01 UTC): 10708 raw candidates, 39 queued, 10602 re-cited
+- Curate (2026-12-24 05:54 UTC): 10697 raw candidates, 41 queued, 63 re-cited
 
 ## Countries (top 15 by size)
 
@@ -75,7 +75,7 @@ _Generated 2026-12-24 02:01 UTC. Full per-country table: [data/countries/INDEX.m
 - ⚠ `SS`: low Active rate 0/6 (0%) — check for blocks/stale sources
 - ⚠ `TW`: low Active rate 28/176 (16%) — check for blocks/stale sources
 - ⚠ `VA`: low Active rate 2/10 (20%) — check for blocks/stale sources
-- ⚠ `XX`: 299 unmapped countries — expand `suffix_country` or fix source ISO
+- ⚠ `XX`: 298 unmapped countries — expand `suffix_country` or fix source ISO
 
 ## Pipelines
 
