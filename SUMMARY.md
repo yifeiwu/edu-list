@@ -1,27 +1,27 @@
 # Edu-Domains — Run Summary
 
-_Generated 2026-12-26 21:37 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
+_Generated 2026-12-26 23:11 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
 
 ## Totals
 
-- Domains tracked: **29077** across **210** countries
-- Active: **15571** (54%) · Inaccessible: **13506** (46%)
-- Pending queue: **37** unvalidated candidates
-- Known registration age: **12615** domains (median 20 yrs)
+- Domains tracked: **29115** across **210** countries
+- Active: **15585** (54%) · Inaccessible: **13530** (46%)
+- Pending queue: **0** unvalidated candidates
+- Known registration age: **12621** domains (median 20 yrs)
 
 ## Last runs
 
-- Verify (2026-12-26 19:49 UTC): validated 46, +11 Active, re-verified 15, pending left 0
+- Verify (2026-12-26 23:11 UTC): validated 53, +13 Active, re-verified 15, pending left 0
 - Curate (2026-12-26 21:37 UTC): 10696 raw candidates, 37 queued, 46 re-cited
 
 ## Countries (top 15 by size)
 
 | country | total | Active | Inaccessible |
 |---|---|---|---|
-| US | 5073 | 3777 | 1296 |
-| FR | 4672 | 2261 | 2411 |
-| CN | 1499 | 167 | 1332 |
-| IN | 1121 | 663 | 458 |
+| US | 5076 | 3777 | 1299 |
+| FR | 4681 | 2265 | 2416 |
+| CN | 1503 | 167 | 1336 |
+| IN | 1122 | 663 | 459 |
 | JP | 1112 | 322 | 790 |
 | ID | 856 | 525 | 331 |
 | DE | 797 | 459 | 338 |
@@ -31,21 +31,21 @@ _Generated 2026-12-26 21:37 UTC. Full per-country table: [data/countries/INDEX.m
 | UA | 610 | 269 | 341 |
 | PL | 506 | 188 | 318 |
 | ES | 430 | 276 | 154 |
-| GB | 428 | 245 | 183 |
+| GB | 430 | 247 | 183 |
 | MX | 418 | 228 | 190 |
 
 ## Validation signals (reasons in state detail)
 
 | reason | count |
 |---|---|
-| `http-2xx-html` | 15576 |
-| `unreachable-dns` | 3830 |
-| `fetch-error:ConnectTimeout` | 1851 |
-| `low-confidence:http-2xx-html` | 1601 |
-| `fetch-error:ConnectionError` | 1512 |
+| `http-2xx-html` | 15590 |
+| `unreachable-dns` | 3835 |
+| `fetch-error:ConnectTimeout` | 1854 |
+| `low-confidence:http-2xx-html` | 1611 |
+| `fetch-error:ConnectionError` | 1514 |
 | `fetch-error:SSLError` | 1232 |
-| `http-403` | 1224 |
-| `empty-body` | 273 |
+| `http-403` | 1226 |
+| `empty-body` | 274 |
 | `http-500` | 175 |
 | `fetch-error:ReadTimeout` | 155 |
 | `http-404` | 113 |
@@ -53,16 +53,16 @@ _Generated 2026-12-26 21:37 UTC. Full per-country table: [data/countries/INDEX.m
 
 ## Freshness
 
-- Verified in last 30 days: **4556** (16%)
-- Older than 90 days: **1950** (oldest check 2026-09-16)
+- Verified in last 30 days: **4609** (16%)
+- Older than 90 days: **1935** (oldest check 2026-09-16)
 - Archived chronic failures (re-check paused): **4**
-- Retired, no DNS record (`unreachable-dns`): **3830**
-- Moved pointers (old domain → new): **1209**
+- Retired, no DNS record (`unreachable-dns`): **3835**
+- Moved pointers (old domain → new): **1210**
 
 ## Alerts
 
 - ⚠ `BI`: low Active rate 3/11 (27%) — check for blocks/stale sources
-- ⚠ `CN`: low Active rate 167/1499 (11%) — check for blocks/stale sources
+- ⚠ `CN`: low Active rate 167/1503 (11%) — check for blocks/stale sources
 - ⚠ `CU`: low Active rate 5/20 (25%) — check for blocks/stale sources
 - ⚠ `GA`: low Active rate 3/11 (27%) — check for blocks/stale sources
 - ⚠ `GN`: low Active rate 3/12 (25%) — check for blocks/stale sources
