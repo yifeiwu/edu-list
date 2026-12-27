@@ -1,33 +1,33 @@
 # Edu-Domains — Run Summary
 
-_Generated 2026-12-27 15:57 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
+_Generated 2026-12-27 16:44 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
 
 ## Totals
 
-- Domains tracked: **29184** across **210** countries
-- Active: **15623** (54%) · Inaccessible: **13561** (46%)
-- Pending queue: **31** unvalidated candidates
-- Known registration age: **12652** domains (median 20 yrs)
+- Domains tracked: **29219** across **210** countries
+- Active: **15641** (54%) · Inaccessible: **13578** (46%)
+- Pending queue: **0** unvalidated candidates
+- Known registration age: **12663** domains (median 20 yrs)
 
 ## Last runs
 
-- Verify (2026-12-27 09:33 UTC): validated 52, +25 Active, re-verified 15, pending left 0
+- Verify (2026-12-27 16:44 UTC): validated 50, +19 Active, re-verified 15, pending left 0
 - Curate (2026-12-27 15:57 UTC): 10690 raw candidates, 31 queued, 61 re-cited
 
 ## Countries (top 15 by size)
 
 | country | total | Active | Inaccessible |
 |---|---|---|---|
-| US | 5084 | 3785 | 1299 |
-| FR | 4695 | 2270 | 2425 |
+| US | 5085 | 3785 | 1300 |
+| FR | 4700 | 2273 | 2427 |
 | CN | 1506 | 167 | 1339 |
-| IN | 1128 | 668 | 460 |
-| JP | 1112 | 322 | 790 |
+| IN | 1129 | 669 | 460 |
+| JP | 1113 | 323 | 790 |
 | ID | 859 | 528 | 331 |
 | DE | 798 | 460 | 338 |
 | AU | 796 | 588 | 208 |
+| BR | 679 | 359 | 320 |
 | RU | 679 | 278 | 401 |
-| BR | 678 | 358 | 320 |
 | UA | 611 | 270 | 341 |
 | PL | 506 | 188 | 318 |
 | GB | 432 | 248 | 184 |
@@ -38,26 +38,26 @@ _Generated 2026-12-27 15:57 UTC. Full per-country table: [data/countries/INDEX.m
 
 | reason | count |
 |---|---|
-| `http-2xx-html` | 15628 |
-| `unreachable-dns` | 3840 |
-| `fetch-error:ConnectTimeout` | 1861 |
-| `low-confidence:http-2xx-html` | 1613 |
+| `http-2xx-html` | 15646 |
+| `unreachable-dns` | 3842 |
+| `fetch-error:ConnectTimeout` | 1865 |
+| `low-confidence:http-2xx-html` | 1616 |
 | `fetch-error:ConnectionError` | 1518 |
 | `fetch-error:SSLError` | 1237 |
-| `http-403` | 1227 |
-| `empty-body` | 275 |
+| `http-403` | 1229 |
+| `empty-body` | 277 |
 | `http-500` | 175 |
 | `fetch-error:ReadTimeout` | 155 |
-| `http-404` | 113 |
+| `http-404` | 114 |
 | `http-503` | 66 |
 
 ## Freshness
 
-- Verified in last 30 days: **4587** (16%)
-- Older than 90 days: **2609** (oldest check 2026-09-16)
+- Verified in last 30 days: **4637** (16%)
+- Older than 90 days: **2594** (oldest check 2026-09-16)
 - Archived chronic failures (re-check paused): **4**
-- Retired, no DNS record (`unreachable-dns`): **3840**
-- Moved pointers (old domain → new): **1215**
+- Retired, no DNS record (`unreachable-dns`): **3842**
+- Moved pointers (old domain → new): **1218**
 
 ## Alerts
 
@@ -68,7 +68,7 @@ _Generated 2026-12-27 15:57 UTC. Full per-country table: [data/countries/INDEX.m
 - ⚠ `GN`: low Active rate 3/12 (25%) — check for blocks/stale sources
 - ⚠ `GY`: low Active rate 2/7 (29%) — check for blocks/stale sources
 - ⚠ `HT`: low Active rate 2/9 (22%) — check for blocks/stale sources
-- ⚠ `JP`: low Active rate 322/1112 (29%) — check for blocks/stale sources
+- ⚠ `JP`: low Active rate 323/1113 (29%) — check for blocks/stale sources
 - ⚠ `KR`: low Active rate 111/378 (29%) — check for blocks/stale sources
 - ⚠ `MR`: low Active rate 2/7 (29%) — check for blocks/stale sources
 - ⚠ `NA`: low Active rate 2/7 (29%) — check for blocks/stale sources
