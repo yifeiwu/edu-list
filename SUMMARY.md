@@ -1,27 +1,27 @@
 # Edu-Domains — Run Summary
 
-_Generated 2026-12-29 02:29 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
+_Generated 2026-12-29 10:06 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
 
 ## Totals
 
-- Domains tracked: **29408** across **210** countries
-- Active: **15758** (54%) · Inaccessible: **13650** (46%)
+- Domains tracked: **29409** across **210** countries
+- Active: **15759** (54%) · Inaccessible: **13650** (46%)
 - Pending queue: **0** unvalidated candidates
-- Known registration age: **12740** domains (median 20 yrs)
+- Known registration age: **12741** domains (median 20 yrs)
 
 ## Last runs
 
-- Verify (2026-12-29 02:29 UTC): validated 45, +21 Active, re-verified 15, pending left 0
+- Verify (2026-12-29 10:06 UTC): validated 61, +1 Active, re-verified 60, pending left 0
 - Curate (2026-12-29 02:14 UTC): 10700 raw candidates, 30 queued, 10608 re-cited
 
 ## Countries (top 15 by size)
 
 | country | total | Active | Inaccessible |
 |---|---|---|---|
-| US | 5098 | 3795 | 1303 |
-| FR | 4745 | 2298 | 2447 |
+| US | 5098 | 3796 | 1302 |
+| FR | 4746 | 2298 | 2448 |
 | CN | 1510 | 167 | 1343 |
-| IN | 1149 | 684 | 465 |
+| IN | 1149 | 685 | 464 |
 | JP | 1115 | 324 | 791 |
 | ID | 864 | 530 | 334 |
 | DE | 800 | 462 | 338 |
@@ -38,13 +38,13 @@ _Generated 2026-12-29 02:29 UTC. Full per-country table: [data/countries/INDEX.m
 
 | reason | count |
 |---|---|
-| `http-2xx-html` | 15763 |
+| `http-2xx-html` | 15764 |
 | `unreachable-dns` | 3855 |
 | `fetch-error:ConnectTimeout` | 1880 |
-| `low-confidence:http-2xx-html` | 1630 |
+| `low-confidence:http-2xx-html` | 1631 |
 | `fetch-error:ConnectionError` | 1523 |
 | `fetch-error:SSLError` | 1240 |
-| `http-403` | 1237 |
+| `http-403` | 1235 |
 | `empty-body` | 277 |
 | `http-500` | 175 |
 | `fetch-error:ReadTimeout` | 158 |
@@ -53,11 +53,11 @@ _Generated 2026-12-29 02:29 UTC. Full per-country table: [data/countries/INDEX.m
 
 ## Freshness
 
-- Verified in last 30 days: **4577** (16%)
-- Older than 90 days: **3470** (oldest check 2026-09-16)
+- Verified in last 30 days: **4638** (16%)
+- Older than 90 days: **3410** (oldest check 2026-09-16)
 - Archived chronic failures (re-check paused): **4**
 - Retired, no DNS record (`unreachable-dns`): **3855**
-- Moved pointers (old domain → new): **1225**
+- Moved pointers (old domain → new): **1226**
 
 ## Alerts
 

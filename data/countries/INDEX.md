@@ -8,7 +8,7 @@
 | AG | 2 | 2 | 0 |
 | AI | 1 | 1 | 0 |
 | AL | 45 | 25 | 20 |
-| AM | 53 | 29 | 24 |
+| AM | 53 | 28 | 25 |
 | AO | 24 | 8 | 16 |
 | AR | 148 | 106 | 42 |
 | AT | 102 | 64 | 38 |
@@ -64,7 +64,7 @@
 | FI | 70 | 34 | 36 |
 | FJ | 4 | 2 | 2 |
 | FO | 2 | 1 | 1 |
-| FR | 4745 | 2298 | 2447 |
+| FR | 4746 | 2298 | 2448 |
 | GA | 11 | 3 | 8 |
 | GB | 437 | 252 | 185 |
 | GD | 1 | 1 | 0 |
@@ -88,7 +88,7 @@
 | ID | 864 | 530 | 334 |
 | IE | 58 | 33 | 25 |
 | IL | 67 | 41 | 26 |
-| IN | 1149 | 684 | 465 |
+| IN | 1149 | 685 | 464 |
 | IQ | 92 | 51 | 41 |
 | IR | 330 | 108 | 222 |
 | IS | 17 | 8 | 9 |
@@ -138,7 +138,7 @@
 | NA | 7 | 2 | 5 |
 | NC | 3 | 0 | 3 |
 | NE | 5 | 2 | 3 |
-| NG | 356 | 228 | 128 |
+| NG | 356 | 229 | 127 |
 | NI | 27 | 14 | 13 |
 | NL | 131 | 84 | 47 |
 | NO | 72 | 36 | 36 |
@@ -162,7 +162,7 @@
 | RO | 115 | 58 | 57 |
 | RS | 109 | 66 | 43 |
 | RU | 681 | 278 | 403 |
-| RW | 28 | 16 | 12 |
+| RW | 28 | 15 | 13 |
 | SA | 87 | 46 | 41 |
 | SB | 1 | 1 | 0 |
 | SC | 2 | 2 | 0 |
@@ -197,7 +197,7 @@
 | TZ | 41 | 26 | 15 |
 | UA | 613 | 271 | 342 |
 | UG | 42 | 27 | 15 |
-| US | 5098 | 3795 | 1303 |
+| US | 5098 | 3796 | 1302 |
 | UY | 15 | 8 | 7 |
 | UZ | 103 | 65 | 38 |
 | VA | 10 | 2 | 8 |
@@ -213,4 +213,4 @@
 | ZM | 22 | 13 | 9 |
 | ZW | 21 | 17 | 4 |
 
-Total domains: 29408. Schema: `school_name,web_domain,type,last_visited,status,sources,years_registered,confidence,reason,final_domain,language`.
+Total domains: 29409. Schema: `school_name,web_domain,type,last_visited,status,sources,years_registered,confidence,reason,final_domain,language`.
