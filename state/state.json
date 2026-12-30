@@ -881,6 +881,11 @@
       "confidence": 0,
       "reason": "fetch-error:ReadTimeout"
     },
+    "academiamusicalisboa.com": {
+      "code": 200,
+      "confidence": 20,
+      "reason": "low-confidence:http-2xx-html"
+    },
     "academieroyaledesbeauxartsliege.be": {
       "code": 200,
       "confidence": 40,
@@ -1808,8 +1813,8 @@
     },
     "adiban.ac.ir": {
       "code": 200,
-      "confidence": 70,
-      "reason": "http-2xx-html+multi-source+structure+substantial-content"
+      "confidence": 90,
+      "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix+substantial-content"
     },
     "aditya.ac.in": {
       "code": 200,
@@ -2748,8 +2753,8 @@
     },
     "ahlulbaitonline.com": {
       "code": 200,
-      "confidence": 40,
-      "reason": "low-confidence:http-2xx-html+multi-source+non-educational-content"
+      "confidence": 50,
+      "reason": "http-2xx-html+multi-source"
     },
     "ahmi.edu.au": {
       "code": 200,
@@ -3317,9 +3322,9 @@
       "reason": "moved-to:ait.edu.au"
     },
     "aitech.ac.jp": {
-      "code": 403,
-      "confidence": 5,
-      "reason": "http-403"
+      "code": 200,
+      "confidence": 40,
+      "reason": "moved-to:ait.ac.jp"
     },
     "aitech.edu.cn": {
       "code": 0,
@@ -4455,6 +4460,11 @@
       "code": 200,
       "confidence": 40,
       "reason": "low-confidence:http-2xx-html+structure+substantial-content+non-educational-content"
+    },
+    "alm-madeira.com": {
+      "code": 200,
+      "confidence": 20,
+      "reason": "low-confidence:http-2xx-html"
     },
     "alma.edu": {
       "code": 200,
@@ -7975,6 +7985,11 @@
       "code": 200,
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
+    "atu.edu.kz": {
+      "code": 200,
+      "confidence": 30,
+      "reason": "low-confidence:http-2xx-html+trusted-suffix+non-educational-content"
     },
     "atu.edu.tr": {
       "code": 200,
@@ -11961,6 +11976,11 @@
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+trusted-suffix+substantial-content"
     },
+    "bldeuniversity.ac.in": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "unreachable-dns"
+    },
     "blinn.edu": {
       "code": 200,
       "confidence": 90,
@@ -14877,6 +14897,11 @@
       "reason": "http-2xx-html+edu-keywords+substantial-content"
     },
     "campussaintdenis.com": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
+    "campusterreetavenir.fr": {
       "code": 200,
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
@@ -22805,6 +22830,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+    },
+    "cmb.edu.pt": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+trusted-suffix+substantial-content"
     },
     "cmc.edu": {
       "code": 200,
@@ -31726,6 +31756,11 @@
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
+    "domainshop.lt": {
+      "code": 200,
+      "confidence": 40,
+      "reason": "low-confidence:http-2xx-html+structure+substantial-content+non-educational-content"
+    },
     "domalberto.edu.br": {
       "code": 200,
       "confidence": 60,
@@ -32996,6 +33031,11 @@
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
+    "eaic.ac.ae": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
+    },
     "eal.dk": {
       "code": 0,
       "confidence": 0,
@@ -33050,6 +33090,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+    },
+    "earthice.hi.is": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectionError"
     },
     "eas.edu.pl": {
       "code": 0,
@@ -33205,6 +33250,11 @@
       "code": 200,
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
+    "ebape.fgv.br": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:SSLError"
     },
     "ebc.mx": {
       "code": 200,
@@ -33380,6 +33430,11 @@
       "code": 0,
       "confidence": 0,
       "reason": "fetch-error:ConnectTimeout"
+    },
+    "ecati.ulusofona.pt": {
+      "code": 200,
+      "confidence": 50,
+      "reason": "http-2xx-html+edu-keywords+substantial-content"
     },
     "ecbg45.fr": {
       "code": 200,
@@ -40281,6 +40336,11 @@
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
+    "eurolinguas.pt": {
+      "code": 200,
+      "confidence": 20,
+      "reason": "low-confidence:http-2xx-html"
+    },
     "euronschool.eu": {
       "code": 200,
       "confidence": 60,
@@ -45835,6 +45895,11 @@
       "code": 200,
       "confidence": 40,
       "reason": "low-confidence:http-2xx-html+edu-keywords"
+    },
+    "germaine-tillion.mon-ent-occitanie.fr": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectionError"
     },
     "german-uds.de": {
       "code": 200,
@@ -55621,6 +55686,11 @@
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
+    "iest.edu.mx": {
+      "code": 200,
+      "confidence": 40,
+      "reason": "moved-to:anahuac.mx"
+    },
     "iesvns.com": {
       "code": 0,
       "confidence": 5,
@@ -56340,6 +56410,11 @@
       "code": 0,
       "confidence": 0,
       "reason": "unreachable-dns"
+    },
+    "iik.ac.id": {
+      "code": 200,
+      "confidence": 30,
+      "reason": "low-confidence:http-2xx-html+trusted-suffix+non-educational-content"
     },
     "iilm.edu": {
       "code": 200,
@@ -61301,6 +61376,11 @@
       "confidence": 50,
       "reason": "http-2xx-html+edu-keywords+structure"
     },
+    "itsup.edu.ec": {
+      "code": 200,
+      "confidence": 5,
+      "reason": "empty-body"
+    },
     "itszn.edu.mx": {
       "code": 200,
       "confidence": 30,
@@ -62225,6 +62305,11 @@
       "code": 200,
       "confidence": 50,
       "reason": "http-2xx-html+edu-keywords+substantial-content"
+    },
+    "jacques-ruffie.mon-ent-occitanie.fr": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectionError"
     },
     "jacquesbrel-lacourneuve.fr": {
       "code": 200,
@@ -69081,6 +69166,11 @@
       "confidence": 0,
       "reason": "fetch-error:ConnectTimeout"
     },
+    "ksu.lt": {
+      "code": 403,
+      "confidence": 5,
+      "reason": "http-403"
+    },
     "ksu.ru": {
       "code": 0,
       "confidence": 0,
@@ -70310,6 +70400,11 @@
       "code": 200,
       "confidence": 50,
       "reason": "http-2xx-html+edu-keywords+substantial-content"
+    },
+    "labcom.ubi.pt": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "labelexcellence.ma": {
       "code": 401,
@@ -76155,6 +76250,11 @@
       "code": 200,
       "confidence": 50,
       "reason": "http-2xx-html+edu-keywords+substantial-content"
+    },
+    "lycee-agricole-tulle.fr": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "lycee-alfredcostes.fr": {
       "code": 0,
@@ -90001,6 +90101,11 @@
       "confidence": 0,
       "reason": "unreachable-dns"
     },
+    "ntcu.edu.tw": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
+    },
     "nthu.edu.tw": {
       "code": 0,
       "confidence": 0,
@@ -96561,6 +96666,16 @@
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
+    "portesdechartreuse.fr": {
+      "code": 200,
+      "confidence": 85,
+      "reason": "http-2xx-html+schema.org-edu+edu-keywords+structure+substantial-content"
+    },
+    "portesdechartreuse.org": {
+      "code": 200,
+      "confidence": 40,
+      "reason": "moved-to:portesdechartreuse.fr"
+    },
     "posek.km.ua": {
       "code": 0,
       "confidence": 0,
@@ -101590,6 +101705,11 @@
       "code": 0,
       "confidence": 0,
       "reason": "fetch-error:SSLError"
+    },
+    "sa.infn.it": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectionError"
     },
     "sa.vu.lt": {
       "code": 200,
@@ -109201,6 +109321,11 @@
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
+    "southport.ac.uk": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
     "southseattle.edu": {
       "code": 200,
       "confidence": 60,
@@ -112981,6 +113106,11 @@
       "confidence": 100,
       "reason": "http-2xx-html+multi-source+schema.org-edu+edu-keywords+structure+substantial-content"
     },
+    "sunderlandcollege.ac.uk": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
     "sungkyul.ac.kr": {
       "code": 0,
       "confidence": 0,
@@ -114391,6 +114521,11 @@
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
+    "tabor.edu.au": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+trusted-suffix+substantial-content"
+    },
     "tabriziau.ac.ir": {
       "code": 200,
       "confidence": 90,
@@ -114770,6 +114905,11 @@
       "code": 200,
       "confidence": 85,
       "reason": "http-2xx-html+schema.org-edu+edu-keywords+structure+substantial-content"
+    },
+    "tapmi.edu.in": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "tarc.edu.my": {
       "code": 200,
@@ -115996,6 +116136,11 @@
       "confidence": 0,
       "reason": "unreachable-dns"
     },
+    "tf.edu.tw": {
+      "code": 200,
+      "confidence": 30,
+      "reason": "low-confidence:http-2xx-html+structure+non-educational-content"
+    },
     "tf.hu": {
       "code": 200,
       "confidence": 50,
@@ -117040,6 +117185,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+    },
+    "tks.lt": {
+      "code": 200,
+      "confidence": 40,
+      "reason": "moved-to:domainshop.lt"
     },
     "tksu.ru": {
       "code": 200,
@@ -118645,6 +118795,11 @@
       "code": 200,
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
+    "tsuyama-ct.ac.jp": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "unreachable-dns"
     },
     "tsvs.tc.edu.tw": {
       "code": 200,
@@ -127621,6 +127776,11 @@
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
+    "unesc.br": {
+      "code": 200,
+      "confidence": 50,
+      "reason": "http-2xx-html+edu-keywords+substantial-content"
+    },
     "unesc.rct-sc.br": {
       "code": 0,
       "confidence": 0,
@@ -129320,6 +129480,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix+substantial-content"
+    },
+    "unifunec.edu.br": {
+      "code": 200,
+      "confidence": 50,
+      "reason": "http-2xx-html+edu-keywords+trusted-suffix"
     },
     "unig.br": {
       "code": 200,
@@ -137856,6 +138021,11 @@
       "confidence": 0,
       "reason": "fetch-error:ConnectTimeout"
     },
+    "utenos-kolegija.lt": {
+      "code": 200,
+      "confidence": 30,
+      "reason": "low-confidence:http-2xx-html+substantial-content"
+    },
     "utep.edu": {
       "code": 200,
       "confidence": 90,
@@ -138796,6 +138966,11 @@
       "confidence": 5,
       "reason": "http-503"
     },
+    "uwb.lt": {
+      "code": 200,
+      "confidence": 30,
+      "reason": "low-confidence:http-2xx-html+substantial-content+non-educational-content"
+    },
     "uwc.ac.za": {
       "code": 200,
       "confidence": 90,
@@ -139130,6 +139305,11 @@
       "code": 200,
       "confidence": 50,
       "reason": "http-2xx-html+edu-keywords+substantial-content"
+    },
+    "val-gelon.ent.auvergnerhonealpes.fr": {
+      "code": 200,
+      "confidence": 40,
+      "reason": "low-confidence:http-2xx-html+edu-keywords"
     },
     "val-oudon.anjou.e-lyco.fr": {
       "code": 200,
@@ -140130,6 +140310,11 @@
       "code": 200,
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
+    "vinci-mayenne.paysdelaloire.e-lyco.fr": {
+      "code": 200,
+      "confidence": 50,
+      "reason": "http-2xx-html+edu-keywords+substantial-content"
     },
     "vinci.e-lyco.fr": {
       "code": 200,
@@ -145133,8 +145318,8 @@
     },
     "www2.unesp.br": {
       "code": 200,
-      "confidence": 50,
-      "reason": "http-2xx-html+edu-keywords+substantial-content"
+      "confidence": 80,
+      "reason": "http-2xx-html+multi-source+edu-keywords+substantial-content"
     },
     "www2.unicentro.br": {
       "code": 200,
@@ -148493,6 +148678,9 @@
     },
     "blcu.edu.cn": {
       "at": "2026-10-07"
+    },
+    "bldeuniversity.ac.in": {
+      "at": "2026-12-30"
     },
     "bmi.edu.my": {
       "at": "2026-10-07"
@@ -156933,6 +157121,9 @@
     "tsust.edu.tw": {
       "at": "2026-10-28"
     },
+    "tsuyama-ct.ac.jp": {
+      "at": "2026-12-30"
+    },
     "ttc.ryazan.ru": {
       "at": "2026-10-07"
     },
@@ -159440,7 +159631,7 @@
     },
     "aasa.ac.jp": {
       "reg": "",
-      "ts": "2026-09-25"
+      "ts": "2026-12-30"
     },
     "aaschool.ac.uk": {
       "reg": "",
@@ -159721,6 +159912,7 @@
       "reg": "",
       "ts": "2026-09-30"
     },
+    "academiamusicalisboa.com": "2009-02-12",
     "academieroyaledesbeauxartsliege.be": {
       "reg": "",
       "ts": "2026-12-22"
@@ -160060,7 +160252,7 @@
     "acmg.net": "2000-06-16",
     "acmt.ac.ir": {
       "reg": "",
-      "ts": "2026-09-25"
+      "ts": "2026-12-30"
     },
     "aco.org.au": {
       "reg": "",
@@ -160256,7 +160448,7 @@
     "adi.cz": "2010-01-19",
     "adiban.ac.ir": {
       "reg": "",
-      "ts": "2026-09-25"
+      "ts": "2026-12-30"
     },
     "aditya.ac.in": "2007-10-18",
     "adityauniversity.in": "2024-02-07",
@@ -160511,7 +160703,7 @@
     },
     "afeka.ac.il": {
       "reg": "",
-      "ts": "2026-09-25"
+      "ts": "2026-12-30"
     },
     "afeu.cn": {
       "reg": "",
@@ -161018,7 +161210,7 @@
     },
     "aikoku-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-25"
+      "ts": "2026-12-30"
     },
     "aim.com.au": {
       "reg": "",
@@ -161195,7 +161387,7 @@
     "aju.edu": "2012-12-05",
     "ajums.ac.ir": {
       "reg": "",
-      "ts": "2026-09-25"
+      "ts": "2026-12-30"
     },
     "akad.de": {
       "reg": "",
@@ -161729,6 +161921,7 @@
     },
     "allstatecareer.edu": "2003-05-22",
     "allwetbeachwear.com": "2009-08-21",
+    "alm-madeira.com": "2003-01-02",
     "alma.edu": "1991-08-25",
     "almaarifah.com": "2017-09-01",
     "almaata.ac.id": "2006-07-11",
@@ -163624,6 +163817,10 @@
     "atu.edu.iq": {
       "reg": "",
       "ts": "2026-10-29"
+    },
+    "atu.edu.kz": {
+      "reg": "",
+      "ts": "2026-12-30"
     },
     "atu.edu.tr": {
       "reg": "",
@@ -165720,6 +165917,7 @@
       "ts": "2026-09-21"
     },
     "bldedu.ac.in": "2018-07-24",
+    "bldeuniversity.ac.in": "2013-05-23",
     "blinn.edu": "2002-08-21",
     "blivfaengselsbetjent.dk": {
       "reg": "",
@@ -167195,6 +167393,7 @@
     },
     "campuspouille.fr": "2023-03-13",
     "campussaintdenis.com": "2023-12-15",
+    "campusterreetavenir.fr": "2022-02-09",
     "campusterreetvie.mon-ent-occitanie.fr": {
       "reg": "",
       "ts": "2026-12-24"
@@ -172017,6 +172216,10 @@
       "reg": "",
       "ts": "2026-10-01"
     },
+    "cmb.edu.pt": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "cmc.edu": "2006-03-08",
     "cmc.edu.pk": {
       "reg": "",
@@ -176837,6 +177040,10 @@
       "ts": "2026-11-20"
     },
     "dom.edu": "1997-04-16",
+    "domainshop.lt": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "domalberto.edu.br": "2006-02-07",
     "domc.tu.edu.np": {
       "reg": "",
@@ -177469,6 +177676,10 @@
       "reg": "",
       "ts": "2026-12-19"
     },
+    "eaic.ac.ae": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "eal.dk": {
       "reg": "",
       "ts": "2026-10-10"
@@ -177495,6 +177706,7 @@
     "eapevreux.fr": "2012-10-09",
     "earlhaig.ca": "2004-09-30",
     "earlham.edu": "1990-04-20",
+    "earthice.hi.is": "1986-12-11",
     "eas.edu.pl": "1999-02-02",
     "easp.es": {
       "reg": "",
@@ -177570,6 +177782,7 @@
     },
     "eba.ufrj.br": "1996-01-01",
     "ebabx.fr": "2011-09-13",
+    "ebape.fgv.br": "1996-12-16",
     "ebc.mx": {
       "reg": "",
       "ts": "2026-09-28"
@@ -177649,6 +177862,10 @@
     "ecas.cl": {
       "reg": "",
       "ts": "2026-10-21"
+    },
+    "ecati.ulusofona.pt": {
+      "reg": "",
+      "ts": "2026-12-30"
     },
     "ecbg45.fr": "2020-09-04",
     "ecbruz-sterblon.org": "2016-01-08",
@@ -181486,6 +181703,10 @@
     },
     "euro.edu.pl": "2022-12-26",
     "euroaula.com": "1998-05-12",
+    "eurolinguas.pt": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "euronschool.eu": {
       "reg": "",
       "ts": "2026-10-12"
@@ -184624,6 +184845,10 @@
     "germaine-tillion-thiers.ent.auvergnerhonealpes.fr": {
       "reg": "",
       "ts": "2026-10-17"
+    },
+    "germaine-tillion.mon-ent-occitanie.fr": {
+      "reg": "",
+      "ts": "2026-12-30"
     },
     "german-uds.de": {
       "reg": "",
@@ -190324,6 +190549,10 @@
       "ts": "2026-10-17"
     },
     "iesp.edu.br": "2001-06-04",
+    "iest.edu.mx": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "iesvns.com": "2025-11-18",
     "iet-hoymille.fr": "2007-12-17",
     "iet.be": {
@@ -190647,6 +190876,7 @@
     "iiitmk.ac.in": "2003-06-30",
     "iiitvadodara.ac.in": "2013-07-26",
     "iik-strada.ac.id": "2025-10-23",
+    "iik.ac.id": "2010-06-21",
     "iilm.edu": "1998-05-06",
     "iima.ac.in": "2008-02-14",
     "iimcal.ac.in": "2004-02-28",
@@ -193311,6 +193541,7 @@
       "reg": "",
       "ts": "2026-12-14"
     },
+    "itsup.edu.ec": "2018-02-20",
     "itszn.edu.mx": {
       "reg": "",
       "ts": "2026-12-09"
@@ -193844,6 +194075,10 @@
     "jacques-prevert.ecollege.haute-garonne.fr": {
       "reg": "",
       "ts": "2026-11-19"
+    },
+    "jacques-ruffie.mon-ent-occitanie.fr": {
+      "reg": "",
+      "ts": "2026-12-30"
     },
     "jacquesbrel-lacourneuve.fr": "2009-07-03",
     "jacquesbrel.arsene76.fr": {
@@ -197719,6 +197954,10 @@
       "reg": "",
       "ts": "2026-09-26"
     },
+    "ksu.lt": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "ksu.ru": {
       "reg": "",
       "ts": "2026-09-30"
@@ -198469,6 +198708,10 @@
     "laba.biz": "2002-07-25",
     "laba.edu": "2001-06-21",
     "labarimini.com": "2022-03-16",
+    "labcom.ubi.pt": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "labelexcellence.ma": {
       "reg": "",
       "ts": "2026-12-23"
@@ -201792,6 +202035,7 @@
     },
     "lycee-agricole-prive-tourville.fr": "2011-10-27",
     "lycee-agricole-stflour.fr": "2010-03-01",
+    "lycee-agricole-tulle.fr": "2013-12-17",
     "lycee-alfredcostes.fr": "2014-07-17",
     "lycee-alienor.fr": "2006-11-21",
     "lycee-ampere41.com": "2012-12-07",
@@ -208455,6 +208699,10 @@
       "reg": "",
       "ts": "2026-10-02"
     },
+    "ntcu.edu.tw": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "nthu.edu.tw": {
       "reg": "",
       "ts": "2026-10-02"
@@ -211918,6 +212166,8 @@
     },
     "porterchester.edu": "2010-10-07",
     "portervillecollege.edu": "2002-01-08",
+    "portesdechartreuse.fr": "2021-03-15",
+    "portesdechartreuse.org": "2004-02-28",
     "posek.km.ua": "2024-02-25",
     "post.edu": "2004-11-23",
     "postech.ac.kr": "1993-07-22",
@@ -214550,6 +214800,10 @@
       "ts": "2026-09-24"
     },
     "sa.edu": "2014-12-03",
+    "sa.infn.it": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "sa.vu.lt": {
       "reg": "",
       "ts": "2026-09-27"
@@ -218334,6 +218588,10 @@
     },
     "southmountaincc.edu": "2002-03-28",
     "southplainscollege.edu": "2002-01-09",
+    "southport.ac.uk": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "southseattle.edu": "2002-02-01",
     "southside.edu": "2003-10-20",
     "southtexasbarbercollege.net": "2012-05-07",
@@ -220168,6 +220426,10 @@
       "reg": "",
       "ts": "2026-10-03"
     },
+    "sunderlandcollege.ac.uk": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "sungkyul.ac.kr": "1996-05-29",
     "sungshin.ac.kr": "1993-08-22",
     "suniv.ac.in": "2008-05-08",
@@ -220932,6 +221194,10 @@
       "ts": "2026-12-20"
     },
     "tabor.edu": "1994-07-23",
+    "tabor.edu.au": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "tabriziau.ac.ir": {
       "reg": "",
       "ts": "2026-12-25"
@@ -221134,6 +221400,7 @@
       "ts": "2026-10-09"
     },
     "tapee.ac.th": "1999-05-13",
+    "tapmi.edu.in": "2008-07-10",
     "tarc.edu.my": {
       "reg": "",
       "ts": "2026-09-27"
@@ -221793,6 +222060,10 @@
       "reg": "",
       "ts": "2026-09-26"
     },
+    "tf.edu.tw": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "tf.hu": {
       "reg": "",
       "ts": "2026-12-11"
@@ -222399,6 +222670,10 @@
     "tkl.edu.au": {
       "reg": "",
       "ts": "2026-10-11"
+    },
+    "tks.lt": {
+      "reg": "",
+      "ts": "2026-12-30"
     },
     "tksu.ru": {
       "reg": "",
@@ -223306,6 +223581,10 @@
       "ts": "2026-10-18"
     },
     "tsuull.uz": "2021-09-01",
+    "tsuyama-ct.ac.jp": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "tsvs.tc.edu.tw": {
       "reg": "",
       "ts": "2026-10-15"
@@ -228317,6 +228596,7 @@
       "ts": "2026-09-28"
     },
     "unesa.ac.id": "2001-08-19",
+    "unesc.br": "1996-09-27",
     "unesc.rct-sc.br": "1996-01-01",
     "unescnet.br": "2000-06-09",
     "unesco-ihe.org": "2002-11-25",
@@ -229280,6 +229560,7 @@
       "reg": "",
       "ts": "2026-09-20"
     },
+    "unifunec.edu.br": "2019-02-22",
     "unig.br": "1998-11-12",
     "uniga.ac.id": "2011-01-17",
     "unigal.ac.id": "2012-07-31",
@@ -233655,6 +233936,10 @@
       "reg": "",
       "ts": "2026-09-27"
     },
+    "utenos-kolegija.lt": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "utep.edu": "1994-05-25",
     "utepsa.edu": "1999-01-28",
     "uteq.edu.ec": "2011-04-16",
@@ -234153,6 +234438,10 @@
     "uwaterloo.ca": "2000-09-20",
     "uwb.edu": "2001-10-12",
     "uwb.edu.pl": "1998-02-02",
+    "uwb.lt": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "uwc.ac.za": {
       "reg": "",
       "ts": "2026-10-01"
@@ -234318,6 +234607,10 @@
     "val-de-senouire-paulhaguet.ent.auvergnerhonealpes.fr": {
       "reg": "",
       "ts": "2026-12-01"
+    },
+    "val-gelon.ent.auvergnerhonealpes.fr": {
+      "reg": "",
+      "ts": "2026-12-30"
     },
     "val-oudon.anjou.e-lyco.fr": {
       "reg": "",
@@ -234849,6 +235142,10 @@
     },
     "vincentdepaul.fr": "2013-05-20",
     "vincentdepaul84.fr": "2018-12-07",
+    "vinci-mayenne.paysdelaloire.e-lyco.fr": {
+      "reg": "",
+      "ts": "2026-12-30"
+    },
     "vinci.e-lyco.fr": {
       "reg": "",
       "ts": "2026-10-14"
@@ -237055,7 +237352,7 @@
     },
     "wu.ac.at": {
       "reg": "",
-      "ts": "2026-09-15"
+      "ts": "2026-12-30"
     },
     "wu.ac.th": {
       "reg": "",
@@ -238137,7 +238434,7 @@
     "yofr.org": "2010-05-26",
     "yokkaichi-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2026-12-30"
     },
     "yokohama-art.ac.jp": {
       "reg": "",
@@ -238145,7 +238442,7 @@
     },
     "yokohama-cu.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2026-12-30"
     },
     "yokohamahiranuma-h.pen-kanagawa.ed.jp": {
       "reg": "",
@@ -238323,7 +238620,7 @@
     "yu.edu": "1987-04-04",
     "yu.edu.jo": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2026-12-30"
     },
     "yu.edu.sa": {
       "reg": "",
@@ -239093,6 +239390,7 @@
     "academiacomerciala.ro": 1,
     "academiafa.edu.pt": 0,
     "academiaga.ru": 1,
+    "academiamusicalisboa.com": 1,
     "academieroyaledesbeauxartsliege.be": 1,
     "academies.edu.au": 0,
     "academies.nsw.edu.au": 1,
@@ -239205,7 +239503,7 @@
     "acm.edu": 1,
     "acmemilano.it": 0,
     "acmg.net": 2,
-    "acmt.ac.ir": 1,
+    "acmt.ac.ir": 2,
     "aco.org.au": 0,
     "acofi.edu": 2,
     "aconti.loire-atlantique.e-lyco.fr": 0,
@@ -239466,7 +239764,7 @@
     "ahjzu.edu.cn": 1,
     "ahlia.edu.bh": 0,
     "ahliauniversity.org": 0,
-    "ahlulbaitonline.com": 1,
+    "ahlulbaitonline.com": 0,
     "ahmi.edu.au": 0,
     "ahmu.edu.cn": 1,
     "ahn.org": 0,
@@ -239578,9 +239876,9 @@
     "ait.ac.jp": 0,
     "ait.ac.th": 1,
     "ait.edu.au": 0,
-    "ait.ie": 1,
+    "ait.ie": 2,
     "ait.nsw.edu.au": 2,
-    "aitech.ac.jp": 1,
+    "aitech.ac.jp": 2,
     "aitech.edu.cn": 1,
     "aitt.vic.edu.au": 2,
     "aiu.ac.ke": 0,
@@ -239604,7 +239902,7 @@
     "ajr.edu": 0,
     "ajt-chaussy.fr": 2,
     "aju.edu": 0,
-    "ajums.ac.ir": 1,
+    "ajums.ac.ir": 2,
     "akad.de": 0,
     "akademia.at.edu.pl": 1,
     "akademia.kalisz.pl": 1,
@@ -239808,6 +240106,7 @@
     "allsouls.qld.edu.au": 0,
     "allstatecareer.edu": 0,
     "allwetbeachwear.com": 1,
+    "alm-madeira.com": 1,
     "alma.edu": 0,
     "almaarifah.com": 1,
     "almaata.ac.id": 0,
@@ -240512,6 +240811,7 @@
     "atu.edu": 0,
     "atu.edu.gh": 0,
     "atu.edu.iq": 0,
+    "atu.edu.kz": 1,
     "atu.edu.tr": 0,
     "atu.ie": 0,
     "atuss.edu.rs": 0,
@@ -241309,6 +241609,7 @@
     "blc.edu.ba": 0,
     "blcu.edu.cn": 1,
     "bldedu.ac.in": 0,
+    "bldeuniversity.ac.in": 1,
     "blinn.edu": 0,
     "blivfaengselsbetjent.dk": 1,
     "blog-clg-jeanjaures.blogs.laclasse.com": 0,
@@ -241893,6 +242194,7 @@
     "campusleon.ugto.mx": 1,
     "campuspouille.fr": 0,
     "campussaintdenis.com": 0,
+    "campusterreetavenir.fr": 0,
     "campusterreetvie.mon-ent-occitanie.fr": 1,
     "campusterresdelaube.fr": 0,
     "campusvfx.com": 0,
@@ -243478,6 +243780,7 @@
     "cm.edu.pl": 1,
     "cm.umk.pl": 0,
     "cmb.ac.lk": 0,
+    "cmb.edu.pt": 0,
     "cmc.edu": 0,
     "cmc.edu.pk": 1,
     "cmc.edu.tw": 1,
@@ -245262,6 +245565,7 @@
     "dolphininstitute.in": 2,
     "dolto.college.ac-normandie.fr": 0,
     "dom.edu": 0,
+    "domainshop.lt": 1,
     "domalberto.edu.br": 0,
     "domc.tu.edu.np": 0,
     "domeinwebshop.nl": 2,
@@ -245516,6 +245820,7 @@
     "eafit.edu.co": 1,
     "eaglegatecollege.edu": 0,
     "eah-jena.de": 0,
+    "eaic.ac.ae": 1,
     "eal.dk": 1,
     "eam.edu.co": 0,
     "eamau.org": 0,
@@ -245527,6 +245832,7 @@
     "eapevreux.fr": 1,
     "earlhaig.ca": 1,
     "earlham.edu": 0,
+    "earthice.hi.is": 1,
     "eas.edu.pl": 1,
     "easp.es": 0,
     "east.iu.edu": 0,
@@ -245558,6 +245864,7 @@
     "eba-muenchen.de": 2,
     "eba.ufrj.br": 0,
     "ebabx.fr": 0,
+    "ebape.fgv.br": 1,
     "ebc.mx": 0,
     "ebcollege.net": 1,
     "ebeneza.nc": 0,
@@ -245593,6 +245900,7 @@
     "ecam.be": 0,
     "ecam.fr": 0,
     "ecas.cl": 1,
+    "ecati.ulusofona.pt": 0,
     "ecbg45.fr": 1,
     "ecbruz-sterblon.org": 1,
     "ecc.edu": 0,
@@ -246973,6 +247281,7 @@
     "euro-fh.de": 0,
     "euro.edu.pl": 1,
     "euroaula.com": 0,
+    "eurolinguas.pt": 1,
     "euronschool.eu": 0,
     "europa-uni.de": 0,
     "europainstitut.de": 0,
@@ -248084,6 +248393,7 @@
     "gerens.pe": 0,
     "gergovie-clermont.ent.auvergnerhonealpes.fr": 0,
     "germaine-tillion-thiers.ent.auvergnerhonealpes.fr": 1,
+    "germaine-tillion.mon-ent-occitanie.fr": 1,
     "german-uds.de": 0,
     "germanna.edu": 0,
     "germanschoolsydney.com": 0,
@@ -250041,6 +250351,7 @@
     "ieseg.fr": 1,
     "iesfafe.pt": 0,
     "iesp.edu.br": 0,
+    "iest.edu.mx": 1,
     "iesvns.com": 1,
     "iet-hoymille.fr": 0,
     "iet.be": 1,
@@ -250185,6 +250496,7 @@
     "iiits.in": 2,
     "iiitvadodara.ac.in": 0,
     "iik-strada.ac.id": 1,
+    "iik.ac.id": 1,
     "iilm.edu": 0,
     "iima.ac.in": 0,
     "iimcal.ac.in": 0,
@@ -251177,6 +251489,7 @@
     "itsoeh.edu.mx": 1,
     "itson.mx": 0,
     "itsta.edu.mx": 0,
+    "itsup.edu.ec": 1,
     "itszn.edu.mx": 1,
     "itt-tech.edu": 1,
     "itt-tech.info": 0,
@@ -251362,6 +251675,7 @@
     "jacques-monod-caen.college.ac-normandie.fr": 0,
     "jacques-offenbach.moncollege.valdemarne.fr": 1,
     "jacques-prevert.ecollege.haute-garonne.fr": 0,
+    "jacques-ruffie.mon-ent-occitanie.fr": 1,
     "jacquesbrel-lacourneuve.fr": 0,
     "jacquesbrel.arsene76.fr": 1,
     "jacquesemileblanche.arsene76.fr": 1,
@@ -252733,6 +253047,7 @@
     "ksu.edu.ua": 1,
     "ksu.kst.kz": 1,
     "ksu.kz": 1,
+    "ksu.lt": 1,
     "ksu.ru": 1,
     "ksucta.kg": 1,
     "ksukabba.edu.ng": 0,
@@ -252979,6 +253294,7 @@
     "laba.biz": 0,
     "laba.edu": 0,
     "labarimini.com": 0,
+    "labcom.ubi.pt": 0,
     "labelexcellence.ma": 1,
     "labette.edu": 0,
     "labi.edu": 0,
@@ -254148,6 +254464,7 @@
     "lyc58-colas.ac-dijon.fr": 1,
     "lycee-agricole-prive-tourville.fr": 0,
     "lycee-agricole-stflour.fr": 0,
+    "lycee-agricole-tulle.fr": 0,
     "lycee-alfredcostes.fr": 1,
     "lycee-alienor.fr": 0,
     "lycee-ampere41.com": 0,
@@ -256917,6 +257234,7 @@
     "ntcn.edu.tw": 1,
     "ntcpe.edu.tw": 1,
     "ntctc.edu.tw": 1,
+    "ntcu.edu.tw": 1,
     "nthu.edu.tw": 1,
     "nti.nl": 0,
     "nti.sci.eg": 0,
@@ -258229,6 +258547,8 @@
     "porte-oisans.ent.auvergnerhonealpes.fr": 0,
     "porterchester.edu": 0,
     "portervillecollege.edu": 0,
+    "portesdechartreuse.fr": 0,
+    "portesdechartreuse.org": 1,
     "posek.km.ua": 1,
     "post.edu": 0,
     "postech.ac.kr": 0,
@@ -259235,6 +259555,7 @@
     "s-vfu.ru": 1,
     "s.eduhk.hk": 1,
     "sa.edu": 2,
+    "sa.infn.it": 1,
     "sa.vu.lt": 0,
     "saa.edu": 1,
     "saada-uni.edu.ye": 1,
@@ -260757,6 +261078,7 @@
     "southmetrotafe.wa.edu.au": 0,
     "southmountaincc.edu": 1,
     "southplainscollege.edu": 0,
+    "southport.ac.uk": 0,
     "southseattle.edu": 0,
     "southside.edu": 1,
     "southtexasbarbercollege.net": 1,
@@ -261513,6 +261835,7 @@
     "sunchon.ac.kr": 1,
     "suncoastcc.qld.edu.au": 0,
     "sunderland.ac.uk": 0,
+    "sunderlandcollege.ac.uk": 0,
     "sungkyul.ac.kr": 1,
     "sungshin.ac.kr": 1,
     "suniv.ac.in": 0,
@@ -261795,6 +262118,7 @@
     "tabari.ac.ir": 0,
     "tabarly.paysdelaloire.e-lyco.fr": 0,
     "tabor.edu": 0,
+    "tabor.edu.au": 0,
     "tabriziau.ac.ir": 0,
     "tabrizu.ac.ir": 0,
     "tachibana-u.ac.jp": 1,
@@ -261871,6 +262195,7 @@
     "taoistcollege.org.sg": 0,
     "taos.unm.edu": 0,
     "tapee.ac.th": 0,
+    "tapmi.edu.in": 0,
     "tarc.edu.my": 0,
     "tarkioalumni.org": 0,
     "tarleton.edu": 0,
@@ -262116,6 +262441,7 @@
     "tezu.ernet.in": 1,
     "tezuka-gu.ac.jp": 1,
     "tezukayama-u.ac.jp": 1,
+    "tf.edu.tw": 1,
     "tf.hu": 0,
     "tf.uns.ac.rs": 0,
     "tfbern.ch": 0,
@@ -262325,6 +262651,7 @@
     "tkbf.hu": 0,
     "tkk.1gb.ua": 1,
     "tkl.edu.au": 0,
+    "tks.lt": 1,
     "tksu.ru": 0,
     "tkti.uz": 1,
     "tktk.ee": 0,
@@ -262646,6 +262973,7 @@
     "tsust.edu.tw": 1,
     "tsutmb.ru": 0,
     "tsuull.uz": 0,
+    "tsuyama-ct.ac.jp": 1,
     "tsvs.tc.edu.tw": 1,
     "tsvtc.com": 1,
     "tsvu.nic.in": 1,
@@ -264441,6 +264769,7 @@
     "unermb.edu.ve": 1,
     "unes.edu.mx": 0,
     "unesa.ac.id": 0,
+    "unesc.br": 0,
     "unesc.rct-sc.br": 2,
     "unescnet.br": 1,
     "unesco-ihe.org": 1,
@@ -264781,6 +265110,7 @@
     "unifran.br": 2,
     "unifran.edu.br": 1,
     "unifranz.edu.bo": 0,
+    "unifunec.edu.br": 0,
     "unig.br": 0,
     "uniga.ac.id": 0,
     "unigal.ac.id": 0,
@@ -266488,6 +266818,7 @@
     "utelvt.edu.ec": 0,
     "utem.cl": 0,
     "utem.edu.my": 1,
+    "utenos-kolegija.lt": 1,
     "utep.edu": 0,
     "utepsa.edu": 1,
     "uteq.edu.ec": 0,
@@ -266676,6 +267007,7 @@
     "uwaterloo.ca": 0,
     "uwb.edu": 0,
     "uwb.edu.pl": 1,
+    "uwb.lt": 1,
     "uwc.ac.za": 0,
     "uwc.edu": 1,
     "uwcad.it": 1,
@@ -266743,6 +267075,7 @@
     "val-cerou-cordes.mon-ent-occitanie.fr": 1,
     "val-de-saone.ent.auvergnerhonealpes.fr": 0,
     "val-de-senouire-paulhaguet.ent.auvergnerhonealpes.fr": 0,
+    "val-gelon.ent.auvergnerhonealpes.fr": 1,
     "val-oudon.anjou.e-lyco.fr": 2,
     "valahia.ro": 0,
     "valdaure.college.ac-normandie.fr": 1,
@@ -266943,6 +267276,7 @@
     "vincent-indy.ent.auvergnerhonealpes.fr": 0,
     "vincentdepaul.fr": 1,
     "vincentdepaul84.fr": 0,
+    "vinci-mayenne.paysdelaloire.e-lyco.fr": 0,
     "vinci.e-lyco.fr": 0,
     "vinci.ma": 1,
     "vinhuni.edu.vn": 1,
@@ -268197,7 +268531,7 @@
     "yoani.co.jp": 0,
     "yoec.edu": 0,
     "yofr.org": 0,
-    "yokkaichi-u.ac.jp": 1,
+    "yokkaichi-u.ac.jp": 2,
     "yokohama-art.ac.jp": 0,
     "yokohama-cu.ac.jp": 0,
     "yokohamahiranuma-h.pen-kanagawa.ed.jp": 1,
@@ -268261,7 +268595,7 @@
     "ytu.edu.cn": 1,
     "yu.ac.ir": 0,
     "yu.edu": 0,
-    "yu.edu.jo": 1,
+    "yu.edu.jo": 2,
     "yu.edu.sa": 0,
     "yuc.edu.sa": 1,
     "yudharta.ac.id": 0,
@@ -268325,7 +268659,7 @@
     "zefat.ac.il": 1,
     "zegu.ac.zw": 0,
     "zen.ac.jp": 0,
-    "zenius.net": 2,
+    "zenius.net": 3,
     "zeppelin-university.com": 0,
     "zeppelin-university.de": 1,
     "zetechcollege.com": 1,
@@ -268458,13 +268792,13 @@
     "skipped_service": 9,
     "unmapped": 0
   },
-  "last_run": "2026-12-30T15:53:08+00:00",
+  "last_run": "2026-12-30T18:48:32+00:00",
   "last_verify": {
     "added_active": 13,
-    "at": "2026-12-30 11:23 UTC",
+    "at": "2026-12-30 18:48 UTC",
     "pending_left": 0,
     "reverified": 15,
-    "validated": 43
+    "validated": 52
   },
   "moved": {
     "aambfs.org": "aambfs.edu.eg",
@@ -268488,6 +268822,7 @@
     "aiit.vic.edu.au": "aiit.edu.au",
     "ait.ie": "tus.ie",
     "ait.nsw.edu.au": "ait.edu.au",
+    "aitech.ac.jp": "ait.ac.jp",
     "aiu.edu.kz": "aiu.kz",
     "ajku.edu.pk": "uajk.edu.pk",
     "akademia.kalisz.pl": "uniwersytetkaliski.edu.pl",
@@ -268953,6 +269288,7 @@
     "iel.pl": "iel.lukasiewicz.gov.pl",
     "iemf.no": "iemr.no",
     "ieps-marche.be": "eafc-marche.be",
+    "iest.edu.mx": "anahuac.mx",
     "if-pan.krakow.pl": "if-pan.edu.pl",
     "ifaa-hochschule.de": "fitnessausbildung.de",
     "ifm-paris.com": "ifmparis.fr",
@@ -269283,6 +269619,7 @@
     "portal.pwr.wroc.pl": "pwr.edu.pl",
     "portal.savonia.fi": "login.microsoftonline.com",
     "portal.ufcg.edu.br": "gov.br",
+    "portesdechartreuse.org": "portesdechartreuse.fr",
     "ppo-opleidingen.nl": "rug.nl",
     "pps.k12.pa.us": "pghschools.org",
     "ppwsz.edu.pl": "ans-nt.edu.pl",
@@ -269446,6 +269783,7 @@
     "tiei.ru": "mpa71.ru",
     "tilburguniversity.nl": "tilburguniversity.edu",
     "tiu-edu.uz": "turan-edu.uz",
+    "tks.lt": "domainshop.lt",
     "tmo.nl": "calderacademie.nl",
     "tnmcnair.com": "magnum188plus.com",
     "toledo.br": "unitoledo.br",
