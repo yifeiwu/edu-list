@@ -1,36 +1,36 @@
 # Edu-Domains — Run Summary
 
-_Generated 2026-12-31 18:30 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
+_Generated 2026-12-31 21:06 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
 
 ## Totals
 
-- Domains tracked: **29667** across **210** countries
-- Active: **15887** (54%) · Inaccessible: **13780** (46%)
-- Pending queue: **31** unvalidated candidates
-- Known registration age: **12832** domains (median 20 yrs)
+- Domains tracked: **29700** across **210** countries
+- Active: **15909** (54%) · Inaccessible: **13791** (46%)
+- Pending queue: **0** unvalidated candidates
+- Known registration age: **12850** domains (median 20 yrs)
 
 ## Last runs
 
-- Verify (2026-12-31 14:45 UTC): validated 45, +14 Active, re-verified 15, pending left 0
+- Verify (2026-12-31 21:06 UTC): validated 48, +22 Active, re-verified 15, pending left 0
 - Curate (2026-12-31 18:30 UTC): 10695 raw candidates, 31 queued, 51 re-cited
 
 ## Countries (top 15 by size)
 
 | country | total | Active | Inaccessible |
 |---|---|---|---|
-| US | 5111 | 3803 | 1308 |
-| FR | 4795 | 2318 | 2477 |
+| US | 5115 | 3806 | 1309 |
+| FR | 4799 | 2320 | 2479 |
 | CN | 1519 | 168 | 1351 |
-| IN | 1169 | 696 | 473 |
+| IN | 1170 | 697 | 473 |
 | JP | 1118 | 326 | 792 |
 | ID | 873 | 534 | 339 |
-| AU | 802 | 591 | 211 |
+| AU | 806 | 593 | 213 |
 | DE | 801 | 463 | 338 |
 | RU | 688 | 283 | 405 |
 | BR | 686 | 363 | 323 |
 | UA | 614 | 272 | 342 |
 | PL | 507 | 188 | 319 |
-| GB | 449 | 259 | 190 |
+| GB | 451 | 260 | 191 |
 | ES | 434 | 277 | 157 |
 | MX | 426 | 232 | 194 |
 
@@ -38,13 +38,13 @@ _Generated 2026-12-31 18:30 UTC. Full per-country table: [data/countries/INDEX.m
 
 | reason | count |
 |---|---|
-| `http-2xx-html` | 15892 |
-| `unreachable-dns` | 3874 |
+| `http-2xx-html` | 15914 |
+| `unreachable-dns` | 3875 |
 | `fetch-error:ConnectTimeout` | 1892 |
-| `low-confidence:http-2xx-html` | 1672 |
-| `fetch-error:ConnectionError` | 1542 |
-| `fetch-error:SSLError` | 1246 |
-| `http-403` | 1245 |
+| `low-confidence:http-2xx-html` | 1674 |
+| `fetch-error:ConnectionError` | 1543 |
+| `fetch-error:SSLError` | 1248 |
+| `http-403` | 1247 |
 | `empty-body` | 280 |
 | `http-500` | 176 |
 | `fetch-error:ReadTimeout` | 159 |
@@ -53,11 +53,11 @@ _Generated 2026-12-31 18:30 UTC. Full per-country table: [data/countries/INDEX.m
 
 ## Freshness
 
-- Verified in last 30 days: **4670** (16%)
-- Older than 90 days: **4373** (oldest check 2026-09-16)
+- Verified in last 30 days: **4718** (16%)
+- Older than 90 days: **4358** (oldest check 2026-09-16)
 - Archived chronic failures (re-check paused): **4**
-- Retired, no DNS record (`unreachable-dns`): **3874**
-- Moved pointers (old domain → new): **1238**
+- Retired, no DNS record (`unreachable-dns`): **3875**
+- Moved pointers (old domain → new): **1240**
 
 ## Alerts
 
@@ -76,7 +76,7 @@ _Generated 2026-12-31 18:30 UTC. Full per-country table: [data/countries/INDEX.m
 - ⚠ `TJ`: low Active rate 2/8 (25%) — check for blocks/stale sources
 - ⚠ `TW`: low Active rate 29/180 (16%) — check for blocks/stale sources
 - ⚠ `VA`: low Active rate 2/10 (20%) — check for blocks/stale sources
-- ⚠ `XX`: 300 unmapped countries — expand `suffix_country` or fix source ISO
+- ⚠ `XX`: 302 unmapped countries — expand `suffix_country` or fix source ISO
 
 ## Pipelines
 
