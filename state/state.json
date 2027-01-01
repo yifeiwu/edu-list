@@ -7401,6 +7401,11 @@
       "confidence": 40,
       "reason": "moved-to:www-formula.ru"
     },
+    "asq.org": {
+      "code": 403,
+      "confidence": 5,
+      "reason": "http-403"
+    },
     "asre.nl": {
       "code": 200,
       "confidence": 60,
@@ -8640,6 +8645,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+    },
+    "aust.edu.pk": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "aust.edu.sy": {
       "code": 200,
@@ -36371,6 +36381,16 @@
       "confidence": 0,
       "reason": "unreachable-dns"
     },
+    "en.zjczxy.cn": {
+      "code": 403,
+      "confidence": 5,
+      "reason": "http-403"
+    },
+    "en.zjpc.net.cn": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "unreachable-dns"
+    },
     "en.zust.edu.cn": {
       "code": 200,
       "confidence": 50,
@@ -36755,6 +36775,11 @@
       "code": 200,
       "confidence": 50,
       "reason": "http-2xx-html+edu-keywords+trusted-suffix"
+    },
+    "eng.pskgu.ru": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:SSLError"
     },
     "eng.rmutt.ac.th": {
       "code": 0,
@@ -40637,6 +40662,11 @@
       "reason": "low-confidence:http-2xx-html+trusted-suffix+substantial-content+non-educational-content"
     },
     "euroaula.com": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
+    "eurocollege.nl": {
       "code": 200,
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
@@ -53471,6 +53501,11 @@
       "confidence": 100,
       "reason": "http-2xx-html+multi-source+schema.org-edu+edu-keywords+structure+substantial-content"
     },
+    "hsph.edu.vn": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "unreachable-dns"
+    },
     "hsr.ch": {
       "code": 0,
       "confidence": 0,
@@ -64186,6 +64221,11 @@
       "confidence": 0,
       "reason": "unreachable-dns"
     },
+    "jjxy.cn": {
+      "code": 403,
+      "confidence": 5,
+      "reason": "http-403"
+    },
     "jjxy.ujs.edu.cn": {
       "code": 200,
       "confidence": 40,
@@ -66745,6 +66785,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix+substantial-content"
+    },
+    "ke.hu": {
+      "code": 200,
+      "confidence": 40,
+      "reason": "moved-to:uni-mate.hu"
     },
     "kea.dk": {
       "code": 200,
@@ -74290,6 +74335,11 @@
       "code": 200,
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
+    "loodswezen.nl": {
+      "code": 200,
+      "confidence": 40,
+      "reason": "low-confidence:http-2xx-html+structure+substantial-content"
     },
     "lorainccc.edu": {
       "code": 0,
@@ -86651,6 +86701,11 @@
       "confidence": 40,
       "reason": "low-confidence:http-2xx-html+edu-keywords"
     },
+    "nbpt.edu.cn": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "unreachable-dns"
+    },
     "nbs.de": {
       "code": 200,
       "confidence": 60,
@@ -92233,8 +92288,8 @@
     },
     "ohu-u.ac.jp": {
       "code": 200,
-      "confidence": 80,
-      "reason": "http-2xx-html+multi-source+edu-keywords+structure"
+      "confidence": 100,
+      "reason": "http-2xx-html+multi-source+schema.org-edu+edu-keywords+structure"
     },
     "ohu.edu.tr": {
       "code": 200,
@@ -97043,8 +97098,8 @@
     },
     "poole.ed.jp": {
       "code": 200,
-      "confidence": 60,
-      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+      "confidence": 50,
+      "reason": "http-2xx-html+edu-keywords+structure"
     },
     "pop-to.rnp.br": {
       "code": 0,
@@ -105836,6 +105891,11 @@
       "confidence": 0,
       "reason": "unreachable-dns"
     },
+    "sdo-hogeschool.nl": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
     "sdpc.edu.cn": {
       "code": 0,
       "confidence": 0,
@@ -107795,6 +107855,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix+substantial-content"
+    },
+    "shupl.edu.cn": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "unreachable-dns"
     },
     "shutcm.edu.cn": {
       "code": 0,
@@ -111635,6 +111700,16 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+    },
+    "stc-group.nl": {
+      "code": 200,
+      "confidence": 40,
+      "reason": "moved-to:stc.nl"
+    },
+    "stc.nl": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "stc.nsw.edu.au": {
       "code": 200,
@@ -117436,6 +117511,11 @@
       "confidence": 70,
       "reason": "http-2xx-html+multi-source+edu-keywords"
     },
+    "thim.nl": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
+    },
     "think.edu.au": {
       "code": 200,
       "confidence": 100,
@@ -117980,6 +118060,11 @@
       "code": 200,
       "confidence": 90,
       "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix+substantial-content"
+    },
+    "tjus.edu.cn": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "unreachable-dns"
     },
     "tjut.edu.cn": {
       "code": 0,
@@ -127436,6 +127521,11 @@
       "confidence": 5,
       "reason": "http-403"
     },
+    "umpp.ac.id": {
+      "code": 200,
+      "confidence": 50,
+      "reason": "http-2xx-html+edu-keywords+trusted-suffix"
+    },
     "umpqua.edu": {
       "code": 200,
       "confidence": 100,
@@ -135135,6 +135225,11 @@
       "code": 200,
       "confidence": 60,
       "reason": "http-2xx-html+edu-keywords+trusted-suffix+substantial-content"
+    },
+    "unusida.ac.id": {
+      "code": 200,
+      "confidence": 60,
+      "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "unusumbar.ac.id": {
       "code": 200,
@@ -148176,6 +148271,11 @@
       "confidence": 0,
       "reason": "unreachable-dns"
     },
+    "zfc.edu.cn": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
+    },
     "zfh.ch": {
       "code": 200,
       "confidence": 40,
@@ -148286,6 +148386,16 @@
       "confidence": 50,
       "reason": "http-2xx-html+edu-keywords+trusted-suffix"
     },
+    "zjams.com.cn": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "unreachable-dns"
+    },
+    "zjbti.net.cn": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "unreachable-dns"
+    },
     "zjdfc.com": {
       "code": 0,
       "confidence": 0,
@@ -148312,6 +148422,11 @@
       "reason": "unreachable-dns"
     },
     "zjiet.edu.cn": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
+    },
+    "zjipc.com": {
       "code": 0,
       "confidence": 0,
       "reason": "fetch-error:ConnectTimeout"
@@ -148365,6 +148480,11 @@
       "code": 0,
       "confidence": 0,
       "reason": "fetch-error:ConnectionError"
+    },
+    "zjtongji.edu.cn": {
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
     },
     "zju.edu.cn": {
       "code": 0,
@@ -151024,6 +151144,9 @@
     "en.wzu.edu.cn": {
       "at": "2026-10-14"
     },
+    "en.zjpc.net.cn": {
+      "at": "2027-01-01"
+    },
     "enah.edu.mx": {
       "at": "2026-12-25"
     },
@@ -152571,6 +152694,9 @@
     },
     "hsc.colorado.edu": {
       "at": "2026-10-07"
+    },
+    "hsph.edu.vn": {
+      "at": "2027-01-01"
     },
     "hssu.edu": {
       "at": "2026-10-07"
@@ -155191,6 +155317,9 @@
     "nbchs.net": {
       "at": "2026-10-07"
     },
+    "nbpt.edu.cn": {
+      "at": "2027-01-01"
+    },
     "nbt.edu.cn": {
       "at": "2026-10-27"
     },
@@ -156943,6 +157072,9 @@
     "shukutoku.ac.jp": {
       "at": "2026-10-07"
     },
+    "shupl.edu.cn": {
+      "at": "2027-01-01"
+    },
     "shutcm.edu.cn": {
       "at": "2026-10-07"
     },
@@ -157857,6 +157989,9 @@
     },
     "tju.edu": {
       "at": "2026-10-07"
+    },
+    "tjus.edu.cn": {
+      "at": "2027-01-01"
     },
     "tjut.edu.cn": {
       "at": "2026-10-07"
@@ -160317,6 +160452,12 @@
     },
     "zime.edu.cn": {
       "at": "2026-10-19"
+    },
+    "zjams.com.cn": {
+      "at": "2027-01-01"
+    },
+    "zjbti.net.cn": {
+      "at": "2027-01-01"
     },
     "zjff.net": {
       "at": "2026-10-07"
@@ -164493,6 +164634,7 @@
       "reg": "",
       "ts": "2026-09-30"
     },
+    "asq.org": "1996-09-11",
     "asre.nl": "2001-03-30",
     "assa.edu.au": {
       "reg": "",
@@ -165127,6 +165269,10 @@
     },
     "aust.edu.lb": "2008-12-03",
     "aust.edu.ng": "2009-05-13",
+    "aust.edu.pk": {
+      "reg": "",
+      "ts": "2027-01-01"
+    },
     "aust.edu.sy": {
       "reg": "",
       "ts": "2026-11-20"
@@ -180471,6 +180617,14 @@
       "reg": "",
       "ts": "2026-10-14"
     },
+    "en.zjczxy.cn": {
+      "reg": "",
+      "ts": "2027-01-01"
+    },
+    "en.zjpc.net.cn": {
+      "reg": "",
+      "ts": "2027-01-01"
+    },
     "en.zust.edu.cn": {
       "reg": "",
       "ts": "2026-10-15"
@@ -180733,6 +180887,10 @@
     "eng.nptu.edu.tw": {
       "reg": "",
       "ts": "2026-12-20"
+    },
+    "eng.pskgu.ru": {
+      "reg": "",
+      "ts": "2027-01-01"
     },
     "eng.rmutt.ac.th": {
       "reg": "",
@@ -182834,6 +182992,7 @@
     },
     "euro.edu.pl": "2022-12-26",
     "euroaula.com": "1998-05-12",
+    "eurocollege.nl": "1999-02-15",
     "eurolinguas.pt": {
       "reg": "",
       "ts": "2026-12-30"
@@ -190176,6 +190335,10 @@
       "reg": "",
       "ts": "2026-10-02"
     },
+    "hsph.edu.vn": {
+      "reg": "",
+      "ts": "2027-01-01"
+    },
     "hsr.ch": {
       "reg": "",
       "ts": "2026-10-02"
@@ -196056,6 +196219,10 @@
       "reg": "",
       "ts": "2026-10-09"
     },
+    "jjxy.cn": {
+      "reg": "",
+      "ts": "2027-01-01"
+    },
     "jjxy.ujs.edu.cn": {
       "reg": "",
       "ts": "2026-10-18"
@@ -197545,6 +197712,10 @@
       "ts": "2026-12-18"
     },
     "kduniv.ac.kr": "2014-05-07",
+    "ke.hu": {
+      "reg": "",
+      "ts": "2027-01-01"
+    },
     "kea.dk": {
       "reg": "",
       "ts": "2026-12-02"
@@ -201644,6 +201815,7 @@
     "longneckssportsgrillrichwood.com": "2023-09-13",
     "longwood.edu": "2000-04-28",
     "lons-mancy.fr": "2007-01-24",
+    "loodswezen.nl": "1997-01-12",
     "lorainccc.edu": "1996-05-20",
     "loras.edu": "1992-07-23",
     "lorca-saintdenis.webcollege.seinesaintdenis.fr": {
@@ -207974,6 +208146,10 @@
       "reg": "",
       "ts": "2026-11-11"
     },
+    "nbpt.edu.cn": {
+      "reg": "",
+      "ts": "2027-01-01"
+    },
     "nbs.de": {
       "reg": "",
       "ts": "2026-10-10"
@@ -210844,7 +211020,7 @@
     },
     "ohkagakuen-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-01"
     },
     "ohlone.edu": "2002-01-08",
     "ohmae.ac.jp": {
@@ -210875,7 +211051,7 @@
     },
     "ohu-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-01"
     },
     "ohu.edu.tr": {
       "reg": "",
@@ -210897,11 +211073,11 @@
     "oikosuniversity.org": "2008-04-09",
     "oist.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-01"
     },
     "oit.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-01"
     },
     "oit.edu": "1996-11-16",
     "oita-med.ac.jp": {
@@ -210910,7 +211086,7 @@
     },
     "oita-nhs.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-01"
     },
     "oita-pjc.ac.jp": {
       "reg": "",
@@ -210948,7 +211124,7 @@
     },
     "oka-pu.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-01"
     },
     "okan.edu.tr": {
       "reg": "",
@@ -211330,7 +211506,7 @@
     },
     "osaka-gaidai.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-01"
     },
     "osaka-geidai.ac.jp": {
       "reg": "",
@@ -211346,7 +211522,7 @@
     },
     "osaka-kyoiku.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-01"
     },
     "osaka-med.ac.jp": {
       "reg": "",
@@ -211358,7 +211534,7 @@
     },
     "osaka-sandai.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-01"
     },
     "osaka-shoin.ac.jp": {
       "reg": "",
@@ -211378,7 +211554,7 @@
     },
     "osakac.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-01"
     },
     "osakafu-u.ac.jp": {
       "reg": "",
@@ -211484,7 +211660,7 @@
     },
     "otaru-uc.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-01"
     },
     "otc.edu": "2002-01-25",
     "otcollege.net": "2016-02-17",
@@ -212558,7 +212734,7 @@
     },
     "philadelphia.edu.jo": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-01"
     },
     "philander.edu": "1994-01-19",
     "philau.edu": "1998-06-05",
@@ -213370,7 +213546,7 @@
     },
     "poole.ed.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-01"
     },
     "pop-to.rnp.br": "1996-01-01",
     "popakademie.de": {
@@ -217715,6 +217891,7 @@
       "reg": "",
       "ts": "2026-09-22"
     },
+    "sdo-hogeschool.nl": "2018-09-19",
     "sdpc.edu.cn": {
       "reg": "",
       "ts": "2026-10-17"
@@ -218821,6 +218998,10 @@
     "shumei-u.ac.jp": {
       "reg": "",
       "ts": "2026-12-31"
+    },
+    "shupl.edu.cn": {
+      "reg": "",
+      "ts": "2027-01-01"
     },
     "shutcm.edu.cn": {
       "reg": "",
@@ -220778,6 +220959,8 @@
       "reg": "",
       "ts": "2026-09-14"
     },
+    "stc-group.nl": "2002-07-25",
+    "stc.nl": "1986-08-30",
     "stc.nsw.edu.au": {
       "reg": "",
       "ts": "2026-10-11"
@@ -223756,6 +223939,7 @@
       "ts": "2026-09-23"
     },
     "thierryschool.org": "2000-12-17",
+    "thim.nl": "1999-06-10",
     "think.edu.au": {
       "reg": "",
       "ts": "2026-09-14"
@@ -224076,6 +224260,10 @@
     "tjufe.edu.cn": {
       "reg": "",
       "ts": "2026-09-22"
+    },
+    "tjus.edu.cn": {
+      "reg": "",
+      "ts": "2027-01-01"
     },
     "tjut.edu.cn": {
       "reg": "",
@@ -229419,6 +229607,10 @@
       "ts": "2026-09-19"
     },
     "umpo.ac.id": "2009-06-04",
+    "umpp.ac.id": {
+      "reg": "",
+      "ts": "2027-01-01"
+    },
     "umpqua.edu": "2002-01-09",
     "umpr.ac.id": "2020-11-19",
     "umpri.ac.id": "2019-10-21",
@@ -233315,6 +233507,10 @@
       "ts": "2026-09-28"
     },
     "unusa.ac.id": "2013-07-22",
+    "unusida.ac.id": {
+      "reg": "",
+      "ts": "2027-01-01"
+    },
     "unusumbar.ac.id": "2021-02-22",
     "unv-ebolowa.cm": "2026-01-16",
     "unva.cz": "2026-02-12",
@@ -240308,6 +240504,10 @@
       "reg": "",
       "ts": "2026-10-23"
     },
+    "zfc.edu.cn": {
+      "reg": "",
+      "ts": "2027-01-01"
+    },
     "zfh.ch": {
       "reg": "",
       "ts": "2026-10-24"
@@ -240390,6 +240590,14 @@
       "reg": "",
       "ts": "2026-10-15"
     },
+    "zjams.com.cn": {
+      "reg": "",
+      "ts": "2027-01-01"
+    },
+    "zjbti.net.cn": {
+      "reg": "",
+      "ts": "2027-01-01"
+    },
     "zjdfc.com": "2001-03-16",
     "zjfc.edu.cn": {
       "reg": "",
@@ -240408,6 +240616,7 @@
       "reg": "",
       "ts": "2026-10-19"
     },
+    "zjipc.com": "2002-03-05",
     "zjitc.net": "2000-07-03",
     "zjj.jsu.edu.cn": {
       "reg": "",
@@ -240441,6 +240650,10 @@
     "zjtie.edu.cn": {
       "reg": "",
       "ts": "2026-10-19"
+    },
+    "zjtongji.edu.cn": {
+      "reg": "",
+      "ts": "2027-01-01"
     },
     "zju.edu.cn": {
       "reg": "",
@@ -242176,6 +242389,7 @@
     "aspira.hr": 0,
     "aspkat.edu.pl": 1,
     "aspu.ru": 1,
+    "asq.org": 1,
     "asre.nl": 0,
     "assa.edu.au": 1,
     "assabet.org": 0,
@@ -242424,6 +242638,7 @@
     "aust.edu.cn": 1,
     "aust.edu.lb": 0,
     "aust.edu.ng": 0,
+    "aust.edu.pk": 0,
     "aust.edu.sy": 1,
     "austicaonline.com": 0,
     "austin.edu.au": 0,
@@ -247970,6 +248185,8 @@
     "en.wikipedia.org": 1,
     "en.wxc.edu.cn": 1,
     "en.wzu.edu.cn": 1,
+    "en.zjczxy.cn": 1,
+    "en.zjpc.net.cn": 1,
     "en.zust.edu.cn": 0,
     "ena.bi": 3,
     "ena.dz": 1,
@@ -248047,6 +248264,7 @@
     "eng.ncfu.ru": 1,
     "eng.nncf.kz": 0,
     "eng.nptu.edu.tw": 0,
+    "eng.pskgu.ru": 1,
     "eng.rmutt.ac.th": 1,
     "eng.ruc.su": 1,
     "eng.singidunum.ac.rs": 0,
@@ -248824,6 +249042,7 @@
     "euro-fh.de": 0,
     "euro.edu.pl": 1,
     "euroaula.com": 0,
+    "eurocollege.nl": 0,
     "eurolinguas.pt": 1,
     "euronschool.eu": 0,
     "europa-uni.de": 0,
@@ -251390,6 +251609,7 @@
     "hsjy.pte.sh.cn": 1,
     "hsleiden.nl": 1,
     "hslu.ch": 0,
+    "hsph.edu.vn": 1,
     "hsr.ch": 1,
     "hssu.edu": 1,
     "hst.mit.edu": 0,
@@ -253533,6 +253753,7 @@
     "jju.edu.cn": 1,
     "jju.edu.et": 2,
     "jjvu.jx.cn": 1,
+    "jjxy.cn": 1,
     "jjxy.ujs.edu.cn": 1,
     "jkajyo.ac.jp": 1,
     "jkkniu.edu.bd": 0,
@@ -254045,6 +254266,7 @@
     "kdu.md": 0,
     "kdums.edu.ng": 0,
     "kduniv.ac.kr": 0,
+    "ke.hu": 1,
     "kea.dk": 1,
     "kean.edu": 0,
     "kec.edu.np": 1,
@@ -255554,6 +255776,7 @@
     "longneckssportsgrillrichwood.com": 0,
     "longwood.edu": 0,
     "lons-mancy.fr": 0,
+    "loodswezen.nl": 1,
     "lorainccc.edu": 1,
     "loras.edu": 0,
     "lorca-saintdenis.webcollege.seinesaintdenis.fr": 1,
@@ -258026,6 +258249,7 @@
     "nbcelearning.difesa.it": 1,
     "nbchs.net": 1,
     "nbgym.dk": 1,
+    "nbpt.edu.cn": 1,
     "nbs.de": 0,
     "nbs.edu.cn": 3,
     "nbsmahavidyalaya.org": 1,
@@ -259107,7 +259331,7 @@
     "odu.edu.tr": 1,
     "oduduwauniversity.edu.ng": 1,
     "odysseyschool.com": 0,
-    "oecu.jp": 1,
+    "oecu.jp": 2,
     "oesd.wednet.edu": 1,
     "offagrams.org": 1,
     "oficinadeposgrado.uca.es": 0,
@@ -259164,7 +259388,7 @@
     "ojc.edu": 1,
     "ojiyani-h.nein.ed.jp": 1,
     "ok.ubc.ca": 0,
-    "oka-pu.ac.jp": 1,
+    "oka-pu.ac.jp": 2,
     "okan.edu.tr": 0,
     "okanagan.bc.ca": 2,
     "okanagancollege.ca": 0,
@@ -259300,14 +259524,14 @@
     "osaka-c.ed.jp": 1,
     "osaka-cu.ac.jp": 1,
     "osaka-dent.ac.jp": 1,
-    "osaka-gaidai.ac.jp": 1,
+    "osaka-gaidai.ac.jp": 2,
     "osaka-geidai.ac.jp": 1,
     "osaka-gu.ac.jp": 1,
     "osaka-hsu.ac.jp": 1,
     "osaka-kyoiku.ac.jp": 0,
     "osaka-med.ac.jp": 1,
     "osaka-ohtani.ac.jp": 0,
-    "osaka-sandai.ac.jp": 1,
+    "osaka-sandai.ac.jp": 2,
     "osaka-shoin.ac.jp": 1,
     "osaka-u.ac.jp": 2,
     "osaka-ue.ac.jp": 1,
@@ -260103,7 +260327,7 @@
     "pontificia.edu.mx": 0,
     "pontoto4d.com": 2,
     "pontotoctech.edu": 0,
-    "poole.ac.jp": 1,
+    "poole.ac.jp": 2,
     "poole.ed.jp": 0,
     "pop-to.rnp.br": 1,
     "popakademie.de": 0,
@@ -261863,6 +262087,7 @@
     "sdmu.edu.cn": 2,
     "sdmuniversity.edu.in": 0,
     "sdnu.edu.cn": 1,
+    "sdo-hogeschool.nl": 0,
     "sdpc.edu.cn": 1,
     "sdpei.edu.cn": 1,
     "sdpu.edu.cn": 1,
@@ -262255,6 +262480,7 @@
     "shukugawa-c.ac.jp": 0,
     "shukutoku.ac.jp": 1,
     "shumei-u.ac.jp": 0,
+    "shupl.edu.cn": 1,
     "shutcm.edu.cn": 1,
     "shxj.edu.cn": 1,
     "shxx.whu.edu.cn": 2,
@@ -263023,6 +263249,8 @@
     "stbonifacehospital.ca": 0,
     "stbrendans.qld.edu.au": 0,
     "stbrigids.wa.edu.au": 0,
+    "stc-group.nl": 1,
+    "stc.nl": 0,
     "stc.nsw.edu.au": 0,
     "stc.wa.edu.ai": 1,
     "stcatherine.dcdsb.ca": 0,
@@ -264183,6 +264411,7 @@
     "thh-friedensau.de": 0,
     "thi.de": 0,
     "thierryschool.org": 0,
+    "thim.nl": 0,
     "think.edu.au": 0,
     "thiqaruni.org": 0,
     "thjh.tp.edu.tw": 1,
@@ -264292,6 +264521,7 @@
     "tju.edu.cn": 0,
     "tju.edu.tr": 1,
     "tjufe.edu.cn": 0,
+    "tjus.edu.cn": 1,
     "tjut.edu.cn": 1,
     "tkbf.hu": 0,
     "tkk.1gb.ua": 1,
@@ -266183,6 +266413,7 @@
     "umpar.ac.id": 0,
     "umpi.maine.edu": 1,
     "umpo.ac.id": 1,
+    "umpp.ac.id": 0,
     "umpqua.edu": 0,
     "umpr.ac.id": 0,
     "umpri.ac.id": 1,
@@ -267723,6 +267954,7 @@
     "unuja.ac.id": 0,
     "unum.edu.mx": 1,
     "unusa.ac.id": 0,
+    "unusida.ac.id": 0,
     "unusumbar.ac.id": 0,
     "unv-ebolowa.cm": 0,
     "unva.cz": 2,
@@ -270331,6 +270563,7 @@
     "zetechcollege.com": 1,
     "zewailcity.edu.eg": 1,
     "zfau.cn": 1,
+    "zfc.edu.cn": 1,
     "zfh.ch": 1,
     "zg.ch": 0,
     "zgdjxy.org.cn": 1,
@@ -270353,12 +270586,15 @@
     "zipsites7b.com": 1,
     "zitacuaro.tecnm.mx": 1,
     "zj.njust.edu.cn": 0,
+    "zjams.com.cn": 1,
+    "zjbti.net.cn": 1,
     "zjdfc.com": 1,
     "zjfc.edu.cn": 2,
     "zjff.net": 1,
     "zjgsu.edu.cn": 2,
     "zjhzu.edu.cn": 1,
     "zjiet.edu.cn": 1,
+    "zjipc.com": 1,
     "zjitc.net": 1,
     "zjj.jsu.edu.cn": 1,
     "zjjcxy.cn": 1,
@@ -270369,6 +270605,7 @@
     "zjou.edu.cn": 2,
     "zjsru.edu.cn": 1,
     "zjtie.edu.cn": 1,
+    "zjtongji.edu.cn": 1,
     "zju.edu.cn": 5,
     "zjut.edu.cn": 1,
     "zjvcc.edu.cn": 1,
@@ -270458,13 +270695,13 @@
     "skipped_service": 9,
     "unmapped": 0
   },
-  "last_run": "2027-01-01T16:32:19+00:00",
+  "last_run": "2027-01-01T17:53:16+00:00",
   "last_verify": {
-    "added_active": 11,
-    "at": "2027-01-01 09:51 UTC",
+    "added_active": 7,
+    "at": "2027-01-01 17:53 UTC",
     "pending_left": 0,
     "reverified": 15,
-    "validated": 43
+    "validated": 39
   },
   "moved": {
     "aambfs.org": "aambfs.edu.eg",
@@ -271064,6 +271301,7 @@
     "kbocc.org": "businessbrokerfinder.us.com",
     "kbuapa.kharkov.ua": "casinowin.com.ua",
     "kdu.edu.et": "uok.edu.et",
+    "ke.hu": "uni-mate.hu",
     "kea.dk": "ek.dk",
     "keller.edu": "devry.edu",
     "kendall.edu": "nl.edu",
@@ -271399,6 +271637,7 @@
     "st-ambroise.org": "assomption-chambery.org",
     "st-jean02.org": "saintjeanetlacroix.fr",
     "st-joseph-la-guerche.org": "sites.google.com",
+    "stc-group.nl": "stc.nl",
     "stikesrsanwarmedika.ac.id": "uam.ac.id",
     "stjo-chateaubriant.com": "stjo-chateaubriant.fr",
     "strategix.com.au": "strategix.edu.au",
