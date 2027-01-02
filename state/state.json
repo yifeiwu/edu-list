@@ -52022,9 +52022,9 @@
       "reason": "http-2xx-html+multi-source+edu-keywords+trusted-suffix+substantial-content"
     },
     "hiu.ac.jp": {
-      "code": 200,
-      "confidence": 90,
-      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
     },
     "hiu.edu": {
       "code": 200,
@@ -65388,8 +65388,8 @@
     },
     "just.edu.jo": {
       "code": 200,
-      "confidence": 90,
-      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+      "confidence": 40,
+      "reason": "low-confidence:http-2xx-html+multi-source+trusted-suffix+non-educational-content"
     },
     "just.edu.tw": {
       "code": 0,
@@ -66097,9 +66097,9 @@
       "reason": "http-2xx-html+edu-keywords+structure+substantial-content"
     },
     "kanto-gakuen.ac.jp": {
-      "code": 0,
-      "confidence": 0,
-      "reason": "fetch-error:ConnectTimeout"
+      "code": 200,
+      "confidence": 80,
+      "reason": "http-2xx-html+multi-source+edu-keywords+structure"
     },
     "kanto-gakuin.ac.jp": {
       "code": 0,
@@ -66427,9 +66427,9 @@
       "reason": "fetch-error:SSLError"
     },
     "kau.kz": {
-      "code": 200,
-      "confidence": 90,
-      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
     },
     "kau.se": {
       "code": 200,
@@ -66562,9 +66562,9 @@
       "reason": "fetch-error:ConnectionError"
     },
     "kaznu.kz": {
-      "code": 0,
-      "confidence": 0,
-      "reason": "fetch-error:SSLError"
+      "code": 200,
+      "confidence": 10,
+      "reason": "moved-meta:farabi.university"
     },
     "kaznui.kz": {
       "code": 500,
@@ -68807,9 +68807,9 @@
       "reason": "unreachable-dns"
     },
     "kogakkan-u.ac.jp": {
-      "code": 0,
-      "confidence": 0,
-      "reason": "fetch-error:SSLError"
+      "code": 200,
+      "confidence": 90,
+      "reason": "http-2xx-html+multi-source+edu-keywords+structure+substantial-content"
     },
     "kogakuin.ac.jp": {
       "code": 0,
@@ -69774,7 +69774,7 @@
     "ksu.kz": {
       "code": 0,
       "confidence": 0,
-      "reason": "fetch-error:ConnectTimeout"
+      "reason": "fetch-error:ConnectionError"
     },
     "ksu.lt": {
       "code": 403,
@@ -70567,9 +70567,9 @@
       "reason": "http-2xx-html+edu-keywords+structure"
     },
     "kwassui.ac.jp": {
-      "code": 200,
-      "confidence": 80,
-      "reason": "http-2xx-html+multi-source+edu-keywords+structure"
+      "code": 0,
+      "confidence": 0,
+      "reason": "fetch-error:ConnectTimeout"
     },
     "kwasu.edu.ng": {
       "code": 200,
@@ -189625,7 +189625,7 @@
     },
     "hit.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "hit.ac.zw": {
       "reg": "",
@@ -189654,7 +189654,7 @@
     },
     "hiu.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "hiu.edu": "1997-06-03",
     "hiu.edu.cn": {
@@ -189691,7 +189691,7 @@
     },
     "hju.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "hju.net.cn": {
       "reg": "",
@@ -189710,7 +189710,7 @@
     "hkchse.org": "2004-05-19",
     "hkg.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "hkkk.fi": "2010-03-21",
     "hkmu.ac.tz": "2009-07-24",
@@ -190097,7 +190097,7 @@
     },
     "hokuriku-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "hokurikugakuin.ac.jp": {
       "reg": "",
@@ -190109,7 +190109,7 @@
     },
     "hokuyakudai.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "holar.is": "1999-03-31",
     "holbein-gymnasium.de": {
@@ -190250,7 +190250,7 @@
     "hoseo.ac.kr": "1996-05-19",
     "hoshi.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "hospitalitaliano.edu.ar": {
       "reg": "",
@@ -190819,7 +190819,7 @@
     },
     "hu.edu.jo": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "hu.edu.lb": {
       "reg": "",
@@ -191665,7 +191665,7 @@
     },
     "ibaraki.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "ibat.ie": {
       "reg": "",
@@ -193653,7 +193653,7 @@
     },
     "inu.edu.jo": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "inu.edu.pk": {
       "reg": "",
@@ -195452,7 +195452,7 @@
     "iuhimachal.edu.in": "2011-06-02",
     "iuhw.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "iuil.lu": {
       "reg": "",
@@ -195674,7 +195674,7 @@
     },
     "iwate-pu.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "iwate-u.ac.jp": {
       "reg": "",
@@ -195794,7 +195794,7 @@
     },
     "jadara.edu.jo": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "jadavpur.edu": {
       "reg": "",
@@ -195812,7 +195812,7 @@
     "jaipuria.ac.in": "2009-06-18",
     "jaist.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "jak.lv": {
       "reg": "",
@@ -196711,7 +196711,7 @@
     },
     "jobu.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "jodhpurnationaluniversity.com": "2009-01-08",
     "joensuu.fi": "1991-01-01",
@@ -196749,7 +196749,7 @@
     },
     "josai.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "joseph-calvet.mon-ent-occitanie.fr": {
       "reg": "",
@@ -196778,7 +196778,7 @@
     "josephgaillardweb.fr": "2013-03-15",
     "joshibi.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "joso.ed.jp": {
       "reg": "",
@@ -196982,7 +196982,7 @@
     },
     "ju.edu.jo": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "ju.edu.ly": "2017-06-03",
     "ju.edu.sa": {
@@ -197168,7 +197168,7 @@
     },
     "just.edu.jo": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "just.edu.tw": {
       "reg": "",
@@ -197388,7 +197388,7 @@
     },
     "kagawa-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kagoshima-u.ac.jp": {
       "reg": "",
@@ -197482,7 +197482,7 @@
     },
     "kanagawa-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kanagawasogosangyo-h.pen-kanagawa.ed.jp": {
       "reg": "",
@@ -197502,11 +197502,11 @@
     },
     "kanazawa-it.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kanazawa-med.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kanazawa-pu.ac.jp": {
       "reg": "",
@@ -197514,7 +197514,7 @@
     },
     "kanazawa-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kanchiuniv.ac.in": "2003-03-31",
     "kandagaigo.ac.jp": {
@@ -197583,7 +197583,7 @@
     },
     "kanto-gakuen.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kanto-gakuin.ac.jp": {
       "reg": "",
@@ -197765,7 +197765,7 @@
     "kau.in": "2005-02-16",
     "kau.kz": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kau.se": {
       "reg": "",
@@ -197860,7 +197860,7 @@
     },
     "kazntu.kz": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kaznu.kz": {
       "reg": "",
@@ -197900,7 +197900,7 @@
     },
     "kbtu.kz": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kbtus.ac.kr": "1997-03-25",
     "kbu.ac.jp": {
@@ -198060,7 +198060,7 @@
     },
     "keiho-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "keilir.net": "2007-05-10",
     "keimyung.ac.kr": "1994-04-16",
@@ -198070,7 +198070,7 @@
     },
     "keisen.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "keiseruniversity.edu.ni": {
       "reg": "",
@@ -198078,7 +198078,7 @@
     },
     "keiwa-c.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kek.kiev.ua": "2010-10-28",
     "kellogg.edu": "2002-01-29",
@@ -198511,7 +198511,7 @@
     "kimc.ac.ke": "2012-11-23",
     "kimep.kz": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kimi.kohinoor.ac.in": "2003-09-29",
     "kims.kh.ua": {
@@ -198522,7 +198522,7 @@
     "kimsuniversity.in": "2007-09-04",
     "kindai.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kinder.aoyama.ed.jp": {
       "reg": "",
@@ -198577,7 +198577,7 @@
     },
     "kinjo-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kinjo.ac.jp": {
       "reg": "",
@@ -198687,7 +198687,7 @@
     },
     "kitasato-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kiu.ac.bd": {
       "reg": "",
@@ -198716,7 +198716,7 @@
     },
     "kiui.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kiui.jp": {
       "reg": "",
@@ -199048,7 +199048,7 @@
     },
     "kobe-c.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kobe-ccn.ac.jp": {
       "reg": "",
@@ -199092,7 +199092,7 @@
     },
     "kobegakuin.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kobepharma-u.ac.jp": {
       "reg": "",
@@ -199124,7 +199124,7 @@
     },
     "kochi-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kochi-wu.ac.jp": {
       "reg": "",
@@ -199149,7 +199149,7 @@
     },
     "kogakkan-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kogakuin.ac.jp": {
       "reg": "",
@@ -199284,7 +199284,7 @@
     },
     "konan-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "konan-wu.ac.jp": {
       "reg": "",
@@ -199334,7 +199334,7 @@
     "koreatech.ac.kr": "2010-12-13",
     "koriyama-kgc.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "korkyt.kz": {
       "reg": "",
@@ -199359,7 +199359,7 @@
     },
     "koshien.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kosin.ac.kr": "1995-06-29",
     "kosovo.rit.edu": {
@@ -199389,7 +199389,7 @@
     "koukim.com": "2011-03-01",
     "koyasan-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "koyauniversity.org": "2006-06-18",
     "koyo-hs.gsn.ed.jp": {
@@ -199625,7 +199625,7 @@
     },
     "kstu.kz": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kstu.ru": {
       "reg": "",
@@ -199635,7 +199635,7 @@
     "kstuca.kharkov.ua": "2001-02-12",
     "ksu.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "ksu.ac.th": "2004-10-05",
     "ksu.edu": "1987-07-28",
@@ -199665,11 +199665,11 @@
     },
     "ksu.kst.kz": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "ksu.kz": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "ksu.lt": {
       "reg": "",
@@ -199900,7 +199900,7 @@
     },
     "kuins.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kuis.ac.jp": {
       "reg": "",
@@ -200028,7 +200028,7 @@
     },
     "kurume-it.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kurume-nct.ac.jp": {
       "reg": "",
@@ -200065,7 +200065,7 @@
     "kustwudil.edu.ng": "2010-12-10",
     "kusw.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kut.ac.ir": {
       "reg": "",
@@ -200158,7 +200158,7 @@
     },
     "kwassui.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kwasu.edu.ng": "2009-08-05",
     "kway.com.au": {
@@ -200189,7 +200189,7 @@
     "kwu.edu": "1994-03-31",
     "kwuc.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kwust.ac.ke": {
       "reg": "",
@@ -200258,7 +200258,7 @@
     },
     "kyoto-seika.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kyoto-su.ac.jp": {
       "reg": "",
@@ -200304,7 +200304,7 @@
     "kysu.edu": "1994-10-01",
     "kyu-dent.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kyu.ac.ug": {
       "reg": "",
@@ -200312,7 +200312,7 @@
     },
     "kyukyo-u.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kyunghee.ac.kr": "1993-08-16",
     "kyungil.ac.kr": "1997-01-03",
@@ -200330,7 +200330,7 @@
     },
     "kyushu-ns.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "kyushu-u.ac.jp": {
       "reg": "",
@@ -205436,7 +205436,7 @@
     "mdu.ac.in": "2017-12-11",
     "mdu.ac.jp": {
       "reg": "",
-      "ts": "2026-09-26"
+      "ts": "2027-01-02"
     },
     "mdu.edu.az": {
       "reg": "",
@@ -251704,7 +251704,7 @@
     "hisw.edu.eg": 1,
     "hit-u.ac.jp": 1,
     "hit.ac.il": 1,
-    "hit.ac.jp": 1,
+    "hit.ac.jp": 2,
     "hit.ac.zw": 0,
     "hit.edu.au": 0,
     "hit.edu.cn": 2,
@@ -251712,7 +251712,7 @@
     "hitecuni.edu.pk": 0,
     "hithaldia.ac.in": 0,
     "hitit.edu.tr": 0,
-    "hiu.ac.jp": 0,
+    "hiu.ac.jp": 1,
     "hiu.edu": 0,
     "hiu.edu.cn": 1,
     "hiu.vn": 0,
@@ -251852,10 +251852,10 @@
     "hokshan.edu.hk": 1,
     "hoku-iryo-u.ac.jp": 1,
     "hokudai.ac.jp": 1,
-    "hokuriku-u.ac.jp": 1,
+    "hokuriku-u.ac.jp": 2,
     "hokurikugakuin.ac.jp": 1,
     "hokusei.ac.jp": 1,
-    "hokuyakudai.ac.jp": 1,
+    "hokuyakudai.ac.jp": 2,
     "holar.is": 2,
     "holbein-gymnasium.de": 1,
     "holborne.edu.au": 1,
@@ -252340,7 +252340,7 @@
     "ibai.univ-garoua.cm": 1,
     "ibaisuniv.edu.bd": 2,
     "ibaraki-ct.ac.jp": 1,
-    "ibaraki.ac.jp": 1,
+    "ibaraki.ac.jp": 2,
     "ibat.ie": 0,
     "ibb.edu.pl": 0,
     "ibb.waw.pl": 1,
@@ -253767,7 +253767,7 @@
     "iugrad.edu.kn": 1,
     "iuh.edu.vn": 0,
     "iuhimachal.edu.in": 0,
-    "iuhw.ac.jp": 1,
+    "iuhw.ac.jp": 2,
     "iuil.lu": 1,
     "iuim.ac.ir": 1,
     "iuit.ua.es": 1,
@@ -253851,7 +253851,7 @@
     "iwakimu.ac.jp": 1,
     "iwakuni.ac.jp": 0,
     "iwate-med.ac.jp": 1,
-    "iwate-pu.ac.jp": 1,
+    "iwate-pu.ac.jp": 2,
     "iwate-u.ac.jp": 1,
     "iwcc.edu": 0,
     "iweps.be": 0,
@@ -254259,7 +254259,7 @@
     "joseph-saverne.mon-ent-occitanie.fr": 1,
     "joseph-sebastien-pons.mon-ent-occitanie.fr": 1,
     "josephgaillardweb.fr": 0,
-    "joshibi.ac.jp": 1,
+    "joshibi.ac.jp": 2,
     "joso.ed.jp": 1,
     "jou.edu.cn": 1,
     "joubert-maillard.paysdelaloire.e-lyco.fr": 0,
@@ -254328,7 +254328,7 @@
     "ju.edu": 0,
     "ju.edu.af": 0,
     "ju.edu.et": 2,
-    "ju.edu.jo": 1,
+    "ju.edu.jo": 2,
     "ju.edu.ly": 0,
     "ju.edu.sa": 0,
     "ju.se": 0,
@@ -254385,7 +254385,7 @@
     "jussieu.fr": 1,
     "just.edu.bd": 0,
     "just.edu.cn": 1,
-    "just.edu.jo": 0,
+    "just.edu.jo": 1,
     "just.edu.tw": 1,
     "just.edu.ye": 0,
     "justiceuniversity.edu": 0,
@@ -254464,7 +254464,7 @@
     "kafna.ac.kr": 1,
     "kagawa-edu.jp": 1,
     "kagawa-nct.ac.jp": 1,
-    "kagawa-u.ac.jp": 1,
+    "kagawa-u.ac.jp": 2,
     "kagoshima-u.ac.jp": 1,
     "kaher.edu.in": 0,
     "kahs.edu.np": 0,
@@ -254495,13 +254495,13 @@
     "kan.edu.af": 1,
     "kanagawa-it.ac.jp": 1,
     "kanagawa-th.pen-kanagawa.ed.jp": 1,
-    "kanagawa-u.ac.jp": 1,
+    "kanagawa-u.ac.jp": 2,
     "kanagawasogosangyo-h.pen-kanagawa.ed.jp": 1,
     "kanazawa-bidai.ac.jp": 1,
     "kanazawa-eco.ac.jp": 1,
     "kanazawa-gu.ac.jp": 1,
-    "kanazawa-it.ac.jp": 1,
-    "kanazawa-med.ac.jp": 1,
+    "kanazawa-it.ac.jp": 2,
+    "kanazawa-med.ac.jp": 2,
     "kanazawa-pu.ac.jp": 1,
     "kanazawa-u.ac.jp": 0,
     "kanchiuniv.ac.in": 0,
@@ -254527,7 +254527,7 @@
     "kantiolten.ch": 2,
     "kantiolten.so.ch": 0,
     "kantisargans.ch": 0,
-    "kanto-gakuen.ac.jp": 1,
+    "kanto-gakuen.ac.jp": 0,
     "kanto-gakuin.ac.jp": 1,
     "kanuni.edu.tr": 1,
     "kapadokya.edu.tr": 0,
@@ -254593,7 +254593,7 @@
     "kau.edu": 2,
     "kau.edu.sa": 0,
     "kau.in": 1,
-    "kau.kz": 0,
+    "kau.kz": 1,
     "kau.se": 0,
     "kauai.hawaii.edu": 0,
     "kaums.ac.ir": 2,
@@ -254618,9 +254618,9 @@
     "kazmuno.kz": 0,
     "kaznai.kz": 0,
     "kaznmu.edu.kz": 0,
-    "kaznpu.kz": 1,
-    "kazntu.kz": 1,
-    "kaznu.kz": 1,
+    "kaznpu.kz": 2,
+    "kazntu.kz": 2,
+    "kaznu.kz": 2,
     "kaznui.kz": 1,
     "kazutb.kz": 1,
     "kb.nuos.edu.ua": 1,
@@ -254632,7 +254632,7 @@
     "kbocc.edu": 0,
     "kbocc.org": 1,
     "kbsu.ru": 0,
-    "kbtu.kz": 1,
+    "kbtu.kz": 2,
     "kbtus.ac.kr": 1,
     "kbu.ac.jp": 1,
     "kbu.ac.th": 0,
@@ -254861,7 +254861,7 @@
     "kims.kh.ua": 1,
     "kims.re.kr": 0,
     "kimsuniversity.in": 1,
-    "kindai.ac.jp": 1,
+    "kindai.ac.jp": 2,
     "kinder.aoyama.ed.jp": 1,
     "kindering.org": 1,
     "kineu.kz": 1,
@@ -254916,7 +254916,7 @@
     "kitab.edu.my": 0,
     "kitakyu-u.ac.jp": 1,
     "kitami-it.ac.jp": 1,
-    "kitasato-u.ac.jp": 1,
+    "kitasato-u.ac.jp": 2,
     "kiu.ac.bd": 0,
     "kiu.ac.jp": 1,
     "kiu.ac.kr": 1,
@@ -255069,7 +255069,7 @@
     "kodencherycollege.ac.in": 1,
     "kodolanyi.hu": 0,
     "koeki-u.ac.jp": 1,
-    "kogakkan-u.ac.jp": 1,
+    "kogakkan-u.ac.jp": 0,
     "kogakuin.ac.jp": 1,
     "koganei.ed.jp": 1,
     "koganeikogyo-h.metro.tokyo.jp": 1,
@@ -255111,7 +255111,7 @@
     "komazawa-u.ac.jp": 1,
     "komijaniau.ac.ir": 1,
     "komu.edu.ng": 0,
-    "konan-u.ac.jp": 1,
+    "konan-u.ac.jp": 2,
     "konan-wu.ac.jp": 1,
     "konan.ac.jp": 1,
     "kongju-e.ac.kr": 1,
@@ -255134,14 +255134,14 @@
     "koreacu.ac.kr": 0,
     "koreajobworld.or.kr": 1,
     "koreatech.ac.kr": 1,
-    "koriyama-kgc.ac.jp": 1,
+    "koriyama-kgc.ac.jp": 2,
     "korkyt.kz": 1,
     "kornu.ac.kr": 1,
     "kortek.com.ua": 1,
     "kortrijk.be": 1,
     "kosen-k.go.jp": 0,
     "koshien-c.ac.jp": 0,
-    "koshien.ac.jp": 1,
+    "koshien.ac.jp": 2,
     "kosin.ac.kr": 1,
     "kosovo.rit.edu": 0,
     "kosovoartacademy.eu": 1,
@@ -255252,7 +255252,7 @@
     "kstu.ru": 1,
     "kstu.uz": 0,
     "kstuca.kharkov.ua": 1,
-    "ksu.ac.jp": 1,
+    "ksu.ac.jp": 2,
     "ksu.ac.th": 1,
     "ksu.edu": 2,
     "ksu.edu.kz": 0,
@@ -255261,8 +255261,8 @@
     "ksu.edu.tr": 0,
     "ksu.edu.tw": 1,
     "ksu.edu.ua": 1,
-    "ksu.kst.kz": 1,
-    "ksu.kz": 1,
+    "ksu.kst.kz": 2,
+    "ksu.kz": 2,
     "ksu.lt": 1,
     "ksu.ru": 1,
     "ksucta.kg": 1,
@@ -255372,7 +255372,7 @@
     "kure-u.ac.jp": 1,
     "kurims.kyoto-u.ac.jp": 1,
     "kursk-uni.ru": 1,
-    "kurume-it.ac.jp": 1,
+    "kurume-it.ac.jp": 2,
     "kurume-nct.ac.jp": 0,
     "kurume-u.ac.jp": 1,
     "kurumikko.ed.jp": 1,
@@ -255421,7 +255421,7 @@
     "kwararafauniversity.edu.ng": 1,
     "kwarastatepolytechnic.edu.ng": 0,
     "kwassui-int.ac.jp": 0,
-    "kwassui.ac.jp": 0,
+    "kwassui.ac.jp": 1,
     "kwasu.edu.ng": 0,
     "kway.com.au": 2,
     "kwc-u.ac.jp": 1,
@@ -255476,7 +255476,7 @@
     "kyungwon.ac.kr": 1,
     "kyusan-u.ac.jp": 1,
     "kyushu-id.ac.jp": 1,
-    "kyushu-ns.ac.jp": 1,
+    "kyushu-ns.ac.jp": 2,
     "kyushu-u.ac.jp": 2,
     "kyushuotani.ac.jp": 0,
     "kyutech.ac.jp": 1,
@@ -271145,13 +271145,13 @@
     "skipped_service": 9,
     "unmapped": 1
   },
-  "last_run": "2027-01-02T03:49:31+00:00",
+  "last_run": "2027-01-02T11:06:22+00:00",
   "last_verify": {
-    "added_active": 14,
-    "at": "2027-01-02 03:49 UTC",
+    "added_active": 0,
+    "at": "2027-01-02 11:06 UTC",
     "pending_left": 0,
-    "reverified": 15,
-    "validated": 37
+    "reverified": 60,
+    "validated": 60
   },
   "moved": {
     "aambfs.org": "aambfs.edu.eg",
@@ -271749,6 +271749,7 @@
     "kau.ac.ir": "kazerun.iau.ir",
     "kazirangauniversity.in": "kzu.ac.in",
     "kaznpu.kz": "abai.university",
+    "kaznu.kz": "farabi.university",
     "kbocc.org": "businessbrokerfinder.us.com",
     "kbuapa.kharkov.ua": "casinowin.com.ua",
     "kdu.edu.et": "uok.edu.et",

@@ -1,17 +1,17 @@
 # Edu-Domains — Run Summary
 
-_Generated 2027-01-02 03:49 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
+_Generated 2027-01-02 11:06 UTC. Full per-country table: [data/countries/INDEX.md](data/countries/INDEX.md)._
 
 ## Totals
 
 - Domains tracked: **29825** across **210** countries
-- Active: **15965** (54%) · Inaccessible: **13860** (46%)
+- Active: **15963** (54%) · Inaccessible: **13862** (46%)
 - Pending queue: **0** unvalidated candidates
 - Known registration age: **12903** domains (median 20 yrs)
 
 ## Last runs
 
-- Verify (2027-01-02 03:49 UTC): validated 37, +14 Active, re-verified 15, pending left 0
+- Verify (2027-01-02 11:06 UTC): validated 60, +0 Active, re-verified 60, pending left 0
 - Curate (2027-01-02 03:11 UTC): 10697 raw candidates, 21 queued, 10622 re-cited
 
 ## Countries (top 15 by size)
@@ -38,13 +38,13 @@ _Generated 2027-01-02 03:49 UTC. Full per-country table: [data/countries/INDEX.m
 
 | reason | count |
 |---|---|
-| `http-2xx-html` | 15970 |
+| `http-2xx-html` | 15968 |
 | `unreachable-dns` | 3892 |
-| `fetch-error:ConnectTimeout` | 1902 |
-| `low-confidence:http-2xx-html` | 1691 |
-| `fetch-error:ConnectionError` | 1546 |
+| `fetch-error:ConnectTimeout` | 1903 |
+| `low-confidence:http-2xx-html` | 1692 |
+| `fetch-error:ConnectionError` | 1547 |
 | `http-403` | 1255 |
-| `fetch-error:SSLError` | 1252 |
+| `fetch-error:SSLError` | 1250 |
 | `empty-body` | 280 |
 | `http-500` | 176 |
 | `fetch-error:ReadTimeout` | 160 |
@@ -53,11 +53,11 @@ _Generated 2027-01-02 03:49 UTC. Full per-country table: [data/countries/INDEX.m
 
 ## Freshness
 
-- Verified in last 30 days: **4811** (16%)
-- Older than 90 days: **5590** (oldest check 2026-09-16)
+- Verified in last 30 days: **4871** (16%)
+- Older than 90 days: **5530** (oldest check 2026-09-16)
 - Archived chronic failures (re-check paused): **4**
 - Retired, no DNS record (`unreachable-dns`): **3892**
-- Moved pointers (old domain → new): **1245**
+- Moved pointers (old domain → new): **1246**
 
 ## Alerts
 
